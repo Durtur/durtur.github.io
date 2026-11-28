@@ -38,11 +38,19 @@
     // ---------- viewer state ----------
     const stage = $("stage");
     stage.hidden = false;
-    const pz = new PanZoom(stage, $("image"));
+    const imageEl = $("image");
+    const ink = ScryInk.createLayer(stage);
+    stage.insertBefore(ink.svg, imageEl.nextSibling); // above the image, below the overlays
+    ink.svg.setAttribute("hidden", "");
+    const pz = new PanZoom(stage, imageEl, { layers: [ink.svg] });
 
-    const images = new Map(); // id -> { name, url }  (all host images, preloaded for instant switching)
+    const images = new Map(); // id -> { name, url, w, h }  (all host images, preloaded for instant switching)
+    const marks = new Map();  // image id -> Map(item id -> item)
+    let live = null;           // { img, item }: the host's in-progress mark
+    let inkFor = null;         // image id whose marks are in the layer (null = layer hidden)
     let focus = null;          // id the host is presenting
     let shown = null;          // url currently on screen
+    let loading = null;        // url pz.show() is still decoding
     let hostName = "";
     let peer = null;
     let conn = null;
@@ -62,15 +70,86 @@
         $("emptyState").hidden = false;
     }
 
+    // ---------- ink ----------
+    function hideInk() {
+        ink.svg.setAttribute("hidden", "");
+        ink.setLive(null);
+        inkFor = null;
+    }
+
+    /** Show the focused image's marks (call only once that image is on screen). */
+    function syncInk() {
+        const it = focus && images.get(focus);
+        if (!it) { hideInk(); return; }
+        if (inkFor !== focus) {
+            ink.setImageSize(it.w || imageEl.naturalWidth, it.h || imageEl.naturalHeight);
+            const m = marks.get(focus);
+            ink.setItems(m ? [...m.values()] : []);
+            inkFor = focus;
+        }
+        ink.setLive(live && live.img === focus ? live.item : null);
+        ink.svg.removeAttribute("hidden");
+    }
+
+    const isItem = (x) => x && typeof x === "object" && x.id != null && typeof x.kind === "string";
+
+    function handleInk(msg) {
+        const img = msg.img;
+        if (img == null) return;
+        const onScreen = img === inkFor;
+        switch (msg.t) {
+            case "ink:set": {
+                const m = new Map();
+                for (const x of Array.isArray(msg.items) ? msg.items : []) if (isItem(x)) m.set(x.id, x);
+                if (m.size) marks.set(img, m); else marks.delete(img);
+                if (onScreen) ink.setItems([...m.values()]);
+                break;
+            }
+            case "ink:add": {
+                if (!isItem(msg.item)) return;
+                let m = marks.get(img);
+                if (!m) marks.set(img, (m = new Map()));
+                m.set(msg.item.id, msg.item);
+                // A committed mark replaces the preview it came from.
+                if (live && live.img === img) { live = null; if (onScreen) ink.setLive(null); }
+                if (onScreen) ink.add(msg.item);
+                break;
+            }
+            case "ink:del": {
+                const ids = Array.isArray(msg.ids) ? msg.ids : [];
+                const m = marks.get(img);
+                if (m) { for (const id of ids) m.delete(id); if (!m.size) marks.delete(img); }
+                if (onScreen) ink.remove(ids);
+                break;
+            }
+            case "ink:live":
+                live = isItem(msg.item) ? { img, item: msg.item } : null;
+                if (onScreen) ink.setLive(live ? live.item : null);
+                break;
+        }
+    }
+
     function render() {
         const it = focus && images.get(focus);
         if (it && it.url) {
             $("emptyState").hidden = true;
-            if (shown !== it.url) { shown = it.url; pz.show(it.url); }
+            if (shown !== it.url) {
+                const url = it.url;
+                shown = loading = url;
+                hideInk(); // don't draw the new image's marks over the old one while it decodes
+                pz.show(url).then(() => {
+                    if (loading !== url) return;
+                    loading = null;
+                    syncInk();
+                });
+            } else if (!loading) {
+                syncInk();
+            }
             document.title = it.name + (hostName ? " · " + hostName : "");
             return;
         }
-        if (!it) { shown = null; pz.clear(); }
+        hideInk();
+        if (!it) { shown = loading = null; pz.clear(); }
         if (everConnected) {
             setEmpty(it ? "Receiving image…" : "Waiting for the host",
                 it ? "Almost there." : "Nothing is being shown right now.");
@@ -90,7 +169,13 @@
                 for (const [id, it] of images) {
                     if (!ids.has(id)) { if (it.url) URL.revokeObjectURL(it.url); images.delete(id); }
                 }
-                for (const x of msg.items) if (!images.has(x.id)) images.set(x.id, { name: x.name, url: null });
+                for (const id of [...marks.keys()]) if (!ids.has(id)) marks.delete(id);
+                if (live && !ids.has(live.img)) live = null;
+                for (const x of msg.items) {
+                    const it = images.get(x.id);
+                    if (it) { it.w = x.w || it.w; it.h = x.h || it.h; }
+                    else images.set(x.id, { name: x.name, url: null, w: x.w || 0, h: x.h || 0 });
+                }
                 focus = msg.focus || null;
                 render();
                 break;
@@ -101,13 +186,22 @@
                 images.set(msg.id, {
                     name: msg.name,
                     url: URL.createObjectURL(new Blob([msg.data], { type: msg.mime || "image/png" })),
+                    w: msg.w || (old && old.w) || 0,
+                    h: msg.h || (old && old.h) || 0,
                 });
+                if (msg.id === inkFor) inkFor = null; // replaced image: re-sync size on next render
                 if (msg.id === focus) render();
                 break;
             }
             case "focus":
                 focus = msg.id || null;
                 render();
+                break;
+            case "ink:set":
+            case "ink:add":
+            case "ink:del":
+            case "ink:live":
+                handleInk(msg);
                 break;
             case "bye":
                 setStatus("offline", "Host ended the session");
@@ -155,6 +249,10 @@
             clearTimeout(timeout);
             everConnected = true;
             setStatus("online", "Live");
+            // The host re-sends every image's marks on greet; forget ours so cleared ones don't linger.
+            marks.clear();
+            live = null;
+            if (inkFor) { ink.setItems([]); ink.setLive(null); }
             render();
             const have = [...images].filter(([, it]) => it.url).map(([id]) => id);
             c.send({ t: "hi", have });

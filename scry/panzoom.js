@@ -1,6 +1,11 @@
 /*
  * PanZoom — a tiny drag / wheel / pinch zoom viewer for a single <img>.
  * Shared by the Scry viewer page and the Electron host app.
+ *
+ * Options:
+ *   onChange({scale, fitScale})  called after every transform change (incl. fit / show)
+ *   layers: Element[]            overlays (e.g. the ink SVG) that get the img's exact transform
+ *   canPan(e) -> bool            asked on pointerdown / dblclick; false = PanZoom ignores it
  */
 (function (global) {
     "use strict";
@@ -9,10 +14,12 @@
     const MAX_SCALE = 40;
 
     class PanZoom {
-        constructor(stage, img, { onChange } = {}) {
+        constructor(stage, img, { onChange, layers, canPan } = {}) {
             this.stage = stage;
             this.img = img;
             this.onChange = onChange || (() => {});
+            this.canPan = canPan || (() => true);
+            this.layers = [];
             this.scale = 1;
             this.x = 0;
             this.y = 0;
@@ -30,6 +37,7 @@
             img.style.userSelect = "none";
             stage.style.touchAction = "none";
             stage.style.overflow = "hidden";
+            for (const el of layers || []) this.addLayer(el);
 
             this._bind();
             this._ro = new ResizeObserver(() => {
@@ -50,7 +58,9 @@
             }, { passive: false });
 
             s.addEventListener("pointerdown", (e) => {
-                if (!this._hasImage() || e.button > 0) return;
+                if (!this._hasImage() || (e.button !== 0 && e.button !== 1)) return;
+                if (!this.canPan(e)) return;
+                if (e.button === 1) e.preventDefault(); // no autoscroll
                 s.setPointerCapture(e.pointerId);
                 this.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
                 s.classList.add("is-dragging");
@@ -86,11 +96,15 @@
                 if (this.pointers.size < 2) this.pinch = null;
                 if (this.pointers.size === 0) s.classList.remove("is-dragging");
             };
+            // Belt and braces: some browsers start middle-button autoscroll from mousedown.
+            s.addEventListener("mousedown", (e) => {
+                if (e.button === 1 && this._hasImage()) e.preventDefault();
+            });
             s.addEventListener("pointerup", end);
             s.addEventListener("pointercancel", end);
 
             s.addEventListener("dblclick", (e) => {
-                if (!this._hasImage()) return;
+                if (!this._hasImage() || !this.canPan(e)) return;
                 const p = this._local(e.clientX, e.clientY);
                 if (this.scale > this.fitScale * 1.05) this.fit(true);
                 else this.zoomAt(p.x, p.y, Math.max(this.fitScale * 2.5, 1), true);
@@ -124,8 +138,42 @@
         _apply(animate) {
             const img = this.img;
             img.style.transition = animate ? "transform 220ms cubic-bezier(.2,.8,.2,1)" : "none";
-            img.style.transform = `translate(${this.x}px, ${this.y}px) scale(${this.scale})`;
+            img.style.transform = this._transform();
+            for (const el of this.layers) this._applyLayer(el, animate);
             this.onChange({ scale: this.scale, fitScale: this.fitScale });
+        }
+
+        _transform() {
+            return `translate(${this.x}px, ${this.y}px) scale(${this.scale})`;
+        }
+
+        _applyLayer(el, animate) {
+            // Only transform is transitioned so a layer's own opacity fade (if any) is untouched.
+            el.style.transition = animate ? "transform 220ms cubic-bezier(.2,.8,.2,1)" : "none";
+            el.style.transform = this._transform();
+        }
+
+        /** Add an overlay element that tracks the image transform exactly. */
+        addLayer(el) {
+            if (!el || this.layers.includes(el)) return;
+            el.style.position = "absolute";
+            el.style.left = "0";
+            el.style.top = "0";
+            el.style.transformOrigin = "0 0";
+            this.layers.push(el);
+            this._applyLayer(el, false);
+        }
+
+        /** Client (viewport) coordinates -> image natural pixels. */
+        toImage(clientX, clientY) {
+            const p = this._local(clientX, clientY);
+            return { x: (p.x - this.x) / this.scale, y: (p.y - this.y) / this.scale };
+        }
+
+        /** Image natural pixels -> client (viewport) coordinates. */
+        toClient(x, y) {
+            const r = this.stage.getBoundingClientRect();
+            return { x: r.left + this.x + x * this.scale, y: r.top + this.y + y * this.scale };
         }
 
         zoomAt(px, py, newScale, animate) {
@@ -183,6 +231,11 @@
         clear() {
             this.img.hidden = true;
             this.img.removeAttribute("src");
+            // Drop any in-flight pan / pinch so a stale pointer can't move the next image.
+            this.pointers.clear();
+            this.pinch = null;
+            this.stage.classList.remove("is-dragging");
+            this._apply(false);
         }
     }
 

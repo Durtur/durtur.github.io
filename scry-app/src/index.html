@@ -84,6 +84,38 @@
                 </div>
             </div>
             <div id="liveTag" class="live-tag" hidden><span class="dot"></span>Presenting to viewers</div>
+            <div id="inkbar" class="inkbar" role="toolbar" aria-label="Ink" aria-orientation="vertical" hidden>
+                <div class="ink-group">
+                    <button class="ink-btn" data-tool="hand" title="Pan (V) · hold Space to pan with any tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.9-6-2.3l-3.6-3.6a2 2 0 0 1 2.8-2.8L7 15"/></svg></button>
+                    <button class="ink-btn" data-tool="pen" title="Pen (P)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/><path d="M15 5l4 4"/></svg></button>
+                    <button class="ink-btn" data-tool="line" title="Line (L) · Shift snaps to 15°"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5"/></svg></button>
+                    <button class="ink-btn" data-tool="arrow" title="Arrow (A) · Shift snaps to 15°"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M9 5h10v10"/></svg></button>
+                    <button class="ink-btn" data-tool="ellipse" title="Ellipse (O) · Shift for a circle, Alt from the centre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="9" ry="7"/></svg></button>
+                    <button class="ink-btn" data-tool="text" title="Text (T)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></button>
+                    <button class="ink-btn" data-tool="eraser" title="Eraser (E)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21l-4.3-4.3a2.4 2.4 0 0 1 0-3.4l9.6-9.6a2.4 2.4 0 0 1 3.4 0l5.6 5.6a2.4 2.4 0 0 1 0 3.4L13 21"/><path d="M22 21H7M5 11l9 9"/></svg></button>
+                </div>
+                <span class="ink-sep"></span>
+                <div class="ink-group ink-swatches">
+                    <button class="ink-swatch" data-color="#ff4d4f" style="--c:#ff4d4f" title="Red"></button>
+                    <button class="ink-swatch" data-color="#ffb547" style="--c:#ffb547" title="Amber"></button>
+                    <button class="ink-swatch" data-color="#3ddc97" style="--c:#3ddc97" title="Green"></button>
+                    <button class="ink-swatch" data-color="#4da3ff" style="--c:#4da3ff" title="Blue"></button>
+                    <button class="ink-swatch" data-color="#ffffff" style="--c:#ffffff" title="White"></button>
+                    <button class="ink-swatch" data-color="#15171c" style="--c:#15171c" title="Black"></button>
+                </div>
+                <span class="ink-sep"></span>
+                <div class="ink-group">
+                    <button class="ink-size" data-size="s" title="Small ([)"><span></span></button>
+                    <button class="ink-size" data-size="m" title="Medium"><span></span></button>
+                    <button class="ink-size" data-size="l" title="Large (])"><span></span></button>
+                </div>
+                <span class="ink-sep"></span>
+                <div class="ink-group">
+                    <button class="ink-btn" data-ink="undo" title="Undo (Ctrl+Z)" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>
+                    <button class="ink-btn" data-ink="redo" title="Redo (Ctrl+Shift+Z)" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14l5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg></button>
+                    <button class="ink-btn ink-danger" data-ink="clear" title="Clear marks on this image" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M10 11v6M14 11v6"/></svg></button>
+                </div>
+            </div>
             <div id="zoombar" class="zoombar" hidden>
                 <button class="icon-btn" data-act="out" title="Zoom out (−)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
                 <span class="zoom-label" data-act="fit" title="Fit (0)">100%</span>
@@ -112,6 +144,8 @@
 
     <script src="../node_modules/peerjs/dist/peerjs.min.js"></script>
     <script src="../../scry/panzoom.js"></script>
+    <script src="../../scry/annotate.js"></script>
+    <script src="ink-editor.js"></script>
     <script src="host.js"></script>
 </body>
 </html>

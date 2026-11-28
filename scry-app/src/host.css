@@ -275,3 +275,147 @@ body {
 .modal-card h2 { font: 700 26px var(--font-head); margin: 20px 0 6px; }
 .modal-card code { color: var(--muted); font: 14px ui-monospace, Consolas, monospace; }
 .modal-card p { color: var(--faint); font-size: 12px; margin-top: 14px; }
+
+/* ---------- ink toolbar ---------- */
+.inkbar {
+    --ink-color: #ff4d4f;
+    position: absolute;
+    left: 14px;
+    /* Centred in the space below the "Presenting" tag; scrolls if the window is very short. */
+    top: 56px;
+    bottom: 14px;
+    height: fit-content;
+    margin: auto 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    overflow-y: auto;
+    scrollbar-width: none;
+    padding: 4px;
+    border-radius: 12px;
+    background: rgba(20, 23, 31, .82);
+    border: 1px solid var(--line);
+    backdrop-filter: blur(12px);
+    box-shadow: var(--shadow);
+    z-index: 6;
+    cursor: default;
+    animation: ink-in .18s ease;
+}
+.inkbar::-webkit-scrollbar { display: none; }
+@keyframes ink-in { from { opacity: 0; transform: translateX(-6px); } }
+.ink-group { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.ink-sep { flex: none; width: 20px; height: 1px; background: var(--line-2); margin: 4px 0; }
+
+.inkbar button {
+    position: relative;
+    flex: none;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+.inkbar button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.inkbar button:disabled { cursor: default; }
+
+.ink-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: var(--radius-sm);
+    transition: background .15s, color .15s, opacity .15s, transform .08s;
+}
+.ink-btn svg { width: 18px; height: 18px; }
+.ink-btn:hover:not(:disabled) { background: rgba(255, 255, 255, .08); }
+.ink-btn:active:not(:disabled) { transform: scale(.92); }
+.ink-btn.is-active { background: rgba(255, 122, 61, .16); color: var(--accent); }
+.ink-btn.is-active:hover { background: rgba(255, 122, 61, .22); }
+.ink-btn:disabled { opacity: .32; }
+.ink-btn.ink-danger:hover:not(:disabled) { color: var(--bad); background: rgba(255, 93, 108, .12); }
+
+.ink-swatch { width: 34px; height: 24px; }
+.ink-swatch::before {
+    content: "";
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--c);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .16), 0 1px 3px rgba(0, 0, 0, .4);
+    transition: transform .15s cubic-bezier(.2, .8, .2, 1), box-shadow .15s;
+}
+.ink-swatch:hover::before { transform: scale(1.14); }
+.ink-swatch.is-active::before {
+    transform: scale(.86);
+    box-shadow: 0 0 0 2px #14171f, 0 0 0 4px var(--ring, var(--c));
+}
+.ink-swatch[data-color="#15171c"] { --ring: rgba(255, 255, 255, .8); }
+
+.ink-size {
+    width: 34px;
+    height: 26px;
+    border-radius: var(--radius-sm);
+    transition: background .15s;
+}
+.ink-size span {
+    border-radius: 50%;
+    background: var(--ink-color);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .14);
+    opacity: .55;
+    transition: background .15s, opacity .15s, transform .15s;
+}
+.ink-size[data-size="s"] span { width: 5px; height: 5px; }
+.ink-size[data-size="m"] span { width: 9px; height: 9px; }
+.ink-size[data-size="l"] span { width: 15px; height: 15px; }
+.ink-size:hover { background: rgba(255, 255, 255, .06); }
+.ink-size:hover span { opacity: .85; }
+.ink-size.is-active { background: rgba(255, 255, 255, .08); }
+.ink-size.is-active span { opacity: 1; }
+
+/* Short windows: two-column swatches and tighter buttons so the bar still fits. */
+@media (max-height: 760px) {
+    .ink-btn { width: 32px; height: 30px; }
+    .ink-swatches { display: grid; grid-template-columns: repeat(2, 18px); gap: 3px; padding: 2px 0; }
+    .ink-swatch { width: 18px; height: 18px; }
+    .ink-swatch::before { width: 14px; height: 14px; }
+    .ink-swatch.is-active::before { box-shadow: 0 0 0 1.5px #14171f, 0 0 0 3px var(--ring, var(--c)); }
+    .ink-size { width: 32px; height: 22px; }
+}
+
+/* ---------- ink cursors ---------- */
+.stage.has-ink:not(.is-dragging):not(.ink-space)[data-ink-tool="pen"],
+.stage.has-ink:not(.is-dragging):not(.ink-space)[data-ink-tool="line"],
+.stage.has-ink:not(.is-dragging):not(.ink-space)[data-ink-tool="arrow"],
+.stage.has-ink:not(.is-dragging):not(.ink-space)[data-ink-tool="ellipse"] { cursor: crosshair; }
+.stage.has-ink:not(.is-dragging):not(.ink-space)[data-ink-tool="text"] { cursor: text; }
+.stage.has-ink:not(.is-dragging):not(.ink-space)[data-ink-tool="eraser"] {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='12' cy='12' r='9' fill='rgba(255,255,255,.18)' stroke='%230d0f14' stroke-width='3'/%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E") 12 12, cell;
+}
+
+/* ---------- ink text input ---------- */
+.ink-text {
+    --ink-stroke: rgba(0, 0, 0, .6);
+    position: absolute;
+    z-index: 4;
+    margin: -.14em 0 0;   /* line the glyphs up with the SVG's hanging baseline */
+    padding: 0;
+    border: 0;
+    border-radius: 2px;
+    background: transparent;
+    font-family: "Radio Canada", Roboto, sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+    height: 1.2em;
+    min-width: 1em;
+    caret-color: currentColor;
+    -webkit-text-stroke: .14em var(--ink-stroke);
+    paint-order: stroke fill;
+    filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, .55));
+    outline: 1px dashed rgba(255, 255, 255, .4);
+    outline-offset: 5px;
+    user-select: text;
+    cursor: text;
+}
+.ink-text:focus-visible { outline: 1px dashed rgba(255, 255, 255, .4); outline-offset: 5px; }

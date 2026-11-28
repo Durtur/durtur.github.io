@@ -14,10 +14,12 @@ npm start
 
 - Drop, paste (Ctrl+V) or add images. The selected image is "Live", and that's what every viewer sees.
 - The session code is kept between launches, so a printed or pinned QR code keeps working. **New code** rotates it.
+- Draw on the presented image with the ink toolbar: pen, line, arrow, ellipse, text and eraser, in 6 colours and 3 sizes, with undo and redo. Viewers see marks live, including strokes still being drawn. Hold Space or the middle mouse button to pan while a drawing tool is active.
 - Images larger than 8 MB or 4096 px are re-encoded to WebP before sending.
 - To test against a local copy of the viewer page, serve the repo root on port 8080 and run `npm run start:local`.
 - The app loads `../scry/panzoom.js` and `../scry/scry.css`, so it expects to sit next to `scry/` in this repo.
 
-Message protocol (host → viewer): `hello {name}`, `list {items, focus}`, `img {id, name, mime, w, h, data}`, `focus {id}`, `bye`.
+Message protocol (host → viewer): `hello {name}`, `list {items, focus}`, `img {id, name, mime, w, h, data}`, `focus {id}`, `bye`,
+and for drawing `ink:set {img, items}`, `ink:add {img, item}`, `ink:del {img, ids}`, `ink:live {img, item|null}` (see `docs/ink-plan.md`).
 Viewer → host: `hi {have: [ids]}`, so a reconnecting viewer isn't sent images it already has.
 All images are sent up front, so switching what's presented is instant.

@@ -24,9 +24,18 @@
     const stage = $("stage");
     const imgEl = $("image");
     const zoomLabel = document.querySelector(".zoom-label");
+    const inkLayer = ScryInk.createLayer(stage);
+    let editor = null;
     const pz = new PanZoom(stage, imgEl, {
-        onChange: ({ scale }) => { zoomLabel.textContent = Math.round(scale * 100) + "%"; },
+        layers: [inkLayer.svg],
+        canPan: (e) => (editor ? editor.canPan(e) : true),
+        onChange: ({ scale }) => {
+            zoomLabel.textContent = Math.round(scale * 100) + "%";
+            if (editor) editor.onViewChange();
+        },
     });
+    // Ink messages go to every ready viewer (broadcast is hoisted below).
+    editor = new InkEditor({ stage, pz, layer: inkLayer, toolbar: $("inkbar"), send: (msg) => broadcast(msg) });
 
     // ---------- helpers ----------
     function toast(msg) {
@@ -124,6 +133,7 @@
         // Send the presented image first so the viewer sees something right away.
         const queue = [...images].sort((a, b) => (b.id === focusId) - (a.id === focusId));
         for (const im of queue) if (!haveSet.has(im.id)) send(conn, imgMsg(im));
+        for (const msg of editor.greetMessages()) send(conn, msg);
     }
 
     function onConnection(conn) {
@@ -258,6 +268,7 @@
         if (i < 0) return;
         const [im] = images.splice(i, 1);
         URL.revokeObjectURL(im.url);
+        editor.removeImage(id);
         if (focusId === id) focusId = images[Math.min(i, images.length - 1)]?.id || null;
         broadcast(listMsg());
         renderGrid();
@@ -277,6 +288,7 @@
         $("emptyState").hidden = !!im;
         $("zoombar").hidden = !im;
         $("liveTag").hidden = !im;
+        editor.showImage(im ? im.id : null, im?.w, im?.h);
         if (im) { if (imgEl.src !== im.url) pz.show(im.url); }
         else pz.clear();
     }
@@ -324,6 +336,7 @@
         if (!confirm("Stop sharing all images?")) return;
         for (const im of images) URL.revokeObjectURL(im.url);
         images.length = 0;
+        editor.clearAll();
         focusId = null;
         broadcast(listMsg());
         renderGrid();

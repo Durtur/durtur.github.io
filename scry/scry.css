@@ -156,6 +156,22 @@ button { font: inherit; color: inherit; }
 .stage.is-dragging { cursor: grabbing; }
 .stage img { image-rendering: auto; box-shadow: 0 20px 60px rgba(0, 0, 0, .55); }
 
+/* ---------- ink (annotation overlay, see annotate.js) ---------- */
+.ink-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform-origin: 0 0;
+    overflow: visible;
+    pointer-events: none;
+    user-select: none;
+    z-index: 1;
+    animation: ink-in 200ms ease; /* replays whenever the layer is un-hidden, matching the image fade */
+}
+@keyframes ink-in { from { opacity: 0; } }
+.ink-layer .ink-root { filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, .55)); }
+.ink-layer text { white-space: pre; }
+
 .zoombar {
     position: absolute;
     left: 50%;
