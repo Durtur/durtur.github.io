@@ -1,8 +1,8 @@
 {
   "slug": "space-marines",
   "name": "Space Marines",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -13,11 +13,11 @@
           "tiers": [
             {
               "models": 3,
-              "points": 90
+              "points": 95
             },
             {
               "models": 6,
-              "points": 180
+              "points": 190
             }
           ]
         },
@@ -37,7 +37,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 75
+              "points": 95
             }
           ]
         },
@@ -67,11 +67,11 @@
           "tiers": [
             {
               "models": 5,
-              "points": 85
+              "points": 80
             },
             {
               "models": 10,
-              "points": 170
+              "points": 160
             }
           ]
         },
@@ -81,22 +81,22 @@
           "tiers": [
             {
               "models": 5,
-              "points": 95
+              "points": 90
             },
             {
               "models": 10,
-              "points": 190
+              "points": 180
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 5,
-              "points": 105
+              "points": 100
             },
             {
               "models": 10,
-              "points": 200
+              "points": 190
             }
           ]
         },
@@ -150,22 +150,22 @@
           "tiers": [
             {
               "models": 3,
-              "points": 90
+              "points": 95
             },
             {
               "models": 6,
-              "points": 180
+              "points": 190
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 3,
-              "points": 110
+              "points": 115
             },
             {
               "models": 6,
-              "points": 200
+              "points": 210
             }
           ]
         },
@@ -272,7 +272,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 75
+              "points": 85
+            }
+          ],
+          "repeatFromCopy": 3,
+          "repeatTiers": [
+            {
+              "models": 1,
+              "points": 95
             }
           ]
         },
@@ -292,14 +299,31 @@
           "tiers": [
             {
               "models": 4,
-              "points": 125
+              "points": 135
             }
           ],
-          "repeatFromCopy": 3,
+          "repeatFromCopy": 2,
           "repeatTiers": [
             {
               "models": 4,
-              "points": 145
+              "points": 155
+            }
+          ]
+        },
+        {
+          "id": "44414d4e4544204c4547494f4e4e4149524553",
+          "name": "DAMNED LEGIONNAIRES",
+          "tiers": [
+            {
+              "models": 10,
+              "points": 165
+            }
+          ],
+          "repeatFromCopy": 2,
+          "repeatTiers": [
+            {
+              "models": 10,
+              "points": 180
             }
           ]
         },
@@ -352,6 +376,20 @@
               "models": 3,
               "points": 85
             }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4c415320465553494c",
+              "name": "Las Fusil",
+              "points": 5
+            }
+          ],
+          "repeatFromCopy": 3,
+          "repeatTiers": [
+            {
+              "models": 3,
+              "points": 95
+            }
           ]
         },
         {
@@ -385,7 +423,7 @@
           "tiers": [
             {
               "models": 3,
-              "points": 100
+              "points": 110
             },
             {
               "models": 6,
@@ -396,7 +434,7 @@
           "repeatTiers": [
             {
               "models": 3,
-              "points": 120
+              "points": 130
             },
             {
               "models": 6,
@@ -514,7 +552,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 70
+              "points": 90
             }
           ],
           "wargearCosts": [
@@ -522,13 +560,23 @@
               "id": "4f52424954414c20434f4d4d53204152524159",
               "name": "Orbital Comms Array",
               "points": 10
+            },
+            {
+              "id": "42454c4c494341545553204d495353494c45204152524159",
+              "name": "Bellicatus Missile Array",
+              "points": 5
+            },
+            {
+              "id": "49524f4e4841494c20534b5954414c4f4e204152524159",
+              "name": "Ironhail Skytalon Array",
+              "points": 5
             }
           ],
           "repeatFromCopy": 4,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 80
+              "points": 100
             }
           ]
         },
@@ -563,7 +611,7 @@
           "tiers": [
             {
               "models": 5,
-              "points": 90
+              "points": 95
             },
             {
               "models": 10,
@@ -574,7 +622,7 @@
           "repeatTiers": [
             {
               "models": 5,
-              "points": 100
+              "points": 105
             },
             {
               "models": 10,
@@ -627,11 +675,11 @@
           "tiers": [
             {
               "models": 5,
-              "points": 85
+              "points": 80
             },
             {
               "models": 10,
-              "points": 170
+              "points": 150
             }
           ]
         },
@@ -673,14 +721,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 135
+              "points": 145
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 150
+              "points": 160
             }
           ]
         },
@@ -717,14 +765,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 230
+              "points": 220
             }
           ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 250
+              "points": 240
             }
           ]
         },
@@ -734,14 +782,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 245
+              "points": 260
             }
           ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 265
+              "points": 280
             }
           ]
         },
@@ -751,7 +799,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 105
+              "points": 115
+            }
+          ],
+          "repeatFromCopy": 3,
+          "repeatTiers": [
+            {
+              "models": 1,
+              "points": 125
             }
           ]
         },
@@ -771,7 +826,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 75
+              "points": 85
+            }
+          ],
+          "repeatFromCopy": 3,
+          "repeatTiers": [
+            {
+              "models": 1,
+              "points": 95
             }
           ]
         },
@@ -821,11 +883,11 @@
           "tiers": [
             {
               "models": 3,
-              "points": 80
+              "points": 90
             },
             {
               "models": 6,
-              "points": 160
+              "points": 180
             }
           ]
         },
@@ -835,7 +897,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 170
+              "points": 180
             }
           ],
           "wargearCosts": [
@@ -849,7 +911,7 @@
           "repeatTiers": [
             {
               "models": 1,
-              "points": 190
+              "points": 200
             }
           ]
         },
@@ -873,14 +935,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 190
+              "points": 200
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 210
+              "points": 220
             }
           ]
         },
@@ -890,7 +952,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 260
+              "points": 270
             }
           ],
           "wargearCosts": [
@@ -904,7 +966,7 @@
           "repeatTiers": [
             {
               "models": 1,
-              "points": 280
+              "points": 290
             }
           ]
         },
@@ -914,14 +976,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 70
+              "points": 75
             }
           ],
           "repeatFromCopy": 4,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 80
+              "points": 85
             }
           ]
         },
@@ -994,7 +1056,7 @@
           "repeatTiers": [
             {
               "models": 1,
-              "points": 150
+              "points": 155
             }
           ]
         },
@@ -1004,14 +1066,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 140
+              "points": 155
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 150
+              "points": 170
             }
           ]
         },
@@ -1035,14 +1097,14 @@
             },
             {
               "models": 10,
-              "points": 340
+              "points": 360
             }
           ],
           "wargearCosts": [
             {
               "id": "53544f524d20534849454c44",
               "name": "Storm Shield",
-              "points": 5
+              "points": 10
             }
           ],
           "repeatFromCopy": 3,
@@ -1053,7 +1115,7 @@
             },
             {
               "models": 10,
-              "points": 380
+              "points": 400
             }
           ]
         },
@@ -1067,10 +1129,15 @@
             },
             {
               "models": 10,
-              "points": 380
+              "points": 400
             }
           ],
           "wargearCosts": [
+            {
+              "id": "434841494e46495354",
+              "name": "Chainfist",
+              "points": 5
+            },
             {
               "id": "4359434c4f4e45204d495353494c45204c41554e43484552",
               "name": "Cyclone Missile Launcher",
@@ -1085,7 +1152,7 @@
             },
             {
               "models": 10,
-              "points": 420
+              "points": 440
             }
           ]
         },
@@ -1112,22 +1179,22 @@
           "tiers": [
             {
               "models": 5,
-              "points": 110
+              "points": 100
             },
             {
               "models": 10,
-              "points": 220
+              "points": 210
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 5,
-              "points": 130
+              "points": 120
             },
             {
               "models": 10,
-              "points": 240
+              "points": 230
             }
           ]
         }
@@ -1167,7 +1234,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 100
+              "points": 110
             }
           ]
         },
@@ -1177,7 +1244,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 85
+              "points": 105
             }
           ]
         }
@@ -1282,7 +1349,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 180
+              "points": 200
             }
           ]
         },
@@ -1292,7 +1359,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 415
+              "points": 430
             }
           ]
         },
@@ -1334,7 +1401,7 @@
           "tiers": [
             {
               "models": 6,
-              "points": 115
+              "points": 135
             }
           ]
         }
@@ -1362,1134 +1429,6 @@
               "points": 105
             }
           ]
-        },
-        {
-          "id": "41535341554c5420494e544552434553534f52532057495448204a554d50205041434b53",
-          "name": "ASSAULT INTERCESSORS WITH JUMP PACKS",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 95
-            },
-            {
-              "models": 10,
-              "points": 190
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 105
-            },
-            {
-              "models": 10,
-              "points": 200
-            }
-          ]
-        },
-        {
-          "id": "4153545241455553",
-          "name": "ASTRAEUS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 550
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 650
-            }
-          ]
-        },
-        {
-          "id": "42414c4c49535455532044524541444e4f55474854",
-          "name": "BALLISTUS DREADNOUGHT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 150
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 170
-            }
-          ]
-        },
-        {
-          "id": "424c414445475541524420414e4349454e54",
-          "name": "BLADEGUARD ANCIENT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 70
-            }
-          ]
-        },
-        {
-          "id": "424c4144454755415244205645544552414e205351554144",
-          "name": "BLADEGUARD VETERAN SQUAD",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 90
-            },
-            {
-              "models": 6,
-              "points": 180
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 110
-            },
-            {
-              "models": 6,
-              "points": 200
-            }
-          ]
-        },
-        {
-          "id": "42525554414c49532044524541444e4f55474854",
-          "name": "BRUTALIS DREADNOUGHT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 160
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 180
-            }
-          ]
-        },
-        {
-          "id": "4341505441494e",
-          "name": "CAPTAIN",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 90
-            }
-          ]
-        },
-        {
-          "id": "4341505441494e20494e204752415649532041524d4f5552",
-          "name": "CAPTAIN IN GRAVIS ARMOUR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 90
-            }
-          ]
-        },
-        {
-          "id": "4341505441494e20494e2050484f424f532041524d4f5552",
-          "name": "CAPTAIN IN PHOBOS ARMOUR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 75
-            }
-          ]
-        },
-        {
-          "id": "4341505441494e20494e205445524d494e41544f522041524d4f5552",
-          "name": "CAPTAIN IN TERMINATOR ARMOUR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 90
-            }
-          ]
-        },
-        {
-          "id": "4341505441494e204f4e2042494b45",
-          "name": "CAPTAIN ON BIKE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 110
-            }
-          ]
-        },
-        {
-          "id": "4341505441494e2057495448204a554d50205041434b",
-          "name": "CAPTAIN WITH JUMP PACK",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 90
-            }
-          ]
-        },
-        {
-          "id": "434841504c41494e",
-          "name": "CHAPLAIN",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 60
-            }
-          ]
-        },
-        {
-          "id": "434841504c41494e20494e205445524d494e41544f522041524d4f5552",
-          "name": "CHAPLAIN IN TERMINATOR ARMOUR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 75
-            }
-          ]
-        },
-        {
-          "id": "434841504c41494e204f4e2042494b45",
-          "name": "CHAPLAIN ON BIKE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 75
-            }
-          ]
-        },
-        {
-          "id": "434841504c41494e2057495448204a554d50205041434b",
-          "name": "CHAPLAIN WITH JUMP PACK",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 75
-            }
-          ]
-        },
-        {
-          "id": "434f4d50414e59204845524f4553",
-          "name": "COMPANY HEROES",
-          "tiers": [
-            {
-              "models": 4,
-              "points": 125
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 4,
-              "points": 145
-            }
-          ]
-        },
-        {
-          "id": "4445534f4c4154494f4e205351554144",
-          "name": "DESOLATION SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 140
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "56454e474f52204c41554e43484552",
-              "name": "Vengor Launcher",
-              "points": 5
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 150
-            }
-          ]
-        },
-        {
-          "id": "44524f5020504f44",
-          "name": "DROP POD",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 60
-            }
-          ],
-          "repeatFromCopy": 4,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 70
-            }
-          ]
-        },
-        {
-          "id": "454c494d494e41544f52205351554144",
-          "name": "ELIMINATOR SQUAD",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 85
-            }
-          ]
-        },
-        {
-          "id": "45524144494341544f52205351554144205749544820484541565920424f4c54455253",
-          "name": "ERADICATOR SQUAD WITH HEAVY BOLTERS",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 100
-            },
-            {
-              "models": 6,
-              "points": 215
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 130
-            },
-            {
-              "models": 6,
-              "points": 245
-            }
-          ]
-        },
-        {
-          "id": "45524144494341544f522053515541442057495448204d454c5441205249464c4553",
-          "name": "ERADICATOR SQUAD WITH MELTA RIFLES",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 100
-            },
-            {
-              "models": 6,
-              "points": 200
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 120
-            },
-            {
-              "models": 6,
-              "points": 220
-            }
-          ]
-        },
-        {
-          "id": "46495245535452494b4520534552564f2d54555252455453",
-          "name": "FIRESTRIKE SERVO-TURRETS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 80
-            },
-            {
-              "models": 2,
-              "points": 160
-            }
-          ]
-        },
-        {
-          "id": "474c41444941544f52204c414e434552",
-          "name": "GLADIATOR LANCER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 160
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 180
-            }
-          ]
-        },
-        {
-          "id": "474c41444941544f5220524541504552",
-          "name": "GLADIATOR REAPER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 165
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 185
-            }
-          ]
-        },
-        {
-          "id": "474c41444941544f522056414c49414e54",
-          "name": "GLADIATOR VALIANT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 165
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 185
-            }
-          ]
-        },
-        {
-          "id": "484541565920494e544552434553534f52205351554144",
-          "name": "HEAVY INTERCESSOR SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 115
-            },
-            {
-              "models": 10,
-              "points": 230
-            }
-          ]
-        },
-        {
-          "id": "48454c4c424c4153544552205351554144",
-          "name": "HELLBLASTER SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 115
-            },
-            {
-              "models": 10,
-              "points": 230
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 130
-            },
-            {
-              "models": 10,
-              "points": 245
-            }
-          ]
-        },
-        {
-          "id": "494d50554c534f52",
-          "name": "IMPULSOR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 70
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "4f52424954414c20434f4d4d53204152524159",
-              "name": "Orbital Comms Array",
-              "points": 10
-            }
-          ],
-          "repeatFromCopy": 4,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 80
-            }
-          ]
-        },
-        {
-          "id": "494e434550544f52205351554144",
-          "name": "INCEPTOR SQUAD",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 130
-            },
-            {
-              "models": 6,
-              "points": 260
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 150
-            },
-            {
-              "models": 6,
-              "points": 280
-            }
-          ]
-        },
-        {
-          "id": "494e435552534f52205351554144",
-          "name": "INCURSOR SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 90
-            },
-            {
-              "models": 10,
-              "points": 170
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 100
-            },
-            {
-              "models": 10,
-              "points": 180
-            }
-          ]
-        },
-        {
-          "id": "494e4645524e5553205351554144",
-          "name": "INFERNUS SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 95
-            },
-            {
-              "models": 10,
-              "points": 190
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 105
-            },
-            {
-              "models": 10,
-              "points": 200
-            }
-          ]
-        },
-        {
-          "id": "494e46494c545241544f52205351554144",
-          "name": "INFILTRATOR SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 85
-            },
-            {
-              "models": 10,
-              "points": 150
-            }
-          ]
-        },
-        {
-          "id": "494e544552434553534f52205351554144",
-          "name": "INTERCESSOR SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 85
-            },
-            {
-              "models": 10,
-              "points": 170
-            }
-          ]
-        },
-        {
-          "id": "494e56414445522041545653",
-          "name": "INVADER ATVS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 65
-            },
-            {
-              "models": 2,
-              "points": 130
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "4d554c54492d4d454c5441",
-              "name": "Multi-melta",
-              "points": 5
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 75
-            },
-            {
-              "models": 2,
-              "points": 140
-            }
-          ]
-        },
-        {
-          "id": "494e564943544f5220544143544943414c2057415253554954",
-          "name": "INVICTOR TACTICAL WARSUIT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 135
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 150
-            }
-          ]
-        },
-        {
-          "id": "4a55444943494152",
-          "name": "JUDICIAR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 50
-            }
-          ]
-        },
-        {
-          "id": "4c414e4420524149444552",
-          "name": "LAND RAIDER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 245
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 265
-            }
-          ]
-        },
-        {
-          "id": "4c414e4420524149444552204352555341444552",
-          "name": "LAND RAIDER CRUSADER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 230
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 250
-            }
-          ]
-        },
-        {
-          "id": "4c414e44205241494445522052454445454d4552",
-          "name": "LAND RAIDER REDEEMER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 245
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 265
-            }
-          ]
-        },
-        {
-          "id": "4c414e442053504545444552",
-          "name": "LAND SPEEDER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 105
-            }
-          ]
-        },
-        {
-          "id": "4c494252415249414e",
-          "name": "LIBRARIAN",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 75
-            }
-          ]
-        },
-        {
-          "id": "4c494252415249414e20494e2050484f424f532041524d4f5552",
-          "name": "LIBRARIAN IN PHOBOS ARMOUR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 75
-            }
-          ]
-        },
-        {
-          "id": "4c494252415249414e20494e205445524d494e41544f522041524d4f5552",
-          "name": "LIBRARIAN IN TERMINATOR ARMOUR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 80
-            }
-          ]
-        },
-        {
-          "id": "4c49455554454e414e54",
-          "name": "LIEUTENANT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 50
-            }
-          ]
-        },
-        {
-          "id": "4c49455554454e414e5420494e2050484f424f532041524d4f5552",
-          "name": "LIEUTENANT IN PHOBOS ARMOUR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 40
-            }
-          ]
-        },
-        {
-          "id": "4c49455554454e414e54205749544820434f4d42492d574541504f4e",
-          "name": "LIEUTENANT WITH COMBI-WEAPON",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 85
-            }
-          ]
-        },
-        {
-          "id": "4f55545249444552205351554144",
-          "name": "OUTRIDER SQUAD",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 80
-            },
-            {
-              "models": 6,
-              "points": 160
-            }
-          ]
-        },
-        {
-          "id": "524544454d50544f522044524541444e4f55474854",
-          "name": "REDEMPTOR DREADNOUGHT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 170
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "4d4143524f20504c41534d4120494e43494e455241544f52",
-              "name": "Macro plasma incinerator",
-              "points": 10
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 190
-            }
-          ]
-        },
-        {
-          "id": "524549564552205351554144",
-          "name": "REIVER SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 85
-            },
-            {
-              "models": 10,
-              "points": 165
-            }
-          ]
-        },
-        {
-          "id": "524550554c534f52",
-          "name": "REPULSOR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 190
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 210
-            }
-          ]
-        },
-        {
-          "id": "524550554c534f5220455845435554494f4e4552",
-          "name": "REPULSOR EXECUTIONER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 260
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "4845415659204c415345522044455354524f594552",
-              "name": "Heavy Laser Destroyer",
-              "points": 10
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 280
-            }
-          ]
-        },
-        {
-          "id": "5248494e4f",
-          "name": "RHINO",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 70
-            }
-          ],
-          "repeatFromCopy": 4,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 80
-            }
-          ]
-        },
-        {
-          "id": "53434f5554205351554144",
-          "name": "SCOUT SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 65
-            },
-            {
-              "models": 10,
-              "points": 120
-            }
-          ]
-        },
-        {
-          "id": "535445524e4755415244205645544552414e205351554144",
-          "name": "STERNGUARD VETERAN SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 105
-            },
-            {
-              "models": 10,
-              "points": 210
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 120
-            },
-            {
-              "models": 10,
-              "points": 225
-            }
-          ]
-        },
-        {
-          "id": "53544f524d2053504545444552204841494c535452494b45",
-          "name": "STORM SPEEDER HAILSTRIKE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 110
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 120
-            }
-          ]
-        },
-        {
-          "id": "53544f524d20535045454445522048414d4d4552535452494b45",
-          "name": "STORM SPEEDER HAMMERSTRIKE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 140
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 150
-            }
-          ]
-        },
-        {
-          "id": "53544f524d2053504545444552205448554e444552535452494b45",
-          "name": "STORM SPEEDER THUNDERSTRIKE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 140
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 150
-            }
-          ]
-        },
-        {
-          "id": "544543484d4152494e45",
-          "name": "TECHMARINE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 55
-            }
-          ]
-        },
-        {
-          "id": "5445524d494e41544f522041535341554c54205351554144",
-          "name": "TERMINATOR ASSAULT SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 170
-            },
-            {
-              "models": 10,
-              "points": 340
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "53544f524d20534849454c44",
-              "name": "Storm Shield",
-              "points": 5
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 210
-            },
-            {
-              "models": 10,
-              "points": 380
-            }
-          ]
-        },
-        {
-          "id": "5445524d494e41544f52205351554144",
-          "name": "TERMINATOR SQUAD",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 190
-            },
-            {
-              "models": 10,
-              "points": 380
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "4359434c4f4e45204d495353494c45204c41554e43484552",
-              "name": "Cyclone Missile Launcher",
-              "points": 10
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 230
-            },
-            {
-              "models": 10,
-              "points": 420
-            }
-          ]
-        },
-        {
-          "id": "5448554e4445524841574b2047554e53484950",
-          "name": "THUNDERHAWK GUNSHIP",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 850
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 950
-            }
-          ]
-        },
-        {
-          "id": "56414e4755415244205645544552414e2053515541442057495448204a554d50205041434b53",
-          "name": "VANGUARD VETERAN SQUAD WITH JUMP PACKS",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 110
-            },
-            {
-              "models": 10,
-              "points": 220
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 130
-            },
-            {
-              "models": 10,
-              "points": 240
-            }
-          ]
-        },
-        {
-          "id": "4b41495553204b4f4e4f52495553",
-          "name": "KAIUS KONORIUS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 100
-            }
-          ]
-        },
-        {
-          "id": "4d41524e4555532043414c474152",
-          "name": "MARNEUS CALGAR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 180
-            }
-          ]
-        },
-        {
-          "id": "524f424f555445204755494c4c494d414e",
-          "name": "ROBOUTE GUILLIMAN",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 415
-            }
-          ]
-        },
-        {
-          "id": "5649435452495820484f4e4f5552204755415244",
-          "name": "VICTRIX HONOUR GUARD",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 120
-            },
-            {
-              "models": 6,
-              "points": 250
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "42414e4e4552204f46204d41435241474745",
-              "name": "Banner of Macragge",
-              "points": 15
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 150
-            },
-            {
-              "models": 6,
-              "points": 280
-            }
-          ]
-        },
-        {
-          "id": "57415244454e53204f4620554c5452414d4152",
-          "name": "WARDENS OF ULTRAMAR",
-          "tiers": [
-            {
-              "models": 6,
-              "points": 115
-            }
-          ]
         }
       ]
     }
@@ -2503,27 +1442,17 @@
         {
           "id": "465552494f55532041535341554c5420285550475241444529",
           "name": "Furious Assault (Upgrade)",
-          "points": 10,
+          "points": 15,
           "description": "Adeptus Astartes Infantry unit only. This unit’s melee attacks have [Sustained Hits 1: non-Monster/Vehicle]."
         },
         {
           "id": "494d50455249554de28099532053574f5244",
           "name": "Imperium’s Sword",
-          "points": 20,
+          "points": 30,
           "description": "ADEPTUS ASTARTES model only. This model has the following weapon:"
         }
       ],
       "stratagems": [
-        {
-          "name": "Armour Of Contempt",
-          "cp": 1,
-          "category": "Assault Brethren",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
-        },
         {
           "name": "Duty In Death",
           "cp": 1,
@@ -2533,6 +1462,16 @@
           "when": "Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
           "target": "That ADEPTUS ASTARTES unit.",
           "effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if the assault doctrine is active for your unit:\n\nOn a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
+        },
+        {
+          "name": "Armour Of Contempt",
+          "cp": 1,
+          "category": "Assault Brethren",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
         },
         {
           "name": "Gene-Wrought Might",
@@ -2584,16 +1523,6 @@
       ],
       "stratagems": [
         {
-          "name": "Armour Of Contempt",
-          "cp": 1,
-          "category": "Blade of Ultramar",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
-        },
-        {
           "name": "Exemplary Vigilance",
           "cp": 1,
           "category": "Blade of Ultramar",
@@ -2602,16 +1531,6 @@
           "when": "Your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot.",
           "target": "That ADEPTUS ASTARTES unit.",
           "effect": "Your unit’s ranged attacks have [IGNORES COVER]."
-        },
-        {
-          "name": "Courage And Honour!",
-          "cp": 1,
-          "category": "Blade of Ultramar",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "Your unit’s melee attacks have [Lance]."
         },
         {
           "name": "Practical Tactics",
@@ -2634,6 +1553,16 @@
           "effect": "Attacks that target your unit with a S greater than this unit’s T have -1 to wound rolls."
         },
         {
+          "name": "Courage And Honour!",
+          "cp": 1,
+          "category": "Blade of Ultramar",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "Your unit’s melee attacks have [Lance]."
+        },
+        {
           "name": "Ultramarian Adaptivity",
           "cp": 1,
           "category": "Blade of Ultramar",
@@ -2642,12 +1571,22 @@
           "when": "Your Command phase.",
           "target": "One friendly ADEPTUS ASTARTES unit.",
           "effect": "Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase."
+        },
+        {
+          "name": "Armour Of Contempt",
+          "cp": 1,
+          "category": "Blade of Ultramar",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
         }
       ],
       "rules": [
         {
           "name": "Mastered Doctrines",
-          "description": "If your army includes a Marneus Calgar unit, you can select the assault doctrine/devastator doctrine/tactical doctrine each one additional time per battle."
+          "description": "If your army includes a Marneus Calgar unit, you can select the assault doctrine/devastator doctrine/tactical doctrine each one additional time per battle.\n\nRestrictions\n\nYour army can include Ultramarines units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter."
         }
       ]
     },
@@ -2683,6 +1622,46 @@
       ],
       "stratagems": [
         {
+          "name": "Unyielding Might",
+          "cp": 1,
+          "category": "Ceramite Sentinels",
+          "turn": "Either player’s turn",
+          "phase": "Command phase",
+          "when": "Command phase.",
+          "target": "One friendly ADEPTUS ASTARTES unit that is within range of an objective.",
+          "effect": "Your unit has +1 OC until the end of the turn."
+        },
+        {
+          "name": "Stand To The End",
+          "cp": 1,
+          "category": "Ceramite Sentinels",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit (excluding MONSTER/VEHICLE units).",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.\nOr: If your unit is entrenched, attacks that target your unit have -1 to wound rolls."
+        },
+        {
+          "name": "Augmented Targeting",
+          "cp": 1,
+          "category": "Ceramite Sentinels",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your Shooting phase or the Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to attack.",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "Your unit’s attacks have:\n\n[LETHAL HITS].\nOr: [SUSTAINED HITS 1].\nOr: If your unit is entrenched, [LETHAL HITS] and [SUSTAINED HITS 1]."
+        },
+        {
+          "name": "Priority Strike",
+          "cp": 1,
+          "category": "Ceramite Sentinels",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your Shooting phase or the Fight phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to attack.",
+          "target": "That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
+          "effect": "Your unit’s attacks that target a MONSTER/VEHICLE unit, have +1 to wound rolls."
+        },
+        {
           "name": "Evasive Repositioning",
           "cp": 1,
           "category": "Ceramite Sentinels",
@@ -2701,46 +1680,6 @@
           "when": "Fight phase, when a friendly entrenched ADEPTUS ASTARTES INFANTRY unit is selected to make a consolidation move.",
           "target": "That ADEPTUS ASTARTES INFANTRY unit.",
           "effect": "You can select the objective consolidation mode for that consolidation move, regardless of that consolidation move’s Before Moving restrictions.\n\nDesigner’s Note: This means your unit can move out of engagement range with enemy units, provided it meets the conditions of the objective consolidation mode."
-        },
-        {
-          "name": "Priority Strike",
-          "cp": 1,
-          "category": "Ceramite Sentinels",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your Shooting phase or the Fight phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to attack.",
-          "target": "That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
-          "effect": "Your unit’s attacks that target a MONSTER/VEHICLE unit, have +1 to wound rolls."
-        },
-        {
-          "name": "Augmented Targeting",
-          "cp": 1,
-          "category": "Ceramite Sentinels",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your Shooting phase or the Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to attack.",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "Your unit’s attacks have:\n\n[LETHAL HITS].\nOr: [SUSTAINED HITS 1].\nOr: If your unit is entrenched, [LETHAL HITS] and [SUSTAINED HITS 1]."
-        },
-        {
-          "name": "Stand To The End",
-          "cp": 1,
-          "category": "Ceramite Sentinels",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit (excluding MONSTER/VEHICLE units).",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.\nOr: If your unit is entrenched, attacks that target your unit have -1 to wound rolls."
-        },
-        {
-          "name": "Unyielding Might",
-          "cp": 1,
-          "category": "Ceramite Sentinels",
-          "turn": "Either player’s turn",
-          "phase": "Command phase",
-          "when": "Command phase.",
-          "target": "One friendly ADEPTUS ASTARTES unit that is within range of an objective.",
-          "effect": "Your unit has +1 OC until the end of the turn."
         }
       ],
       "rules": [
@@ -2774,16 +1713,6 @@
           "effect": "Your unit’s ranged attacks (excluding [DEVASTATING WOUNDS] attacks) have [ANTI-non-VEHICLE 4+]."
         },
         {
-          "name": "Kraken Rounds",
-          "cp": 1,
-          "category": "Deathwatch Support",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
-          "target": "That KILL TEAM unit.",
-          "effect": "Your unit’s ranged attacks have:\n\nHave +6\" R.\nHave +1 S."
-        },
-        {
           "name": "Dragonfire Rounds",
           "cp": 1,
           "category": "Deathwatch Support",
@@ -2792,6 +1721,16 @@
           "when": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
           "target": "That KILL TEAM unit.",
           "effect": "Your unit’s ranged attacks:\n\nCan re-roll wound rolls of 1.\nHave [IGNORES COVER]."
+        },
+        {
+          "name": "Kraken Rounds",
+          "cp": 1,
+          "category": "Deathwatch Support",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
+          "target": "That KILL TEAM unit.",
+          "effect": "Your unit’s ranged attacks have:\n\nHave +6\" R.\nHave +1 S."
         },
         {
           "name": "Blackstar Extraction",
@@ -2807,7 +1746,7 @@
       "rules": [
         {
           "name": "Mission Tactics",
-          "description": "Friendly KILL TEAM units with this ability have the following abilities:\n\nFuror Tactics\n\nIf the devastator doctrine is active for your unit, your unit’s attacks have [SUSTAINED HITS 1].\n\nMalleus Tactics\n\nIf the tactical doctrine is active for your unit, your unit’s attacks have [LETHAL HITS].\n\nPurgatus Tactics\n\nIf the assault doctrine is active for your unit, your unit’s attacks that target an enemy unit within 9\" of this unit have [PRECISION].\n\nDEATHWATCH ALLIES\n\nYou can include Deathwatch units in your army, even though they do not have the same Chapter faction keyword as other units in your army. The combined points value of such units cannot exceed 500 points.\n\nWhen mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition KILL TEAM units can only contain enhancements taken from this detachment.\n\nThis an exception to the Space Marine Chapters Army Rules."
+          "description": "Friendly KILL TEAM units with this ability have the following abilities:\n\nFuror Tactics\n\nIf the devastator doctrine is active for your unit, your unit’s attacks have [SUSTAINED HITS 1].\n\nMalleus Tactics\n\nIf the tactical doctrine is active for your unit, your unit’s attacks have [LETHAL HITS].\n\nPurgatus Tactics\n\nIf the assault doctrine is active for your unit, your unit’s attacks that target an enemy unit within 9\" of this unit have [PRECISION].\n\nDEATHWATCH ALLIES\n\nYou can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.\n\nWhen mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition DEATHWATCH units can only contain enhancements taken from this detachment.\n\nThis is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."
         }
       ]
     },
@@ -2831,16 +1770,6 @@
       ],
       "stratagems": [
         {
-          "name": "Armour Of Contempt",
-          "cp": 1,
-          "category": "Devastator Brethren",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
-        },
-        {
           "name": "Hail Of Vengeance",
           "cp": 2,
           "category": "Devastator Brethren",
@@ -2859,6 +1788,16 @@
           "when": "Your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot.",
           "target": "That ADEPTUS ASTARTES unit.",
           "effect": "Your unit’s ranged attacks have:\n\n[Ignores Cover].\nOr: If the devastator doctrine is active for your unit, [Ignores Cover] and +1 AP."
+        },
+        {
+          "name": "Armour Of Contempt",
+          "cp": 1,
+          "category": "Devastator Brethren",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
         }
       ],
       "rules": [
@@ -2899,6 +1838,36 @@
       ],
       "stratagems": [
         {
+          "name": "Crucible Of Battle",
+          "cp": 1,
+          "category": "Forgefather's Seekers",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your Shooting phase or the Fight phase, when a friendly Adeptus Astartes infantry unit is selected to attack an enemy unit within 6\".",
+          "target": "That ADEPTUS ASTARTES INFANTRY unit.",
+          "effect": "Your unit’s attacks can:\n\nRe-roll hit rolls of 1.\nRe-roll wound rolls of 1."
+        },
+        {
+          "name": "Immolation Protocols",
+          "cp": 1,
+          "category": "Forgefather's Seekers",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly Adeptus Astartes infantry unit is selected to attack.",
+          "target": "That ADEPTUS ASTARTES INFANTRY.",
+          "effect": "Your unit’s ranged [TORRENT] attacks have +1 AP."
+        },
+        {
+          "name": "Forged In Fire",
+          "cp": 1,
+          "category": "Forgefather's Seekers",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly engaged ADEPTUS ASTARTES unit is selected to shoot.",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "Your unit’s Torrent weapons:\n\nDo not have [Blast].\nHave [Close-Quarters].\nHave +1 A."
+        },
+        {
           "name": "Wrath And Ruin",
           "cp": 1,
           "category": "Forgefather's Seekers",
@@ -2919,16 +1888,6 @@
           "effect": "Select one visible enemy unit within 12\" of your unit. That enemy unit has -1 to charge rolls."
         },
         {
-          "name": "Immolation Protocols",
-          "cp": 1,
-          "category": "Forgefather's Seekers",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly Adeptus Astartes infantry unit is selected to attack.",
-          "target": "That ADEPTUS ASTARTES INFANTRY.",
-          "effect": "Your unit’s ranged [TORRENT] attacks have +1 AP."
-        },
-        {
           "name": "Burning Vengeance",
           "cp": 1,
           "category": "Forgefather's Seekers",
@@ -2937,26 +1896,6 @@
           "when": "Your opponent’s Shooting phase, when an enemy unit has shot a friendly Adeptus Astartes Transport unit.",
           "target": "One friendly ADEPTUS ASTARTES unit embarked within that ADEPTUS ASTARTES TRANSPORT unit.",
           "effect": "Your ADEPTUS ASTARTES unit can:\n\nMake a disembark move.\nShoot using normal shooting, but when doing so your unit can only target that enemy unit."
-        },
-        {
-          "name": "Crucible Of Battle",
-          "cp": 1,
-          "category": "Forgefather's Seekers",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your Shooting phase or the Fight phase, when a friendly Adeptus Astartes infantry unit is selected to attack an enemy unit within 6\".",
-          "target": "That ADEPTUS ASTARTES INFANTRY unit.",
-          "effect": "Your unit’s attacks can:\n\nRe-roll hit rolls of 1.\nRe-roll wound rolls of 1."
-        },
-        {
-          "name": "Forged In Fire",
-          "cp": 1,
-          "category": "Forgefather's Seekers",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly engaged ADEPTUS ASTARTES unit is selected to shoot.",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "Your unit’s Torrent weapons:\n\nDo not have [Blast].\nHave [Close-Quarters].\nHave +1 A."
         }
       ],
       "rules": [
@@ -2986,14 +1925,14 @@
       ],
       "stratagems": [
         {
-          "name": "Duty Is Never Done",
+          "name": "Aggressive Disembarkation",
           "cp": 1,
           "category": "Gauntlet Task Force",
           "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "End of the Fight phase.",
-          "target": "One friendly unengaged Adeptus Astartes Infantry unit that was eligible to fight this phase, is wholly within 6\" of a friendly Transport unit, and is eligible to embark within that TRANSPORT unit.",
-          "effect": "Your unit embarks within that TRANSPORT unit."
+          "phase": "Any phase",
+          "when": "Any phase, when a friendly ADEPTUS ASTARTES unit embarked within a Transport is selected to move.",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "While making that move, each model in your unit can be set up within the set-up distance of that TRANSPORT.\n\nThis allows you to set up your unit within the set-up distance of your TRANSPORT, instead of wholly within that distance."
         },
         {
           "name": "Storm And Secure",
@@ -3006,14 +1945,14 @@
           "effect": "Select one objective your unit is controlling. That objective is secured."
         },
         {
-          "name": "Aggressive Disembarkation",
+          "name": "Duty Is Never Done",
           "cp": 1,
           "category": "Gauntlet Task Force",
           "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase, when a friendly ADEPTUS ASTARTES unit embarked within a Transport is selected to move.",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "While making that move, each model in your unit can be set up within the set-up distance of that TRANSPORT.\n\nThis allows you to set up your unit within the set-up distance of your TRANSPORT, instead of wholly within that distance."
+          "phase": "Fight phase",
+          "when": "End of the Fight phase.",
+          "target": "One friendly unengaged Adeptus Astartes Infantry unit that was eligible to fight this phase, is wholly within 6\" of a friendly Transport unit, and is eligible to embark within that TRANSPORT unit.",
+          "effect": "Your unit embarks within that TRANSPORT unit."
         }
       ],
       "rules": [
@@ -3055,6 +1994,26 @@
       ],
       "stratagems": [
         {
+          "name": "Might Of Angels",
+          "cp": 1,
+          "category": "Gladius Task Force",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "Your unit’s melee attacks have [Lance]."
+        },
+        {
+          "name": "Adaptive Strategy",
+          "cp": 1,
+          "category": "Gladius Task Force",
+          "turn": "Your turn",
+          "phase": "Command phase",
+          "when": "Your Command phase.",
+          "target": "One friendly ADEPTUS ASTARTES unit.",
+          "effect": "Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase."
+        },
+        {
           "name": "Storm Of Devastation",
           "cp": 1,
           "category": "Gladius Task Force",
@@ -3093,26 +2052,6 @@
           "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
           "target": "That ADEPTUS ASTARTES unit.",
           "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
-        },
-        {
-          "name": "Might Of Angels",
-          "cp": 1,
-          "category": "Gladius Task Force",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "Your unit’s melee attacks have [Lance]."
-        },
-        {
-          "name": "Adaptive Strategy",
-          "cp": 1,
-          "category": "Gladius Task Force",
-          "turn": "Your turn",
-          "phase": "Command phase",
-          "when": "Your Command phase.",
-          "target": "One friendly ADEPTUS ASTARTES unit.",
-          "effect": "Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase."
         }
       ],
       "rules": [
@@ -3142,14 +2081,14 @@
       ],
       "stratagems": [
         {
-          "name": "Armoured Impact",
+          "name": "Purgation Push",
           "cp": 1,
           "category": "Gravis Linebreaker Force",
           "turn": "Your turn",
-          "phase": "Charge phase",
-          "when": "Your Charge phase, when a friendly Gravis unit ends a charge move.",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly Gravis unit has shot.",
           "target": "That GRAVIS unit.",
-          "effect": "When your unit ends a charge move, you can select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit engaged with that enemy unit:\n\nFor each 3+, that enemy unit suffers 1 mortal wound."
+          "effect": "If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective.\nYour unit is not eligible to declare a charge or embark within a Transport until the end of the turn."
         },
         {
           "name": "Annihilating Force",
@@ -3162,14 +2101,14 @@
           "effect": "Your unit’s attacks have [Lethal Hits]."
         },
         {
-          "name": "Purgation Push",
+          "name": "Armoured Impact",
           "cp": 1,
           "category": "Gravis Linebreaker Force",
           "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly Gravis unit has shot.",
+          "phase": "Charge phase",
+          "when": "Your Charge phase, when a friendly Gravis unit ends a charge move.",
           "target": "That GRAVIS unit.",
-          "effect": "If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective.\nYour unit is not eligible to declare a charge or embark within a Transport until the end of the turn."
+          "effect": "When your unit ends a charge move, you can select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit engaged with that enemy unit:\n\nFor each 3+, that enemy unit suffers 1 mortal wound."
         }
       ],
       "rules": [
@@ -3209,16 +2148,6 @@
           "effect": "Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll."
         },
         {
-          "name": "Stand Unyielding",
-          "cp": 1,
-          "category": "Gravis Siege Force",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "End of your Movement phase.",
-          "target": "One friendly Gravis unit.",
-          "effect": "Select one objective your unit is controlling. That objective is secured."
-        },
-        {
           "name": "Annihilating Force",
           "cp": 1,
           "category": "Gravis Siege Force",
@@ -3227,6 +2156,16 @@
           "when": "Your Shooting phase or the Fight phase, when a friendly Gravis unit is selected to attack.",
           "target": "That GRAVIS unit.",
           "effect": "Your unit’s attacks have [Lethal Hits]."
+        },
+        {
+          "name": "Stand Unyielding",
+          "cp": 1,
+          "category": "Gravis Siege Force",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "End of your Movement phase.",
+          "target": "One friendly Gravis unit.",
+          "effect": "Select one objective your unit is controlling. That objective is secured."
         }
       ],
       "rules": [
@@ -3256,16 +2195,6 @@
       ],
       "stratagems": [
         {
-          "name": "Adamantine Terror",
-          "cp": 1,
-          "category": "Ironclad Champions",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Start of the Fight phase.",
-          "target": "One friendly Dreadnought unit.",
-          "effect": "Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll."
-        },
-        {
           "name": "Upstoppable Advance",
           "cp": 1,
           "category": "Ironclad Champions",
@@ -3284,6 +2213,16 @@
           "when": "Your Shooting phase or the Fight phase, when a friendly Dreadnought unit is selected to attack.",
           "target": "That DREADNOUGHT unit.",
           "effect": "Your unit’s attacks have:\n\n[lethal hits].\nOr: [Sustained Hits 1]."
+        },
+        {
+          "name": "Adamantine Terror",
+          "cp": 1,
+          "category": "Ironclad Champions",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Start of the Fight phase.",
+          "target": "One friendly Dreadnought unit.",
+          "effect": "Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll."
         }
       ],
       "rules": [
@@ -3313,6 +2252,16 @@
       ],
       "stratagems": [
         {
+          "name": "Headhunter Doctrine",
+          "cp": 1,
+          "category": "Ironstorm Spearhead",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units) is selected to shoot.",
+          "target": "That ADEPTUS ASTARTES VEHICLE unit.",
+          "effect": "Your unit’s ranged attacks have [Lethal Hits: Monster/Vehicle]."
+        },
+        {
           "name": "Might Of The Machine Spirit",
           "cp": 1,
           "category": "Ironstorm Spearhead",
@@ -3331,16 +2280,6 @@
           "when": "Any phase, when a friendly Adeptus Astartes Vehicle unit suffers a mortal wound.",
           "target": "That ADEPTUS ASTARTES VEHICLE unit.",
           "effect": "Your unit has Feel No Pain 5+ against mortal wounds."
-        },
-        {
-          "name": "Headhunter Doctrine",
-          "cp": 1,
-          "category": "Ironstorm Spearhead",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units) is selected to shoot.",
-          "target": "That ADEPTUS ASTARTES VEHICLE unit.",
-          "effect": "Your unit’s ranged attacks have [Lethal Hits: Monster/Vehicle]."
         }
       ],
       "rules": [
@@ -3382,14 +2321,14 @@
       ],
       "stratagems": [
         {
-          "name": "Vengeful Animus",
+          "name": "Ancient Fury",
           "cp": 1,
           "category": "Medusa's Wrath",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit is destroyed, before rolling for deadly demise.",
-          "target": "That friendly ADEPTUS ASTARTES VEHICLE unit.",
-          "effect": "Change any deadly demise rolls made for this unit to an unmodified 6."
+          "turn": "Your turn",
+          "phase": "Command phase",
+          "when": "Your Command phase.",
+          "target": "One friendly ADEPTUS ASTARTES DREADNOUGHT unit.",
+          "effect": "Until the start of your next Command phase, your unit has:\n\n+1\" M.\n+1 T.\n+1 Ld.\n+1 OC.\n+1 to hit rolls."
         },
         {
           "name": "Spirits Of Iron",
@@ -3402,24 +2341,14 @@
           "effect": "Your unit has Feel no pain 5+ against mortal wounds."
         },
         {
-          "name": "Ancient Fury",
+          "name": "Methodical Brutality",
           "cp": 1,
           "category": "Medusa's Wrath",
-          "turn": "Your turn",
-          "phase": "Command phase",
-          "when": "Your Command phase.",
-          "target": "One friendly ADEPTUS ASTARTES DREADNOUGHT unit.",
-          "effect": "Until the start of your next Command phase, your unit has:\n\n+1\" M.\n+1 T.\n+1 Ld.\n+1 OC.\n+1 to hit rolls."
-        },
-        {
-          "name": "Unbowed Conviction",
-          "cp": 1,
-          "category": "Medusa's Wrath",
-          "turn": "Your turn",
-          "phase": "Command phase",
-          "when": "Your Command phase.",
-          "target": "One friendly ADEPTUS ASTARTES unit that is below starting strength.",
-          "effect": "Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:\n\nBS and WS.\nHit rolls and Wound rolls."
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your Shooting phase or the Fight phase when a friendly ADEPTUS ASTARTES unit is selected to attack.",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "Your unit’s attacks have [SUSTAINED HITS 1]."
         },
         {
           "name": "Power Of The Machine Spirit",
@@ -3432,20 +2361,30 @@
           "effect": "Your unit shoots using:\n\nSnap shooting.\nOr: If your unit is at half-strength/below half-strength, normal shooting.While doing so your unit can only target that enemy unit."
         },
         {
-          "name": "Methodical Brutality",
+          "name": "Vengeful Animus",
           "cp": 1,
           "category": "Medusa's Wrath",
           "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your Shooting phase or the Fight phase when a friendly ADEPTUS ASTARTES unit is selected to attack.",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "If your unit is a VEHICLE unit, have +1 to wound rolls."
+          "phase": "Any phase",
+          "when": "Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit is destroyed, before rolling for deadly demise.",
+          "target": "That friendly ADEPTUS ASTARTES VEHICLE unit.",
+          "effect": "Change any deadly demise rolls made for this unit to an unmodified 6."
+        },
+        {
+          "name": "Unbowed Conviction",
+          "cp": 1,
+          "category": "Medusa's Wrath",
+          "turn": "Your turn",
+          "phase": "Command phase",
+          "when": "Your Command phase.",
+          "target": "One friendly ADEPTUS ASTARTES unit that is below starting strength.",
+          "effect": "Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:\n\nBS and WS.\nHit rolls and Wound rolls."
         }
       ],
       "rules": [
         {
           "name": "Armoured Wrath",
-          "description": "Each time a friendly ADEPTUS ASTARTES unit is selected to shoot or selected to fight apply one of the following when resolving those attacks:\n\n■ If that unit is within 6\" of a friendly Cannok Var/Iron Father Feirros unit you can:\n\n■ Re-roll one hit roll.\n\n■ Re-roll one wound roll.\n\n■ Re-roll one damage roll.\n\n■ Otherwise you can:\n\n■ Re-roll one hit roll.\n\n■ Or: Re-roll one wound roll.\n\n■ Or: Re-roll one damage roll."
+          "description": "Each time a friendly ADEPTUS ASTARTES unit is selected to shoot or selected to fight apply one of the following when resolving those attacks:\n\n■ If that unit is within 6\" of a friendly Caanok Var/Iron Father Feirros unit you can:\n\n■ Re-roll one hit roll.\n\n■ Re-roll one wound roll.\n\n■ Re-roll one damage roll.\n\n■ Otherwise you can:\n\n■ Re-roll one hit roll.\n\n■ Or: Re-roll one wound roll.\n\n■ Or: Re-roll one damage roll.\n\nRestrictions\n\nYour army can include Iron Hands units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter."
         }
       ]
     },
@@ -3469,16 +2408,6 @@
       ],
       "stratagems": [
         {
-          "name": "Tactical Withdrawal",
-          "cp": 1,
-          "category": "Phobos Shadow Force",
-          "turn": "Opponent’s turn",
-          "phase": "Fight phase",
-          "when": "End of your opponent’s Fight phase.",
-          "target": "One friendly unengaged Phobos/Scout SQUAD unit.",
-          "effect": "Place your unit in strategic reserves."
-        },
-        {
           "name": "Mortis Snares",
           "cp": 1,
           "category": "Phobos Shadow Force",
@@ -3487,6 +2416,16 @@
           "when": "End of your Movement phase.",
           "target": "One friendly unengaged Phobos/Scout Squad unit.",
           "effect": "If your unit is controlling an objective, that objective is snared. While an objective is snared, when an enemy unit ends a move within range of that objective, roll one D6:\n\nOn a 2+, that enemy unit suffers D6 mortal wounds.\nThat objective is no longer snared."
+        },
+        {
+          "name": "Tactical Withdrawal",
+          "cp": 1,
+          "category": "Phobos Shadow Force",
+          "turn": "Opponent’s turn",
+          "phase": "Fight phase",
+          "when": "End of your opponent’s Fight phase.",
+          "target": "One friendly unengaged Phobos/Scout SQUAD unit.",
+          "effect": "Place your unit in strategic reserves."
         },
         {
           "name": "Strike From The Shadows",
@@ -3526,14 +2465,14 @@
       ],
       "stratagems": [
         {
-          "name": "Strike From The Shadows",
+          "name": "Umbral Evasion",
           "cp": 1,
           "category": "Phobos Shock Force",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your Shooting phase or the Fight phase, when a friendly hidden Phobos unit is selected to attack.",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Phobos unit.",
           "target": "That PHOBOS unit.",
-          "effect": "Your unit’s attacks have:\n\n+1 S.\n[Lethal Hits]."
+          "effect": "Ranged attacks that target your unit have -1 to hit rolls."
         },
         {
           "name": "Transhuman Reactions",
@@ -3546,14 +2485,14 @@
           "effect": "Your unit can make a normal move of:\n\nUp to D6\".\nOr: If the tactical doctrine is active for your unit, up to 6\"."
         },
         {
-          "name": "Umbral Evasion",
+          "name": "Strike From The Shadows",
           "cp": 1,
           "category": "Phobos Shock Force",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Phobos unit.",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your Shooting phase or the Fight phase, when a friendly hidden Phobos unit is selected to attack.",
           "target": "That PHOBOS unit.",
-          "effect": "Ranged attacks that target your unit have -1 to hit rolls."
+          "effect": "Your unit’s attacks have:\n\n+1 S.\n[Lethal Hits]."
         }
       ],
       "rules": [
@@ -3594,16 +2533,6 @@
         }
       ],
       "stratagems": [
-        {
-          "name": "Lay Low The Tyrants",
-          "cp": 1,
-          "category": "Shadowmark Talon",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to fight.",
-          "target": "That ADEPTUS ASTARTES INFANTRY.",
-          "effect": "Your unit’s melee attacks have [Precision]."
-        },
         {
           "name": "Feint And Thrust",
           "cp": 1,
@@ -3653,12 +2582,22 @@
           "when": "End of your opponent’s Fight phase.",
           "target": "One unengaged Adeptus Astartes Infantry unit.",
           "effect": "Place your unit in strategic reserves."
+        },
+        {
+          "name": "Lay Low The Tyrants",
+          "cp": 1,
+          "category": "Shadowmark Talon",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to fight.",
+          "target": "That ADEPTUS ASTARTES INFANTRY.",
+          "effect": "Your unit’s melee attacks have [Precision]."
         }
       ],
       "rules": [
         {
           "name": "Shadow Tactics",
-          "description": "Friendly ADEPTUS ASTARTES units have Stealth.\n\nFriendly Phobos/Scout Squad units have -3\" detection range.\n\nFriendly Aethon Shaan units have the following ability:\n\nUnparalleled Tactician: (Once per battle round, per army) When you use the Into Darkness stratagem, that use is -1CP."
+          "description": "In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly ADEPTUS ASTARTES units more than 12\" from that enemy unit have Stealth until that unit has shot.\n\nFriendly Phobos/Scout Squad units have -3\" detection range.\n\nFriendly Aethon Shaan units have the following ability:\n\nUnparalleled Tactician: (Once per battle round, per army) When you use the Into Darkness stratagem, that use is -1 CP.\n\nRestrictions\n\nYour army can include RAVEN GUARD units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter."
         }
       ]
     },
@@ -3693,24 +2632,14 @@
       ],
       "stratagems": [
         {
-          "name": "Flawless Riders",
+          "name": "Hunter's Instincts",
           "cp": 1,
           "category": "Spearpoint Task Force",
-          "turn": "Your turn",
-          "phase": "Movement or Charge phase",
-          "when": "Your Movement/Charge phase, when a friendly Adeptus Astartes mounted unit is selected to move or declares a charge.",
-          "target": "That ADEPTUS ASTARTES MOUNTED unit.",
-          "effect": "Your unit has Mobile."
-        },
-        {
-          "name": "Spear Thrust And Sabre Swing",
-          "cp": 1,
-          "category": "Spearpoint Task Force",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "Your unit’s melee attacks:\n\nHave [LETHAL HITS].\nOr: Have [LANCE].\nOr: If your unit has Mounted, have [LETHAL HITS] and [LANCE]."
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted/Speeder unit.",
+          "target": "That ADEPTUS ASTARTES INFANTRY/MOUNTED/SPEEDER unit.",
+          "effect": "Your unit can make a normal move of up to D3+3\"."
         },
         {
           "name": "Withdraw And Regroup",
@@ -3723,14 +2652,24 @@
           "effect": "Place your unit in strategic reserves."
         },
         {
-          "name": "Hunter's Instincts",
+          "name": "Spear Thrust And Sabre Swing",
           "cp": 1,
           "category": "Spearpoint Task Force",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted/Speeder unit.",
-          "target": "That ADEPTUS ASTARTES INFANTRY/MOUNTED/SPEEDER unit.",
-          "effect": "Your unit can make a normal move of up to D3+3\"."
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "Your unit’s melee attacks:\n\nHave [LETHAL HITS].\nOr: Have [LANCE].\nOr: If your unit has Mounted, have [LETHAL HITS] and [LANCE]."
+        },
+        {
+          "name": "Flawless Riders",
+          "cp": 1,
+          "category": "Spearpoint Task Force",
+          "turn": "Your turn",
+          "phase": "Movement or Charge phase",
+          "when": "Your Movement/Charge phase, when a friendly Adeptus Astartes mounted unit is selected to move or declares a charge.",
+          "target": "That ADEPTUS ASTARTES MOUNTED unit.",
+          "effect": "Your unit has Mobile."
         },
         {
           "name": "Mobile Lethality",
@@ -3780,14 +2719,14 @@
       ],
       "stratagems": [
         {
-          "name": "Wind-Swift Evasion",
+          "name": "Hurtling Targets",
           "cp": 1,
           "category": "Stormlance Task Force",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "End of the Fight phase.",
-          "target": "One friendly Adeptus Astartes Mounted unit that was eligible to fight this phase.",
-          "effect": "If your unit is unengaged, your unit can make a normal move.\nOr: If your unit is engaged, your unit can make a fall-back move."
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Mounted/Speeder unit.",
+          "target": "That ADEPTUS ASTARTES MOUNTED/SPEEDER unit.",
+          "effect": "Ranged attacks that target your unit have -1 to hit rolls."
         },
         {
           "name": "Sudden Onslaught",
@@ -3800,14 +2739,14 @@
           "effect": "Your unit can change its advance rolls to a 6."
         },
         {
-          "name": "Hurtling Targets",
+          "name": "Wind-Swift Evasion",
           "cp": 1,
           "category": "Stormlance Task Force",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Mounted/Speeder unit.",
-          "target": "That ADEPTUS ASTARTES MOUNTED/SPEEDER unit.",
-          "effect": "Ranged attacks that target your unit have -1 to hit rolls."
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "End of the Fight phase.",
+          "target": "One friendly Adeptus Astartes Mounted unit that was eligible to fight this phase.",
+          "effect": "If your unit is unengaged, your unit can make a normal move.\nOr: If your unit is engaged, your unit can make a fall-back move."
         }
       ],
       "rules": [
@@ -3837,16 +2776,6 @@
       ],
       "stratagems": [
         {
-          "name": "Armour Of Contempt",
-          "cp": 1,
-          "category": "Tactical Brethren",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
-          "target": "That ADEPTUS ASTARTES unit.",
-          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
-        },
-        {
           "name": "Domination Fire",
           "cp": 1,
           "category": "Tactical Brethren",
@@ -3865,6 +2794,16 @@
           "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted unit.",
           "target": "That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
           "effect": "Your unit can make a normal move of:\n\nUp to D6\".\nOr: If the tactical doctrine is active for your unit, up to 6\"."
+        },
+        {
+          "name": "Armour Of Contempt",
+          "cp": 1,
+          "category": "Tactical Brethren",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
+          "target": "That ADEPTUS ASTARTES unit.",
+          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
         }
       ],
       "rules": [
@@ -3894,16 +2833,6 @@
       ],
       "stratagems": [
         {
-          "name": "Tactical Focus",
-          "cp": 1,
-          "category": "Tacticus Attack Force",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when a friendly Tacticus unit is selected to make a consolidation move.",
-          "target": "That TACTICUS unit.",
-          "effect": "When making that consolidation move, your unit can move up to D3+3\"."
-        },
-        {
           "name": "Relentless Assault",
           "cp": 1,
           "category": "Tacticus Attack Force",
@@ -3922,6 +2851,16 @@
           "when": "Fight phase, when an enemy unit has fought.",
           "target": "One friendly Tacticus unit that is within range of an objective and is eligible to fight.",
           "effect": "Your unit has Fights First and must be the next unit you select to fight."
+        },
+        {
+          "name": "Tactical Focus",
+          "cp": 1,
+          "category": "Tacticus Attack Force",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, when a friendly Tacticus unit is selected to make a consolidation move.",
+          "target": "That TACTICUS unit.",
+          "effect": "When making that consolidation move, your unit can move up to D3+3\"."
         }
       ],
       "rules": [
@@ -3961,16 +2900,6 @@
           "effect": "Your unit’s ranged attacks (excluding [Blast] attacks) have:\n\n[Close-Quarters].\n[Ignores Cover]."
         },
         {
-          "name": "For The Emperor!",
-          "cp": 1,
-          "category": "Tacticus Firestorm Force",
-          "turn": "Either player’s turn",
-          "phase": "Command phase",
-          "when": "Command phase.",
-          "target": "One friendly Tacticus unit that is within range of an objective.",
-          "effect": "Your unit has +1 OC until the end of the turn."
-        },
-        {
           "name": "Relentless Assault",
           "cp": 1,
           "category": "Tacticus Firestorm Force",
@@ -3979,6 +2908,16 @@
           "when": "Your Shooting phase or the Fight phase, when a friendly Tacticus unit is selected to attack.",
           "target": "That TACTICUS unit.",
           "effect": "Your unit’s attacks have:\n\n[Sustained Hits 1: non-Monster/Vehicle].\nOr: [Lethal Hits: Monster/Vehicle]."
+        },
+        {
+          "name": "For The Emperor!",
+          "cp": 1,
+          "category": "Tacticus Firestorm Force",
+          "turn": "Either player’s turn",
+          "phase": "Command phase",
+          "when": "Command phase.",
+          "target": "One friendly Tacticus unit that is within range of an objective.",
+          "effect": "Your unit has +1 OC until the end of the turn."
         }
       ],
       "rules": [
@@ -4008,6 +2947,16 @@
       ],
       "stratagems": [
         {
+          "name": "Gunship Extraction",
+          "cp": 1,
+          "category": "Terminator Storm Force",
+          "turn": "Opponent’s turn",
+          "phase": "Fight phase",
+          "when": "End of your opponent’s Fight phase.",
+          "target": "One friendly unengaged adeptus astartes terminator unit.",
+          "effect": "Place your unit in strategic reserves."
+        },
+        {
           "name": "Tactical Dreadnought Fortitude",
           "cp": 2,
           "category": "Terminator Storm Force",
@@ -4026,16 +2975,6 @@
           "when": "Your Shooting phase, when a friendly adeptus astartes Terminator unit is selected to shoot.",
           "target": "That ADEPTUS ASTARTES TERMINATOR unit.",
           "effect": "Your unit’s ranged attacks have:\n\n[Lethal Hits].\n[Sustained Hits 1]."
-        },
-        {
-          "name": "Gunship Extraction",
-          "cp": 1,
-          "category": "Terminator Storm Force",
-          "turn": "Opponent’s turn",
-          "phase": "Fight phase",
-          "when": "End of your opponent’s Fight phase.",
-          "target": "One friendly unengaged adeptus astartes terminator unit.",
-          "effect": "Place your unit in strategic reserves."
         }
       ],
       "rules": [

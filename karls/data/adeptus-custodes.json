@@ -1,8 +1,8 @@
 {
   "slug": "adeptus-custodes",
   "name": "Adeptus Custodes",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -38,14 +38,14 @@
           "tiers": [
             {
               "models": 3,
-              "points": 285
+              "points": 270
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 3,
-              "points": 315
+              "points": 300
             }
           ]
         },
@@ -55,14 +55,14 @@
           "tiers": [
             {
               "models": 3,
-              "points": 275
+              "points": 260
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 3,
-              "points": 305
+              "points": 290
             }
           ]
         },
@@ -89,14 +89,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 175
+              "points": 165
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 195
+              "points": 185
             }
           ]
         },
@@ -157,14 +157,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 220
+              "points": 230
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 250
+              "points": 260
             }
           ]
         },
@@ -174,14 +174,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 225
+              "points": 210
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 245
+              "points": 230
             }
           ]
         },
@@ -191,14 +191,14 @@
           "tiers": [
             {
               "models": 3,
-              "points": 240
+              "points": 230
             }
           ],
           "repeatFromCopy": 4,
           "repeatTiers": [
             {
               "models": 3,
-              "points": 270
+              "points": 260
             }
           ]
         },
@@ -208,22 +208,22 @@
           "tiers": [
             {
               "models": 2,
-              "points": 200
+              "points": 190
             },
             {
               "models": 3,
-              "points": 295
+              "points": 285
             }
           ],
-          "repeatFromCopy": 2,
+          "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 2,
-              "points": 230
+              "points": 220
             },
             {
               "models": 3,
-              "points": 325
+              "points": 315
             }
           ]
         },
@@ -233,10 +233,10 @@
           "tiers": [
             {
               "models": 2,
-              "points": 260
+              "points": 250
             }
           ],
-          "repeatFromCopy": 2,
+          "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 2,
@@ -267,6 +267,13 @@
           "tiers": [
             {
               "models": 1,
+              "points": 125
+            }
+          ],
+          "repeatFromCopy": 3,
+          "repeatTiers": [
+            {
+              "models": 1,
               "points": 135
             }
           ]
@@ -277,14 +284,14 @@
           "tiers": [
             {
               "models": 3,
-              "points": 240
+              "points": 230
             }
           ],
           "repeatFromCopy": 4,
           "repeatTiers": [
             {
               "models": 3,
-              "points": 270
+              "points": 260
             }
           ]
         },
@@ -301,7 +308,7 @@
             {
               "id": "5052414553494449554d20534849454c44",
               "name": "Praesidium Shield",
-              "points": 25
+              "points": 35
             }
           ],
           "repeatFromCopy": 2,
@@ -318,14 +325,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 185
+              "points": 175
             }
           ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 205
+              "points": 195
             }
           ]
         },
@@ -352,14 +359,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 280
+              "points": 290
             }
           ],
-          "repeatFromCopy": 2,
+          "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 310
+              "points": 320
             }
           ]
         },
@@ -369,7 +376,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 265
+              "points": 280
             }
           ]
         },
@@ -379,14 +386,14 @@
           "tiers": [
             {
               "models": 3,
-              "points": 255
+              "points": 230
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 3,
-              "points": 280
+              "points": 255
             }
           ]
         },
@@ -420,7 +427,7 @@
               "points": 330
             }
           ],
-          "repeatFromCopy": 2,
+          "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 2,
@@ -529,355 +536,6 @@
               "points": 110
             }
           ]
-        },
-        {
-          "id": "424c414445204348414d50494f4e",
-          "name": "BLADE CHAMPION",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 175
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 195
-            }
-          ]
-        },
-        {
-          "id": "43414c414449555320414e4e4948494c41544f522047524156e2809154414e4b",
-          "name": "CALADIUS ANNIHILATOR GRAV‑TANK",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 250
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 280
-            }
-          ]
-        },
-        {
-          "id": "43414c414449555320475241562d54414e4b",
-          "name": "CALADIUS GRAV-TANK",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 230
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 260
-            }
-          ]
-        },
-        {
-          "id": "434f4e54454d50544f522d414348494c4c55532044524541444e4f55474854",
-          "name": "CONTEMPTOR-ACHILLUS DREADNOUGHT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 230
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 260
-            }
-          ]
-        },
-        {
-          "id": "434f4e54454d50544f522d47414c415455532044524541444e4f55474854",
-          "name": "CONTEMPTOR-GALATUS DREADNOUGHT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 220
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 250
-            }
-          ]
-        },
-        {
-          "id": "434f524f4e555320475241562d43415252494552",
-          "name": "CORONUS GRAV-CARRIER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 225
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 245
-            }
-          ]
-        },
-        {
-          "id": "435553544f4449414e20475541524420534f44414c495459",
-          "name": "CUSTODIAN GUARD SODALITY",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 240
-            }
-          ],
-          "repeatFromCopy": 4,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 270
-            }
-          ]
-        },
-        {
-          "id": "435553544f4449414e2057415244454e53",
-          "name": "CUSTODIAN WARDENS",
-          "tiers": [
-            {
-              "models": 2,
-              "points": 200
-            },
-            {
-              "models": 3,
-              "points": 295
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 2,
-              "points": 230
-            },
-            {
-              "models": 3,
-              "points": 325
-            }
-          ]
-        },
-        {
-          "id": "47595246414c434f4e204a455442494b4520534f44414c495459",
-          "name": "GYRFALCON JETBIKE SODALITY",
-          "tiers": [
-            {
-              "models": 2,
-              "points": 260
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 2,
-              "points": 280
-            }
-          ]
-        },
-        {
-          "id": "4f52494f4e2041535341554c542044524f5053484950",
-          "name": "ORION ASSAULT DROPSHIP",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 690
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 740
-            }
-          ]
-        },
-        {
-          "id": "50414c4c415320475241562d41545441434b",
-          "name": "PALLAS GRAV-ATTACK",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 135
-            }
-          ]
-        },
-        {
-          "id": "53454e54494e454c20475541524420534f44414c495459",
-          "name": "SENTINEL GUARD SODALITY",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 240
-            }
-          ],
-          "repeatFromCopy": 4,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 270
-            }
-          ]
-        },
-        {
-          "id": "534849454c442d4341505441494e",
-          "name": "SHIELD-CAPTAIN",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 180
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "5052414553494449554d20534849454c44",
-              "name": "Praesidium Shield",
-              "points": 25
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 200
-            }
-          ]
-        },
-        {
-          "id": "534849454c442d4341505441494e20494e20414c4c41525553205445524d494e41544f522041524d4f5552",
-          "name": "SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 185
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 205
-            }
-          ]
-        },
-        {
-          "id": "534849454c442d4341505441494e204f4e204441574e4541474c45204a455442494b45",
-          "name": "SHIELD-CAPTAIN ON DAWNEAGLE JETBIKE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 205
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 225
-            }
-          ]
-        },
-        {
-          "id": "54454c454d4f4e2048454156592044524541444e4f55474854",
-          "name": "TELEMON HEAVY DREADNOUGHT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 280
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 310
-            }
-          ]
-        },
-        {
-          "id": "5452414a414e4e2056414c4f524953",
-          "name": "TRAJANN VALORIS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 265
-            }
-          ]
-        },
-        {
-          "id": "56454e41544152492057495448204b494e455449432044455354524f59455253",
-          "name": "VENATARI WITH KINETIC DESTROYERS",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 255
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 280
-            }
-          ]
-        },
-        {
-          "id": "56454e41544152492057495448205645525554554d204c414e434553",
-          "name": "VENATARI WITH VERUTUM LANCES",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 270
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 300
-            }
-          ]
-        },
-        {
-          "id": "5645525455532050524145544f5253",
-          "name": "VERTUS PRAETORS",
-          "tiers": [
-            {
-              "models": 2,
-              "points": 220
-            },
-            {
-              "models": 3,
-              "points": 330
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 2,
-              "points": 240
-            },
-            {
-              "models": 3,
-              "points": 350
-            }
-          ]
         }
       ]
     }
@@ -903,6 +561,16 @@
       ],
       "stratagems": [
         {
+          "name": "Tip Of The Talon",
+          "cp": 1,
+          "category": "Aquilan Shield",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly Adeptus Custodes unit is selected to shoot.",
+          "target": "That ADEPTUS CUSTODES unit.",
+          "effect": "Your unit’s ranged attacks that target an enemy unit within 9\" of your unit have +1 S."
+        },
+        {
           "name": "Rapid Reactions",
           "cp": 1,
           "category": "Aquilan Shield",
@@ -921,16 +589,6 @@
           "when": "Your Movement phase, when a friendly Adeptus Custodes unit is selected to make a fall-back move.",
           "target": "That ADEPTUS CUSTODES unit.",
           "effect": "That move does not prevent your unit from being eligible to shoot/declare a charge."
-        },
-        {
-          "name": "Tip Of The Talon",
-          "cp": 1,
-          "category": "Aquilan Shield",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly Adeptus Custodes unit is selected to shoot.",
-          "target": "That ADEPTUS CUSTODES unit.",
-          "effect": "Your unit’s ranged attacks that target an enemy unit within 9\" of your unit have +1 S."
         }
       ],
       "rules": [
@@ -960,7 +618,7 @@
         {
           "id": "5355504552494f52204352454154494f4e",
           "name": "Superior Creation",
-          "points": 30,
+          "points": 35,
           "description": "Adeptus Custodes Infantry model only. (Once per battle, per army) At the end of a phase in which this model is destroyed, roll one D6:\n\n■ On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining."
         }
       ],
@@ -1014,6 +672,16 @@
       ],
       "stratagems": [
         {
+          "name": "Lightning Wrath",
+          "cp": 1,
+          "category": "Dread Host",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, when a friendly Adeptus Custodes unit is selected to make a pile-in move.",
+          "target": "That ADEPTUS CUSTODES unit.",
+          "effect": "When making that pile-in move, your unit can move up to D3+3\"."
+        },
+        {
           "name": "Golden Light Of The Moiraides",
           "cp": 2,
           "category": "Dread Host",
@@ -1032,16 +700,6 @@
           "when": "Your Movement phase, when a friendly Adeptus Custodes unit ends an advance move.",
           "target": "That ADEPTUS CUSTODES unit.",
           "effect": "That advance move does not prevent your unit from being eligible to declare a charge."
-        },
-        {
-          "name": "Lightning Wrath",
-          "cp": 1,
-          "category": "Dread Host",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when a friendly Adeptus Custodes unit is selected to make a pile-in move.",
-          "target": "That ADEPTUS CUSTODES unit.",
-          "effect": "When making that pile-in move, your unit can move up to D3+3\"."
         }
       ],
       "rules": [
@@ -1081,16 +739,6 @@
           "effect": "Your unit’s melee attacks can ignore modifiers to hit rolls and wound rolls."
         },
         {
-          "name": "Slayers Of Nightmares",
-          "cp": 1,
-          "category": "Emissaries Imperatus",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when a friendly Adeptus Custodes unit is selected to fight.",
-          "target": "That ADEPTUS CUSTODES unit.",
-          "effect": "Your unit’s melee attacks that target a unit with a T greater than this unit’s T have +1 to wound rolls."
-        },
-        {
           "name": "Selfless Service",
           "cp": 1,
           "category": "Emissaries Imperatus",
@@ -1099,6 +747,16 @@
           "when": "End of your opponent’s Charge phase.",
           "target": "One friendly unengaged Adeptus Custodes unit within 6\" of an enemy unit. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit.",
           "effect": "Declare a charge with your unit:\n\nWhen making the charge roll, if the result is greater than 6 (after modifiers), change it to 6.\nWhen selecting charge targets, you can select any enemy units that are within 6\" of your unit and within the maximum distance."
+        },
+        {
+          "name": "Slayers Of Nightmares",
+          "cp": 1,
+          "category": "Emissaries Imperatus",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, when a friendly Adeptus Custodes unit is selected to fight.",
+          "target": "That ADEPTUS CUSTODES unit.",
+          "effect": "Your unit’s melee attacks that target a unit with a T greater than this unit’s T have +1 to wound rolls."
         }
       ],
       "rules": [
@@ -1128,14 +786,15 @@
       ],
       "stratagems": [
         {
-          "name": "Impenetrable Bastion",
+          "name": "Superhuman Focus",
           "cp": 1,
           "category": "Emperor's Chosen",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "End of your Movement phase.",
-          "target": "One friendly Adeptus Custodes unit (excluding Monster/Vehicle units).",
-          "effect": "Select one objective your unit is controlling. That objective is secured."
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "End of any phase.",
+          "target": "One friendly Adeptus Custodes unit that is not readied.",
+          "effect": "Your unit is readied.",
+          "restrictions": "You cannot select the same unit as the target of this stratagem more than once per battle round."
         },
         {
           "name": "In Auramite Clad",
@@ -1148,15 +807,14 @@
           "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
         },
         {
-          "name": "Superhuman Focus",
+          "name": "Impenetrable Bastion",
           "cp": 1,
           "category": "Emperor's Chosen",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "End of any phase.",
-          "target": "One friendly Adeptus Custodes unit that is not readied.",
-          "effect": "Your unit is readied.",
-          "restrictions": "You cannot select the same unit as the target of this stratagem more than once per battle round."
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "End of your Movement phase.",
+          "target": "One friendly Adeptus Custodes unit (excluding Monster/Vehicle units).",
+          "effect": "Select one objective your unit is controlling. That objective is secured."
         }
       ],
       "rules": [
@@ -1236,14 +894,14 @@
           "effect": "When an enemy model engaged with your unit selects targets, if that enemy model does not select your unit as the target of all of its attacks, that enemy model’s attacks have:\n\n-1 to hit rolls.\n-1 to wound rolls."
         },
         {
-          "name": "Unlimited Endurance",
+          "name": "In Auramite Clad",
           "cp": 1,
           "category": "Guardians of the Throne",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, when a friendly Adeptus Custodes unit ends an advance move.",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Custodes unit (excluding Custodian Wardens units).",
           "target": "That ADEPTUS CUSTODES unit.",
-          "effect": "Until the end of the turn:\n\nYour unit’s ranged attacks have [Assault].\nThat advance move does not prevent your unit from being eligible to declare a charge."
+          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
         },
         {
           "name": "Swift As The Eagle",
@@ -1256,14 +914,14 @@
           "effect": "Your unit can make a normal move of up to D3+3\"."
         },
         {
-          "name": "In Auramite Clad",
+          "name": "Unlimited Endurance",
           "cp": 1,
           "category": "Guardians of the Throne",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Custodes unit (excluding Custodian Wardens units).",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase, when a friendly Adeptus Custodes unit ends an advance move.",
           "target": "That ADEPTUS CUSTODES unit.",
-          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
+          "effect": "Until the end of the turn:\n\nYour unit’s ranged attacks have [Assault].\nThat advance move does not prevent your unit from being eligible to declare a charge."
         },
         {
           "name": "Prime Target",
@@ -1303,6 +961,16 @@
       ],
       "stratagems": [
         {
+          "name": "Swift As The Eagle",
+          "cp": 1,
+          "category": "Honoured Companions",
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Trusted Sentinel unit.",
+          "target": "That TRUSTED SENTINEL unit.",
+          "effect": "Your unit can make a normal move of up to D3+3\"."
+        },
+        {
           "name": "Avenge The Fallen",
           "cp": 1,
           "category": "Honoured Companions",
@@ -1321,16 +989,6 @@
           "when": "Fight phase, when a friendly Trusted Sentinel unit is selected to make a consolidation move.",
           "target": "That TRUSTED SENTINEL unit.",
           "effect": "You can select the objective consolidation mode for that consolidation move, regardless of that consolidation move’s Before Moving restrictions.\n\nThis means your unit can move out of engagement range with enemy units, provided it meets the conditions of the objective consolidation mode."
-        },
-        {
-          "name": "Swift As The Eagle",
-          "cp": 1,
-          "category": "Honoured Companions",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Trusted Sentinel unit.",
-          "target": "That TRUSTED SENTINEL unit.",
-          "effect": "Your unit can make a normal move of up to D3+3\"."
         }
       ],
       "rules": [
@@ -1370,16 +1028,6 @@
           "effect": "Your unit has +2 to charge rolls."
         },
         {
-          "name": "Unleash The Lions",
-          "cp": 1,
-          "category": "Lions of the Emperor",
-          "turn": "Your turn",
-          "phase": "Command phase",
-          "when": "Your Command phase.",
-          "target": "One friendly Adeptus Custodes Terminator unit that has 2+ models.",
-          "effect": "Your unit is split into separate units, each containing one model. These new units each have a starting strength of 1."
-        },
-        {
           "name": "Vigil Unending",
           "cp": 2,
           "category": "Lions of the Emperor",
@@ -1388,6 +1036,16 @@
           "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Custodes Terminator unit.",
           "target": "That ADEPTUS CUSTODES TERMINATOR unit.",
           "effect": "Attacks that target your unit have -1 D until that enemy unit has attacked."
+        },
+        {
+          "name": "Unleash The Lions",
+          "cp": 1,
+          "category": "Lions of the Emperor",
+          "turn": "Your turn",
+          "phase": "Command phase",
+          "when": "Your Command phase.",
+          "target": "One friendly Adeptus Custodes Terminator unit that has 2+ models.",
+          "effect": "One model remains in your unit (that model must be a CHARACTER model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. These units (including your original unit) each have a starting strength of 1. Any ‘once per battle’ abilities your original unit has already used cannot be used again by the new units.\n\nThe new units do not have any of the persisting effects of your original unit (e.g. if your unit was selected as an enemy Blade Champion’s mark, only your original unit is that unit's mark). Models from your original unit that had lost any wounds do not regain any lost wounds, models with enhancements still have those enhancements, and if one of those models was your WARLORD, that model is still your WARLORD."
         }
       ],
       "rules": [
@@ -1405,7 +1063,7 @@
         {
           "id": "4155475552592055504c494e4b20284f4e45205045522041524d592920285550475241444529",
           "name": "Augury Uplink (one per army) (Upgrade)",
-          "points": 30,
+          "points": 40,
           "description": "Adeptus Custodes Dreadnought model only. This model has Feel No Pain 5+."
         },
         {
@@ -1417,16 +1075,6 @@
       ],
       "stratagems": [
         {
-          "name": "Unstoppable Momentum",
-          "cp": 1,
-          "category": "Might of the Moritoi",
-          "turn": "Your turn",
-          "phase": "Movement or Charge phase",
-          "when": "Your Movement/Charge phase, when a friendly Adeptus Custodes Dreadnought unit is selected to move or declares a charge.",
-          "target": "That ADEPTUS CUSTODES DREADNOUGHT unit.",
-          "effect": "Your unit has Mobile."
-        },
-        {
           "name": "Honoured Interred",
           "cp": 1,
           "category": "Might of the Moritoi",
@@ -1435,6 +1083,16 @@
           "when": "Your Shooting phase or the Fight phase.",
           "target": "One friendly Adeptus Custodes Dreadnought unit.",
           "effect": "Your unit has the following ability:\nHonoured Interred (Aura): Friendly Adeptus Custodes units within 6\" of this unit can re-roll hit rolls of 1."
+        },
+        {
+          "name": "Unstoppable Momentum",
+          "cp": 1,
+          "category": "Might of the Moritoi",
+          "turn": "Your turn",
+          "phase": "Movement or Charge phase",
+          "when": "Your Movement/Charge phase, when a friendly Adeptus Custodes Dreadnought unit is selected to move or declares a charge.",
+          "target": "That ADEPTUS CUSTODES DREADNOUGHT unit.",
+          "effect": "Your unit has Mobile."
         },
         {
           "name": "Unceasing Onslaught",
@@ -1474,16 +1132,6 @@
       ],
       "stratagems": [
         {
-          "name": "Psy-Chaff Volley",
-          "cp": 1,
-          "category": "Null Maiden Vigil",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly Prosecutor squad unit has shot.",
-          "target": "That PROSECUTOR SQUAD unit.",
-          "effect": "Select one enemy unit hit by those attacks. That unit is prosecuted until the end of the turn:\n\nAttacks that target a prosecuted unit have +1 AP."
-        },
-        {
           "name": "Purgation Sweep",
           "cp": 1,
           "category": "Null Maiden Vigil",
@@ -1492,6 +1140,16 @@
           "when": "Your Shooting phase, when a friendly Witchseeker squad unit is selected to shoot.",
           "target": "That WITCHSEEKER SQUAD unit.",
           "effect": "Your unit’s [Torrent] attacks have:\n\n+1 A.\nOr: If those attacks target a PSYKER/battle-shocked unit, +2 A."
+        },
+        {
+          "name": "Psy-Chaff Volley",
+          "cp": 1,
+          "category": "Null Maiden Vigil",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly Prosecutor squad unit has shot.",
+          "target": "That PROSECUTOR SQUAD unit.",
+          "effect": "Select one enemy unit hit by those attacks. That unit is prosecuted until the end of the turn:\n\nAttacks that target a prosecuted unit have +1 AP."
         },
         {
           "name": "Anathema Blademastery",
@@ -1531,16 +1189,6 @@
       ],
       "stratagems": [
         {
-          "name": "Indomitable Guardians",
-          "cp": 1,
-          "category": "Shadowkeepers",
-          "turn": "Opponent’s turn",
-          "phase": "Fight phase",
-          "when": "Your opponent’s Fight phase, when an enemy unit has fought.",
-          "target": "One friendly Adeptus Custodes unit that is within range of an objective and is eligible to fight.",
-          "effect": "Your unit has Fights First and must be the next unit you select to fight."
-        },
-        {
           "name": "No Escape",
           "cp": 2,
           "category": "Shadowkeepers",
@@ -1559,6 +1207,16 @@
           "when": "Fight phase, when a friendly Adeptus Custodes Infantry unit is selected to fight.",
           "target": "That ADEPTUS CUSTODES unit.",
           "effect": "Your unit’s melee attacks have [Lethal Hits: Character/Monster]."
+        },
+        {
+          "name": "Indomitable Guardians",
+          "cp": 1,
+          "category": "Shadowkeepers",
+          "turn": "Opponent’s turn",
+          "phase": "Fight phase",
+          "when": "Your opponent’s Fight phase, when an enemy unit has fought.",
+          "target": "One friendly Adeptus Custodes unit that is within range of an objective and is eligible to fight.",
+          "effect": "Your unit has Fights First and must be the next unit you select to fight."
         }
       ],
       "rules": [
@@ -1588,16 +1246,6 @@
       ],
       "stratagems": [
         {
-          "name": "At Spear's Length",
-          "cp": 1,
-          "category": "Solar Watch",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, when a friendly Adeptus Custodes unit is selected to make a fall-back move.",
-          "target": "That ADEPTUS CUSTODES unit.",
-          "effect": "That fall-back move does not prevent your unit from being eligible to shoot."
-        },
-        {
           "name": "Gravimetric Grenade",
           "cp": 1,
           "category": "Solar Watch",
@@ -1616,6 +1264,16 @@
           "when": "Your Movement phase, when a friendly Adeptus Custodes unit is selected to move.",
           "target": "That ADEPTUS CUSTODES unit.",
           "effect": "Until the end of the turn, your unit can ignore modifiers to your unit’s:\n\nM.\nAdvance rolls and charge rolls."
+        },
+        {
+          "name": "At Spear's Length",
+          "cp": 1,
+          "category": "Solar Watch",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase, when a friendly Adeptus Custodes unit is selected to make a fall-back move.",
+          "target": "That ADEPTUS CUSTODES unit.",
+          "effect": "That fall-back move does not prevent your unit from being eligible to shoot."
         }
       ],
       "rules": [

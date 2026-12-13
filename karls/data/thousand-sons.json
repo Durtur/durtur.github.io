@@ -1,8 +1,8 @@
 {
   "slug": "thousand-sons",
   "name": "Thousand Sons",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -13,7 +13,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 105
+              "points": 95
             }
           ]
         },
@@ -101,14 +101,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 185
+              "points": 175
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 195
+              "points": 185
             }
           ]
         },
@@ -118,7 +118,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 170
+              "points": 185
             }
           ]
         },
@@ -128,10 +128,10 @@
           "tiers": [
             {
               "models": 1,
-              "points": 170
+              "points": 160
             }
           ],
-          "repeatFromCopy": 2,
+          "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
@@ -152,7 +152,7 @@
             {
               "id": "4841444553204c415343414e4e4f4e",
               "name": "Hades Lascannon",
-              "points": 15
+              "points": 10
             },
             {
               "id": "484541565920524541504552204155544f43414e4e4f4e",
@@ -184,7 +184,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 95
+              "points": 85
             }
           ]
         },
@@ -218,7 +218,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 110
+              "points": 100
             }
           ]
         },
@@ -228,7 +228,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 175
+              "points": 160
             }
           ]
         },
@@ -238,7 +238,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 105
+              "points": 100
             }
           ]
         },
@@ -248,7 +248,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 455
+              "points": 440
             }
           ]
         },
@@ -292,22 +292,22 @@
           "tiers": [
             {
               "models": 5,
-              "points": 115
+              "points": 105
             },
             {
               "models": 10,
-              "points": 210
+              "points": 190
             }
           ],
           "repeatFromCopy": 4,
           "repeatTiers": [
             {
               "models": 5,
-              "points": 125
+              "points": 115
             },
             {
               "models": 10,
-              "points": 220
+              "points": 200
             }
           ]
         },
@@ -317,7 +317,7 @@
           "tiers": [
             {
               "models": 5,
-              "points": 200
+              "points": 190
             },
             {
               "models": 10,
@@ -328,7 +328,7 @@
           "repeatTiers": [
             {
               "models": 5,
-              "points": 240
+              "points": 230
             },
             {
               "models": 10,
@@ -367,14 +367,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 100
+              "points": 95
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 110
+              "points": 105
             }
           ]
         },
@@ -482,7 +482,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 305
+              "points": 285
             }
           ]
         },
@@ -492,14 +492,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 320
+              "points": 310
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 340
+              "points": 330
             }
           ]
         },
@@ -509,7 +509,7 @@
           "tiers": [
             {
               "models": 10,
-              "points": 115
+              "points": 105
             }
           ]
         },
@@ -526,385 +526,6 @@
               "points": 160
             }
           ]
-        },
-        {
-          "id": "4348414f53205248494e4f",
-          "name": "CHAOS RHINO",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 80
-            }
-          ],
-          "repeatFromCopy": 4,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 90
-            }
-          ]
-        },
-        {
-          "id": "4348414f5320535041574e",
-          "name": "CHAOS SPAWN",
-          "tiers": [
-            {
-              "models": 2,
-              "points": 65
-            }
-          ]
-        },
-        {
-          "id": "4348414f532056494e44494341544f52",
-          "name": "CHAOS VINDICATOR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 185
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 195
-            }
-          ]
-        },
-        {
-          "id": "4441454d4f4e205052494e4345204f4620545a45454e544348",
-          "name": "DAEMON PRINCE OF TZEENTCH",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 170
-            }
-          ]
-        },
-        {
-          "id": "4441454d4f4e205052494e4345204f4620545a45454e54434820574954482057494e4753",
-          "name": "DAEMON PRINCE OF TZEENTCH WITH WINGS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 170
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 180
-            }
-          ]
-        },
-        {
-          "id": "444546494c4552",
-          "name": "DEFILER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 300
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "4841444553204c415343414e4e4f4e",
-              "name": "Hades Lascannon",
-              "points": 15
-            },
-            {
-              "id": "484541565920524541504552204155544f43414e4e4f4e",
-              "name": "Heavy Reaper Autocannon",
-              "points": 15
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 350
-            }
-          ]
-        },
-        {
-          "id": "4558414c54454420534f524345524552",
-          "name": "EXALTED SORCERER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 100
-            }
-          ]
-        },
-        {
-          "id": "4558414c54454420534f524345524552204f4e2044495343204f4620545a45454e544348",
-          "name": "EXALTED SORCERER ON DISC OF TZEENTCH",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 95
-            }
-          ]
-        },
-        {
-          "id": "464f5247454649454e44",
-          "name": "FORGEFIEND",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 135
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "4543544f504c41534d412043414e4e4f4e",
-              "name": "Ectoplasma cannon",
-              "points": 5
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 145
-            }
-          ]
-        },
-        {
-          "id": "48454c4252555445",
-          "name": "HELBRUTE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 110
-            }
-          ]
-        },
-        {
-          "id": "48454c4452414b45",
-          "name": "HELDRAKE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 175
-            }
-          ]
-        },
-        {
-          "id": "494e4645524e414c204d4153544552",
-          "name": "INFERNAL MASTER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 105
-            }
-          ]
-        },
-        {
-          "id": "4d41474e55532054484520524544",
-          "name": "MAGNUS THE RED",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 455
-            }
-          ]
-        },
-        {
-          "id": "4d41554c45524649454e44",
-          "name": "MAULERFIEND",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 120
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 130
-            }
-          ]
-        },
-        {
-          "id": "4d5554414c49544820564f52544558204245415354",
-          "name": "MUTALITH VORTEX BEAST",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 170
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 190
-            }
-          ]
-        },
-        {
-          "id": "525542524943204d4152494e4553",
-          "name": "RUBRIC MARINES",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 115
-            },
-            {
-              "models": 10,
-              "points": 210
-            }
-          ],
-          "repeatFromCopy": 4,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 125
-            },
-            {
-              "models": 10,
-              "points": 220
-            }
-          ]
-        },
-        {
-          "id": "534341524142204f4343554c54205445524d494e41544f5253",
-          "name": "SCARAB OCCULT TERMINATORS",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 200
-            },
-            {
-              "models": 10,
-              "points": 425
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 240
-            },
-            {
-              "models": 10,
-              "points": 465
-            }
-          ]
-        },
-        {
-          "id": "53454b484554415220524f424f5453",
-          "name": "SEKHETAR ROBOTS",
-          "tiers": [
-            {
-              "models": 2,
-              "points": 85
-            },
-            {
-              "models": 4,
-              "points": 175
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 2,
-              "points": 100
-            },
-            {
-              "models": 4,
-              "points": 190
-            }
-          ]
-        },
-        {
-          "id": "534f524345524552",
-          "name": "SORCERER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 100
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 110
-            }
-          ]
-        },
-        {
-          "id": "534f52434552455220494e205445524d494e41544f522041524d4f5552",
-          "name": "SORCERER IN TERMINATOR ARMOUR",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 110
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 120
-            }
-          ]
-        },
-        {
-          "id": "545a41414e474f5220454e4c49474854454e4544",
-          "name": "TZAANGOR ENLIGHTENED",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 50
-            },
-            {
-              "models": 6,
-              "points": 90
-            }
-          ]
-        },
-        {
-          "id": "545a41414e474f5220454e4c49474854454e454420574954482046415445434153544552204752454154424f5753",
-          "name": "TZAANGOR ENLIGHTENED WITH FATECASTER GREATBOWS",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 55
-            },
-            {
-              "models": 6,
-              "points": 110
-            }
-          ]
-        },
-        {
-          "id": "545a41414e474f5253",
-          "name": "TZAANGORS",
-          "tiers": [
-            {
-              "models": 10,
-              "points": 75
-            },
-            {
-              "models": 20,
-              "points": 145
-            }
-          ]
-        },
-        {
-          "id": "545a41414e474f52205348414d414e",
-          "name": "TZAANGOR SHAMAN",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 65
-            }
-          ]
         }
       ]
     }
@@ -918,7 +539,7 @@
         {
           "id": "444941424f4c494320534156414e54",
           "name": "Diabolic Savant",
-          "points": 20,
+          "points": 15,
           "description": "Thousand Sons Infantry model only. While the bearer is within 6\" of one or more friendly Scintillating Legions units, each time the bearer Channels the Warp, add 1 to the Psychic test result."
         },
         {
@@ -952,24 +573,14 @@
           "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
         },
         {
-          "name": "Deceptive Glamour",
-          "cp": 2,
-          "category": "Strategic Ploy",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Start of the Fight phase.",
-          "target": "One Thousand Sons unit from your army.",
-          "effect": "Until the end of the phase, each time an enemy model within Engagement Range of your unit selects targets for its attacks, it can only target your unit if there are no eligible Scintillating Legions targets for those attacks."
-        },
-        {
-          "name": "Chronosorcerous Bleed",
+          "name": "Glimmershift Portal",
           "cp": 1,
           "category": "Strategic Ploy",
           "turn": "Opponent’s turn",
-          "phase": "Charge phase",
-          "when": "Start of your opponent’s Charge phase.",
-          "target": "One friendly unengaged THOUSAND SONS PSYKER/SCINTILLATING LEGIONS unit.",
-          "effect": "Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls."
+          "phase": "Fight phase",
+          "when": "End of your opponent’s Fight phase.",
+          "target": "Up to two Scintillating Legions units from your army (excluding Monsters), or one Scintillating Legions Monster unit from your army, if all of those units are more than 6\" horizontally away from all enemy units.",
+          "effect": "Remove those units from the battlefield and place them into Strategic Reserves."
         },
         {
           "name": "Ethereal Phantasm",
@@ -982,6 +593,16 @@
           "effect": "Your unit can make a Normal move of up to D6\", or a Normal move of up to 6\" instead if it is wholly within 6\" of one or more friendly Thousand Sons units."
         },
         {
+          "name": "Deceptive Glamour",
+          "cp": 2,
+          "category": "Strategic Ploy",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Start of the Fight phase.",
+          "target": "One Thousand Sons unit from your army.",
+          "effect": "Until the end of the phase, each time an enemy model within Engagement Range of your unit selects targets for its attacks, it can only target your unit if there are no eligible Scintillating Legions targets for those attacks."
+        },
+        {
           "name": "Fractal Disjunction",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -992,14 +613,14 @@
           "effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
         },
         {
-          "name": "Glimmershift Portal",
+          "name": "Chronosorcerous Bleed",
           "cp": 1,
           "category": "Strategic Ploy",
           "turn": "Opponent’s turn",
-          "phase": "Fight phase",
-          "when": "End of your opponent’s Fight phase.",
-          "target": "Up to two Scintillating Legions units from your army (excluding Monsters), or one Scintillating Legions Monster unit from your army, if all of those units are more than 6\" horizontally away from all enemy units.",
-          "effect": "Remove those units from the battlefield and place them into Strategic Reserves."
+          "phase": "Charge phase",
+          "when": "Start of your opponent’s Charge phase.",
+          "target": "One friendly unengaged THOUSAND SONS PSYKER/SCINTILLATING LEGIONS unit.",
+          "effect": "Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls."
         }
       ],
       "rules": [
@@ -1029,14 +650,14 @@
         {
           "id": "4c4f5244204f4620464f5242494444454e204c4f5245",
           "name": "Lord of Forbidden Lore",
-          "points": 20,
+          "points": 15,
           "description": "THOUSAND SONS model only. Each time the bearer manifests a Ritual, while resolving that Ritual, add 6\" to its range."
         },
         {
           "id": "554d4252414c45464943204352595354414c",
           "name": "Umbralefic Crystal",
           "points": 30,
-          "description": "THOUSAND SONS model only. (Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do:\n\n■ Place this unit in strategic reserves.\n\n■ This unit has Deep Strike until the start of your next Shooting phase.\n\n■ This unit must make an ingress move in your next Movement phase (including in your first turn)."
+          "description": "THOUSAND SONS model only. (Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do:\n\n■ If this unit is on the battlefield, place this unit in strategic reserves.\n\n■ This unit has Deep Strike until the start of your next Shooting phase.\n\n■ This unit must make an ingress move in your next Movement phase (including in your first turn)."
         }
       ],
       "stratagems": [
@@ -1049,6 +670,16 @@
           "when": "Your Shooting phase.",
           "target": "One Thousand Sons Psyker unit from your army that has not been selected to shoot this phase.",
           "effect": "Until the end of the phase, add 9\" to the Range characteristic of Psychic weapons equipped by models in your unit, and each time a model in your unit makes an attack with a Psychic weapon, you can re-roll the Hit roll and you can re-roll the Wound roll."
+        },
+        {
+          "name": "Destined By Fate",
+          "cp": 1,
+          "category": "Epic Deed",
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "Any phase, just after a saving throw is failed for a Thousand Sons Psyker model from your army. If you are using fast dice rolling, this Stratagem can still be used after rolling multiple saving throws at once.",
+          "target": "That PSYKER model.",
+          "effect": "Change the Damage characteristic of that attack to 0. If you are using fast dice rolling, select one of those attacks you failed a saving throw for."
         },
         {
           "name": "Desecration Of Worlds",
@@ -1081,16 +712,6 @@
           "effect": "Until the end of the phase, all attacks made against your unit with Psychic weapons have the [hazardous] ability and all models in your unit have the Feel No Pain 4+ ability against Psychic Attacks."
         },
         {
-          "name": "Destined By Fate",
-          "cp": 1,
-          "category": "Epic Deed",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase, just after a saving throw is failed for a Thousand Sons Psyker model from your army. If you are using fast dice rolling, this Stratagem can still be used after rolling multiple saving throws at once.",
-          "target": "That PSYKER model.",
-          "effect": "Change the Damage characteristic of that attack to 0. If you are using fast dice rolling, select one of those attacks you failed a saving throw for."
-        },
-        {
           "name": "Egotistical Power",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1111,7 +732,7 @@
     {
       "id": "4845585741525020544852414c4c42414e44",
       "name": "HEXWARP THRALLBAND",
-      "dp": 3,
+      "dp": 2,
       "enhancements": [
         {
           "id": "415243414e45204d49474854",
@@ -1204,7 +825,7 @@
       "rules": [
         {
           "name": "Flow of Magic",
-          "description": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows:\n\n■ Your deployment zone is always within your army’s Flow of Magic.\n\n■ At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic.\n\n■ At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic.\n\nEach time a THOUSAND SONS model from your army makes a Psychic Attack, re-roll a Wound roll of 1. If such a model is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead."
+          "description": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows:\n\n■ Your deployment zone is always within your army’s Flow of Magic.\n\n■ At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic.\n\n■ At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic.\n\nEach time a THOUSAND SONS model from your army makes a Psychic Attack, re-roll a Wound roll of 1. If a THOUSAND SONS model(excluding Vehicle models) is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead."
         }
       ]
     },
@@ -1216,7 +837,7 @@
         {
           "id": "4355525345204f46204c494645",
           "name": "Curse of Life",
-          "points": 20,
+          "points": 30,
           "description": "INFANTRY/MOUNTED THOUSAND SONS PSYKER model only. When this model heals as a result of the Sorcerous Invigoration detachment rule, you can add 3 to the number of wounds healed."
         },
         {
@@ -1238,16 +859,6 @@
           "effect": "Your unit has Feel No Pain 5+ against mortal wounds."
         },
         {
-          "name": "Multitudinous Limbs",
-          "cp": 1,
-          "category": "Ritual of Regeneration",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Movement phase, when a friendly INFANTRY/MOUNTED THOUSAND SONS PSYKER unit is selected to make an advance/fall back move.",
-          "target": "That INFANTRY/MOUNTED THOUSAND SONS PSYKER unit.",
-          "effect": "That move does not prevent your unit from being eligible to start an action."
-        },
-        {
           "name": "Mutagenic Magicks",
           "cp": 1,
           "category": "Ritual of Regeneration",
@@ -1256,6 +867,16 @@
           "when": "Start of the Fight phase.",
           "target": "One friendly engaged THOUSAND SONS PSYKER unit.",
           "effect": "Select one enemy unit engaged with your unit. Roll six D6: For each 4+, that enemy unit suffers 1 mortal wound."
+        },
+        {
+          "name": "Multitudinous Limbs",
+          "cp": 1,
+          "category": "Ritual of Regeneration",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Movement phase, when a friendly INFANTRY/MOUNTED THOUSAND SONS PSYKER unit is selected to make an advance/fall back move.",
+          "target": "That INFANTRY/MOUNTED THOUSAND SONS PSYKER unit.",
+          "effect": "That move does not prevent your unit from being eligible to start an action."
         }
       ],
       "rules": [
@@ -1268,7 +889,7 @@
     {
       "id": "5255425249434145205048414c414e58",
       "name": "RUBRICAE PHALANX",
-      "dp": 3,
+      "dp": 2,
       "enhancements": [
         {
           "id": "415243414e4520544852414c4c53",
@@ -1291,7 +912,7 @@
         {
           "id": "53544156452041424f4d494e5553",
           "name": "Stave Abominus",
-          "points": 20,
+          "points": 15,
           "description": "Thousand Sons Infantry model only. The bearer’s melee weapons have the [sustained hits D3] and [devastating wounds] abilities."
         }
       ],
@@ -1307,16 +928,6 @@
           "effect": "Until the end of the turn, attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
         },
         {
-          "name": "Revenge Of The Rubricae",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after a Thousand Sons Psyker model from your army is destroyed.",
-          "target": "One Rubricae unit from your army that was within 6\" of that PSYKER model when it was destroyed.",
-          "effect": "After the attacking unit has shot, your RUBRICAE unit can shoot as if it were your Shooting phase, but when resolving those attacks it can only target the enemy unit that just destroyed your PSYKER model (and only if it is an eligible target)."
-        },
-        {
           "name": "Implacable Guardians",
           "cp": 2,
           "category": "Strategic Ploy",
@@ -1325,6 +936,16 @@
           "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "target": "One Rubric Marines Psyker unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit (excluding PSYKER models), subtract 1 from the Damage characteristic of that attack."
+        },
+        {
+          "name": "Revenge Of The Rubricae",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after a Thousand Sons Psyker model from your army is destroyed.",
+          "target": "One Rubricae unit from your army that was within 6\" of that PSYKER model when it was destroyed.",
+          "effect": "After the attacking unit has shot, your RUBRICAE unit can shoot as if it were your Shooting phase, but when resolving those attacks it can only target the enemy unit that just destroyed your PSYKER model (and only if it is an eligible target)."
         },
         {
           "name": "Inexorable Advance",
@@ -1384,6 +1005,16 @@
       ],
       "stratagems": [
         {
+          "name": "Warp Fields",
+          "cp": 1,
+          "category": "Sekhetar Cohort",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit.",
+          "target": "That SEKHETAR ROBOTS unit.",
+          "effect": "Ranged attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
+        },
+        {
           "name": "Ectoplasmic Extrusion",
           "cp": 1,
           "category": "Sekhetar Cohort",
@@ -1402,16 +1033,6 @@
           "when": "End of your Movement phase.",
           "target": "One friendly SEKHETAR ROBOTS unit.",
           "effect": "Select one objective your unit is controlling. That objective is secured."
-        },
-        {
-          "name": "Warp Fields",
-          "cp": 1,
-          "category": "Sekhetar Cohort",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit.",
-          "target": "That SEKHETAR ROBOTS unit.",
-          "effect": "Ranged attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
         }
       ],
       "rules": [
@@ -1441,14 +1062,14 @@
       ],
       "stratagems": [
         {
-          "name": "The Land Writhes",
+          "name": "Prismatic Displacement",
           "cp": 1,
           "category": "Servants of Change",
           "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, when a friendly MONSTER MUTANT unit is selected to move.",
-          "target": "That MONSTER MUTANT unit.",
-          "effect": "Your unit has MOBILE."
+          "phase": "Shooting phase",
+          "when": "Your Movement phase, when a friendly INFANTRY/MOUNTED MUTANT unit is selected to make an advance/fall back move.",
+          "target": "That INFANTRY/MOUNTED MUTANT unit.",
+          "effect": "Your unit’s ranged attacks have [ASSAULT] until the end of the turn.\nThat move does not prevent your unit from being eligible to shoot/declare a charge."
         },
         {
           "name": "Temporal Instability",
@@ -1461,14 +1082,14 @@
           "effect": "In a turn your unit made an advance/fall-back move, that move does not prevent your unit from being eligible to start an action."
         },
         {
-          "name": "Prismatic Displacement",
+          "name": "The Land Writhes",
           "cp": 1,
           "category": "Servants of Change",
           "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Movement phase, when a friendly INFANTRY/MOUNTED MUTANT unit is selected to make an advance/fall back move.",
-          "target": "That INFANTRY/MOUNTED MUTANT unit.",
-          "effect": "Your unit’s ranged attacks have [ASSAULT] until the end of the turn.\nThat move does not prevent your unit from being eligible to shoot/declare a charge."
+          "phase": "Movement phase",
+          "when": "Your Movement phase, when a friendly MONSTER MUTANT unit is selected to move.",
+          "target": "That MONSTER MUTANT unit.",
+          "effect": "Your unit has MOBILE."
         }
       ],
       "rules": [
@@ -1620,6 +1241,16 @@
           "restrictions": "You can only use this Stratagem once per battle round."
         },
         {
+          "name": "Warped Vicissitude",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+          "target": "One Tzaangors unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save."
+        },
+        {
           "name": "Deranged Ferocity",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1640,16 +1271,6 @@
           "effect": "Return up to D3+1 destroyed models (excluding Characters) to your TZAANGORS unit."
         },
         {
-          "name": "Touched By Tzeentch",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Start of your Movement phase.",
-          "target": "One Tzeentch Mutant unit from your army.",
-          "effect": "Until the end of the turn, your unit is eligible to shoot or declare a charge in a turn in which it Advanced."
-        },
-        {
           "name": "Twisted Mirage",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1660,14 +1281,14 @@
           "effect": "Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units, or anywhere on the battlefield that is more than 8\" horizontally away from all enemy units if it is a Monster unit. In either case, until the end of the turn, it is not eligible to declare a charge."
         },
         {
-          "name": "Warped Vicissitude",
+          "name": "Touched By Tzeentch",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
-          "target": "One Tzaangors unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save."
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Start of your Movement phase.",
+          "target": "One Tzeentch Mutant unit from your army.",
+          "effect": "Until the end of the turn, your unit is eligible to shoot or declare a charge in a turn in which it Advanced."
         }
       ],
       "rules": [

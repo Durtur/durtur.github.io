@@ -1,8 +1,8 @@
 {
   "slug": "orks",
   "name": "Orks",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -13,7 +13,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 30
+              "points": 25
             }
           ]
         },
@@ -23,14 +23,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 160
+              "points": 170
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 180
+              "points": 190
             }
           ]
         },
@@ -129,14 +129,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 160
+              "points": 165
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 180
+              "points": 190
             }
           ]
         },
@@ -218,14 +218,14 @@
           "tiers": [
             {
               "models": 6,
-              "points": 120
+              "points": 110
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 6,
-              "points": 130
+              "points": 120
             }
           ]
         },
@@ -359,14 +359,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 325
+              "points": 305
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 355
+              "points": 335
             }
           ]
         },
@@ -380,7 +380,7 @@
             },
             {
               "models": 20,
-              "points": 80
+              "points": 90
             }
           ]
         },
@@ -435,7 +435,7 @@
             },
             {
               "models": 6,
-              "points": 275
+              "points": 285
             }
           ],
           "repeatFromCopy": 3,
@@ -446,7 +446,7 @@
             },
             {
               "models": 6,
-              "points": 315
+              "points": 325
             }
           ]
         },
@@ -456,14 +456,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 175
+              "points": 185
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 195
+              "points": 205
             }
           ]
         },
@@ -473,7 +473,7 @@
           "tiers": [
             {
               "models": 10,
-              "points": 125
+              "points": 115
             }
           ]
         },
@@ -536,7 +536,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 55
+              "points": 65
             }
           ]
         },
@@ -579,14 +579,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 345
+              "points": 325
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 375
+              "points": 355
             }
           ]
         },
@@ -606,7 +606,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 165
+              "points": 175
             }
           ]
         },
@@ -616,11 +616,11 @@
           "tiers": [
             {
               "models": 5,
-              "points": 115
+              "points": 110
             },
             {
               "models": 10,
-              "points": 230
+              "points": 220
             }
           ],
           "wargearCosts": [
@@ -634,11 +634,11 @@
           "repeatTiers": [
             {
               "models": 5,
-              "points": 145
+              "points": 130
             },
             {
               "models": 10,
-              "points": 260
+              "points": 240
             }
           ]
         },
@@ -699,22 +699,22 @@
           "tiers": [
             {
               "models": 4,
-              "points": 130
+              "points": 120
             },
             {
               "models": 8,
-              "points": 260
+              "points": 240
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 4,
-              "points": 160
+              "points": 150
             },
             {
               "models": 8,
-              "points": 290
+              "points": 270
             }
           ]
         },
@@ -741,11 +741,11 @@
           "tiers": [
             {
               "models": 5,
-              "points": 70
+              "points": 65
             },
             {
               "models": 10,
-              "points": 140
+              "points": 130
             }
           ]
         },
@@ -755,14 +755,14 @@
           "tiers": [
             {
               "models": 6,
-              "points": 160
+              "points": 170
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 6,
-              "points": 170
+              "points": 180
             }
           ]
         },
@@ -772,14 +772,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 60
+              "points": 70
             }
           ],
           "repeatFromCopy": 4,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 70
+              "points": 80
             }
           ]
         },
@@ -917,21 +917,11 @@
         {
           "id": "544152474554494ee280992047495a4d4f5320285550475241444529",
           "name": "Targetin’ Gizmos (Upgrade)",
-          "points": 25,
+          "points": 35,
           "description": "Wagon unit only. While a Big Mek model is embarked within this unit:\n\n■ This unit’s ranged attacks have [Ignores Cover].\n\n■ If this unit is riled up, this unit’s ranged attacks have [Sustained Hits 1]."
         }
       ],
       "stratagems": [
-        {
-          "name": "Impending Krunch",
-          "cp": 1,
-          "category": "Blitz Brigade",
-          "turn": "Your turn",
-          "phase": "Charge phase",
-          "when": "Your Charge phase, when a friendly Wagon unit ends a charge move.",
-          "target": "That WAGON unit.",
-          "effect": "Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll."
-        },
         {
           "name": "Keep It Runnin'",
           "cp": 1,
@@ -941,6 +931,16 @@
           "when": "End of the Fight phase.",
           "target": "One friendly unengaged Orks Infantry unit that was eligible to fight this phase and is wholly within 6\" of a friendly Transport unit that INFANTRY unit is able to embark within.",
           "effect": "Your INFANTRY unit embarks within that TRANSPORT unit."
+        },
+        {
+          "name": "Impending Krunch",
+          "cp": 1,
+          "category": "Blitz Brigade",
+          "turn": "Your turn",
+          "phase": "Charge phase",
+          "when": "Your Charge phase, when a friendly Wagon unit ends a charge move.",
+          "target": "That WAGON unit.",
+          "effect": "Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll."
         },
         {
           "name": "Readied Brawlers",
@@ -1029,16 +1029,6 @@
       ],
       "stratagems": [
         {
-          "name": "Hulking Brutes",
-          "cp": 1,
-          "category": "Bully Boyz",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Meganobz/Nobz unit.",
-          "target": "That MEGANOBZ/NOBZ unit.",
-          "effect": "Ranged attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.\n+1CPOr: Ranged attacks that target your unit have -1 to wound rolls."
-        },
-        {
           "name": "Too Arrogant To Die",
           "cp": 1,
           "category": "Bully Boyz",
@@ -1057,6 +1047,16 @@
           "when": "Your Shooting phase or the Fight phase, when a friendly Meganobz/Nobz unit is selected to attack.",
           "target": "That MEGANOBZ/NOBZ unit.",
           "effect": "Your unit’s attacks can:\n\nRe-roll hit rolls of 1.\nIf your unit is riled up, re-roll hit rolls."
+        },
+        {
+          "name": "Hulking Brutes",
+          "cp": 1,
+          "category": "Bully Boyz",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Meganobz/Nobz unit.",
+          "target": "That MEGANOBZ/NOBZ unit.",
+          "effect": "Ranged attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.\n+1CPOr: Ranged attacks that target your unit have -1 to wound rolls."
         }
       ],
       "rules": [
@@ -1143,6 +1143,16 @@
       ],
       "stratagems": [
         {
+          "name": "Stomping Juggernaut",
+          "cp": 1,
+          "category": "Dread Mob",
+          "turn": "Your turn",
+          "phase": "Movement or Charge phase",
+          "when": "Your Movement/Charge phase, when a friendly Orks Walker unit is selected to move or declares a charge.",
+          "target": "That ORKS WALKER unit.",
+          "effect": "Your unit has MOBILE."
+        },
+        {
           "name": "Dread Power",
           "cp": 1,
           "category": "Dread Mob",
@@ -1161,16 +1171,6 @@
           "when": "Fight phase, when an enemy unit targets a friendly Orks Walker unit (excluding Titanic units).",
           "target": "That ORKS WALKER unit.",
           "effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has Deff Dread:\n\nOn a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
-        },
-        {
-          "name": "Stomping Juggernaut",
-          "cp": 1,
-          "category": "Dread Mob",
-          "turn": "Your turn",
-          "phase": "Movement or Charge phase",
-          "when": "Your Movement/Charge phase, when a friendly Orks Walker unit is selected to move or declares a charge.",
-          "target": "That ORKS WALKER unit.",
-          "effect": "Your unit has MOBILE."
         }
       ],
       "rules": [
@@ -1200,14 +1200,14 @@
       ],
       "stratagems": [
         {
-          "name": "Flyin' Headbutt",
+          "name": "Whirligig Evasion",
           "cp": 1,
           "category": "Flyboyz",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase, when a friendly Orks Aircraft unit is destroyed, before rolling for any Deadly Demise.",
-          "target": "That ORKS unit.",
-          "effect": "Your unit does not have the Deadly Demise ability. Select one enemy unit within 12\" of your unit and roll eight D6:\n\nFor each 4+, that enemy unit suffers 1 mortal wound.Then remove your unit from the battlefield."
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, when an enemy unit ends a move.",
+          "target": "One friendly unengaged Deffkoptas unit within 8\" of that enemy unit.",
+          "effect": "Your unit can make a normal move of:\n\nUp to D6\".\nOr: If your unit is riled up, up to 6\"."
         },
         {
           "name": "Long, Uncontrolled Bursts",
@@ -1220,14 +1220,14 @@
           "effect": "When your unit’s ranged attacks target a FLY unit, those attacks can re-roll hit rolls."
         },
         {
-          "name": "Whirligig Evasion",
+          "name": "Flyin' Headbutt",
           "cp": 1,
           "category": "Flyboyz",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, when an enemy unit ends a move.",
-          "target": "One friendly unengaged Deffkoptas unit within 8\" of that enemy unit.",
-          "effect": "Your unit can make a normal move of:\n\nUp to D6\".\nOr: If your unit is riled up, up to 6\"."
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "Any phase, when a friendly Orks Aircraft unit is destroyed, before rolling for any Deadly Demise.",
+          "target": "That ORKS unit.",
+          "effect": "Your unit does not have the Deadly Demise ability. Select one enemy unit within 12\" of your unit and roll eight D6:\n\nFor each 4+, that enemy unit suffers 1 mortal wound.Then remove your unit from the battlefield."
         }
       ],
       "rules": [
@@ -1256,6 +1256,16 @@
       ],
       "stratagems": [
         {
+          "name": "Unbridled Carnage",
+          "cp": 1,
+          "category": "Green Tide",
+          "turn": "Either player’s turn",
+          "phase": "Charge or Fight phase",
+          "when": "Fight phase, when a friendly Boyz unit that made a charge move this turn is selected to fight.",
+          "target": "That BOYZ unit.",
+          "effect": "Your unit’s melee attacks have +1 A."
+        },
+        {
           "name": "'ere We Go",
           "cp": 1,
           "category": "Green Tide",
@@ -1274,16 +1284,6 @@
           "when": "Start of the Battle-shock step of your Command phase.",
           "target": "One friendly Orks Infantry unit of 13+ models.",
           "effect": "Select one visible friendly ORKS unit within 12\" of your unit. That unit’s battle-shock rolls are automatically successful."
-        },
-        {
-          "name": "Unbridled Carnage",
-          "cp": 1,
-          "category": "Green Tide",
-          "turn": "Either player’s turn",
-          "phase": "Charge or Fight phase",
-          "when": "Fight phase, when a friendly Boyz unit that made a charge move this turn is selected to fight.",
-          "target": "That BOYZ unit.",
-          "effect": "Your unit’s melee attacks have +1 A."
         }
       ],
       "rules": [
@@ -1323,16 +1323,6 @@
           "effect": "Ranged attacks that target your unit fail on an unmodified hit roll of 1-3."
         },
         {
-          "name": "Delicious Eating Squigs",
-          "cp": 1,
-          "category": "Kult of Speed",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase.",
-          "target": "One friendly Rukkatrukk Squigbuggies unit.",
-          "effect": "Select any number of friendly Orks Infantry units within 3\" of your unit. Each selected unit heals 3 wounds."
-        },
-        {
           "name": "Dakkastorm",
           "cp": 1,
           "category": "Kult of Speed",
@@ -1341,6 +1331,16 @@
           "when": "Your Shooting phase, when a friendly Speed Freeks unit is selected to shoot.",
           "target": "That SPEED FREEKS unit.",
           "effect": "Your unit’s ranged attacks have [Sustained Hits 1]."
+        },
+        {
+          "name": "Delicious Eating Squigs",
+          "cp": 1,
+          "category": "Kult of Speed",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase.",
+          "target": "One friendly Rukkatrukk Squigbuggies unit.",
+          "effect": "Select any number of friendly Orks Infantry units within 3\" of your unit. Each selected unit heals 3 wounds."
         }
       ],
       "rules": [
@@ -1413,14 +1413,24 @@
       ],
       "stratagems": [
         {
+          "name": "Infested War Zone",
+          "cp": 2,
+          "category": "Runt Swarm",
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "Any phase, when an enemy unit has attacked.",
+          "target": "One friendly Gretchin unit that was just destroyed. You can target that unit with this stratagem even though that unit was just destroyed.",
+          "effect": "Add a new GRETCHIN unit to your army identical to your destroyed unit, in strategic reserves, at its starting strength, with its full wounds remaining."
+        },
+        {
           "name": "Grot Shields",
           "cp": 1,
           "category": "Runt Swarm",
           "turn": "Opponent’s turn",
           "phase": "Shooting phase",
           "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Orks Infantry unit (excluding Gretchin units).",
-          "target": "One friendly Gretchin unit within 3\" of that ORKS INFANTRY unit.",
-          "effect": "When a hit roll for that enemy unit’s ranged attacks that target that ORKS unit results in a hit, if a model in your GRETCHIN unit is on the battlefield, end the attack sequence for that attack and your GRETCHIN unit suffers 1 mortal wound."
+          "target": "One friendly GRETCHIN unit within 3\" of that ORKS INFANTRY unit.",
+          "effect": "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following:\n\nSelect one hit.\nEnd the attack sequence for that hit.\nYour GRETCHIN unit suffers one mortal wound.Your opponent repeats these steps until there are no hits to resolve, or until your GRETCHIN unit is destroyed (whichever happens first). When your GRETCHIN unit is destroyed, the attack sequence continues for any remaining hits."
         },
         {
           "name": "Scarper!",
@@ -1431,16 +1441,6 @@
           "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Gretchin unit.",
           "target": "That GRETCHIN unit.",
           "effect": "Your unit can make a normal move of:\n\nUp to D6\".\nOr: Up to 6\" instead if your unit is an attached unit."
-        },
-        {
-          "name": "Infested War Zone",
-          "cp": 2,
-          "category": "Runt Swarm",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase, when an enemy unit has attacked.",
-          "target": "One friendly Gretchin unit that was just destroyed. You can target that unit with this stratagem even though that unit was just destroyed.",
-          "effect": "Add a new GRETCHIN unit to your army identical to your destroyed unit, in strategic reserves, at its starting strength, with its full wounds remaining."
         }
       ],
       "rules": [
@@ -1470,16 +1470,6 @@
       ],
       "stratagems": [
         {
-          "name": "Never Enough Dakka",
-          "cp": 1,
-          "category": "Shoota Boyz",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly Orks Infantry unit is selected to shoot.",
-          "target": "That ORKS INFANTRY unit.",
-          "effect": "Your unit’s ranged attacks have [Sustained Hits 1]."
-        },
-        {
           "name": "Kustom Dakka",
           "cp": 1,
           "category": "Shoota Boyz",
@@ -1488,6 +1478,16 @@
           "when": "Your Shooting phase, when a friendly Orks Infantry unit is selected to shoot.",
           "target": "That ORKS INFANTRY unit.",
           "effect": "Your unit’s ranged attacks that target a unit (excluding MONSTER/VEHICLE units) have +1 to wound rolls."
+        },
+        {
+          "name": "Never Enough Dakka",
+          "cp": 1,
+          "category": "Shoota Boyz",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly Orks Infantry unit is selected to shoot.",
+          "target": "That ORKS INFANTRY unit.",
+          "effect": "Your unit’s ranged attacks have [Sustained Hits 1]."
         },
         {
           "name": "Glowin' Dakka",
@@ -1527,16 +1527,6 @@
       ],
       "stratagems": [
         {
-          "name": "While Their Backs Are Turned",
-          "cp": 1,
-          "category": "Taktikal Brigade",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "End of your opponent’s Movement phase.",
-          "target": "One friendly unengaged Boyz/Kommandos/Stormboyz unit that was engaged at the start of the phase.",
-          "effect": "Your unit can make a normal move of up to 6\"."
-        },
-        {
           "name": "Mind Mostly On The Mission",
           "cp": 1,
           "category": "Taktikal Brigade",
@@ -1545,6 +1535,16 @@
           "when": "Your Movement phase, when a friendly Boyz/Kommandos/Stormboyz unit is selected to make an advance/fall-back move.",
           "target": "That BOYZ/KOMMANDOS/STORMBOYZ unit.",
           "effect": "That move does not prevent your unit from being eligible to start an action."
+        },
+        {
+          "name": "While Their Backs Are Turned",
+          "cp": 1,
+          "category": "Taktikal Brigade",
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "End of your opponent’s Movement phase.",
+          "target": "One friendly unengaged Boyz/Kommandos/Stormboyz unit that was engaged at the start of the phase.",
+          "effect": "Your unit can make a normal move of up to 6\"."
         },
         {
           "name": "Dubious Restraint",
@@ -1596,6 +1596,46 @@
       ],
       "stratagems": [
         {
+          "name": "Close-Range Dakka",
+          "cp": 1,
+          "category": "War Horde",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly ORKS unit is selected to shoot.",
+          "target": "That ORKS unit.",
+          "effect": "Your unit’s ranged attacks have:\n\n[Rapid Fire 1].\nOr: If that attack already has [RAPID FIRE], +1 to the value of that [RAPID FIRE] (e.g. [RAPID FIRE 1] becomes [RAPID FIRE 2])."
+        },
+        {
+          "name": "Hit 'em Harder",
+          "cp": 1,
+          "category": "War Horde",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, when a friendly ORKS unit is selected to fight.",
+          "target": "That ORKS unit.",
+          "effect": "Your unit’s melee attacks have [Lethal Hits]."
+        },
+        {
+          "name": "Orks Is Never Beaten",
+          "cp": 1,
+          "category": "War Horde",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, when an enemy unit targets a friendly ORKS unit (excluding Titanic units).",
+          "target": "That ORKS unit.",
+          "effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is riled up:\n\nOn a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
+        },
+        {
+          "name": "Mow 'em Down",
+          "cp": 1,
+          "category": "War Horde",
+          "turn": "Either player’s turn",
+          "phase": "Charge or Fight phase",
+          "when": "Fight phase, when a friendly Orks Vehicle unit (excluding Walker units) that made a charge move this turn is selected to fight.",
+          "target": "That ORKS VEHICLE unit.",
+          "effect": "Your unit’s melee attacks have:\n\n[Cleave 1].\nOr: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2])."
+        },
+        {
           "name": "Fungus-Fuel Injection",
           "cp": 1,
           "category": "War Horde",
@@ -1614,46 +1654,6 @@
           "when": "Any phase, when a friendly attached Orks Infantry unit becomes battle-shocked.",
           "target": "That ORKS INFANTRY unit. You can target that unit with this stratagem even though it is battle-shocked.",
           "effect": "Roll one D3:\n\nYour unit suffers a number of mortal wounds equal to the result.\nYour unit is no longer battle-shocked."
-        },
-        {
-          "name": "Close-Range Dakka",
-          "cp": 1,
-          "category": "War Horde",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly ORKS unit is selected to shoot.",
-          "target": "That ORKS unit.",
-          "effect": "Your unit’s ranged attacks have:\n\n[Rapid Fire 1].\nOr: If that attack already has [RAPID FIRE], +1 to the value of that [RAPID FIRE] (e.g. [RAPID FIRE 1] becomes [RAPID FIRE 2])."
-        },
-        {
-          "name": "Mow 'em Down",
-          "cp": 1,
-          "category": "War Horde",
-          "turn": "Either player’s turn",
-          "phase": "Charge or Fight phase",
-          "when": "Fight phase, when a friendly Orks Vehicle unit (excluding Walker units) that made a charge move this turn is selected to fight.",
-          "target": "That ORKS VEHICLE unit.",
-          "effect": "Your unit’s melee attacks have:\n\n[Cleave 1].\nOr: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2])."
-        },
-        {
-          "name": "Orks Is Never Beaten",
-          "cp": 1,
-          "category": "War Horde",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when an enemy unit targets a friendly ORKS unit (excluding Titanic units).",
-          "target": "That ORKS unit.",
-          "effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is riled up:\n\nOn a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
-        },
-        {
-          "name": "Hit 'em Harder",
-          "cp": 1,
-          "category": "War Horde",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when a friendly ORKS unit is selected to fight.",
-          "target": "That ORKS unit.",
-          "effect": "Your unit’s melee attacks have [Lethal Hits]."
         }
       ],
       "rules": [
@@ -1671,7 +1671,7 @@
         {
           "id": "4b415054494e275320484154",
           "name": "Kaptin's Hat",
-          "points": 25,
+          "points": 35,
           "description": "Big Mek/Warboss Infantry model only. When both players have deployed their armies, you can redeploy up to three friendly Orks Infantry units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves."
         },
         {
@@ -1682,6 +1682,16 @@
         }
       ],
       "stratagems": [
+        {
+          "name": "Drive-By Bustin'",
+          "cp": 1,
+          "category": "Wreckas",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly Orks Transport unit is selected to shoot.",
+          "target": "That ORKS TRANSPORT unit.",
+          "effect": "Your unit’s ranged attacks with weapons selected for the Firing Deck ability have +1 to hit rolls."
+        },
         {
           "name": "Gun-Crazy Show-Offs",
           "cp": 1,
@@ -1699,18 +1709,8 @@
           "turn": "Your turn",
           "phase": "Shooting phase",
           "when": "Your Shooting phase, when a friendly unengaged Breaka Boyz/Flash Gitz/Tankbustas unit has shot.",
-          "target": "That BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit.",
-          "effect": "Your unit can make a normal move of up to 6\", and must end that move within range of an objective.\nYour unit is not eligible to declare a charge until the end of the turn."
-        },
-        {
-          "name": "Drive-By Bustin'",
-          "cp": 1,
-          "category": "Wreckas",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly Orks Transport unit is selected to shoot.",
-          "target": "That ORKS TRANSPORT unit.",
-          "effect": "Your unit’s ranged attacks with weapons selected for the Firing Deck ability have +1 to hit rolls."
+          "target": "That Breaka BOYZ/FLASH GITZ/TANKBUSTAS unit.",
+          "effect": "Your unit can make a normal move of up to 6\", and must end that move within range of an objective.\nYour unit is not eligible to declare a charge or embark within a Transport until the end of the turn."
         }
       ],
       "rules": [

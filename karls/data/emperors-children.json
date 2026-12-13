@@ -1,8 +1,8 @@
 {
   "slug": "emperors-children",
   "name": "Emperor’s Children",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -30,14 +30,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 70
+              "points": 75
             }
           ],
           "repeatFromCopy": 4,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 80
+              "points": 85
             }
           ]
         },
@@ -84,14 +84,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 205
+              "points": 190
             }
           ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 225
+              "points": 210
             }
           ]
         },
@@ -113,7 +113,7 @@
             {
               "id": "4841444553204c415343414e4e4f4e",
               "name": "Hades Lascannon",
-              "points": 15
+              "points": 10
             }
           ],
           "repeatFromCopy": 2,
@@ -144,7 +144,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 340
+              "points": 315
             }
           ]
         },
@@ -154,7 +154,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 175
+              "points": 155
             }
           ]
         },
@@ -164,7 +164,7 @@
           "tiers": [
             {
               "models": 5,
-              "points": 95
+              "points": 90
             },
             {
               "models": 10,
@@ -232,14 +232,14 @@
           "tiers": [
             {
               "models": 6,
-              "points": 160
+              "points": 150
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 6,
-              "points": 175
+              "points": 165
             }
           ]
         },
@@ -278,7 +278,7 @@
           "tiers": [
             {
               "models": 10,
-              "points": 100
+              "points": 90
             }
           ]
         },
@@ -292,7 +292,7 @@
             },
             {
               "models": 6,
-              "points": 190
+              "points": 180
             }
           ]
         },
@@ -336,195 +336,6 @@
               "points": 315
             }
           ]
-        },
-        {
-          "id": "4441454d4f4e205052494e4345204f4620534c41414e45534820574954482057494e4753",
-          "name": "DAEMON PRINCE OF SLAANESH WITH WINGS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 205
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 225
-            }
-          ]
-        },
-        {
-          "id": "444546494c4552",
-          "name": "DEFILER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 300
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "484541565920524541504552204155544f43414e4e4f4e",
-              "name": "Heavy Reaper Autocannon",
-              "points": 15
-            },
-            {
-              "id": "4841444553204c415343414e4e4f4e",
-              "name": "Hades Lascannon",
-              "points": 15
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 350
-            }
-          ]
-        },
-        {
-          "id": "464c41574c45535320424c41444553",
-          "name": "FLAWLESS BLADES",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 95
-            },
-            {
-              "models": 6,
-              "points": 190
-            }
-          ]
-        },
-        {
-          "id": "46554c4752494d",
-          "name": "FULGRIM",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 340
-            }
-          ]
-        },
-        {
-          "id": "48454c4452414b45",
-          "name": "HELDRAKE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 175
-            }
-          ]
-        },
-        {
-          "id": "494e46524143544f5253",
-          "name": "INFRACTORS",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 95
-            },
-            {
-              "models": 10,
-              "points": 175
-            }
-          ]
-        },
-        {
-          "id": "4c4f5244204558554c54414e54",
-          "name": "LORD EXULTANT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 95
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 105
-            }
-          ]
-        },
-        {
-          "id": "4c4f5244204b414b4f50484f4e495354",
-          "name": "LORD KAKOPHONIST",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 70
-            }
-          ]
-        },
-        {
-          "id": "4c55434955532054484520455445524e414c",
-          "name": "LUCIUS THE ETERNAL",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 130
-            }
-          ]
-        },
-        {
-          "id": "4d41554c45524649454e44",
-          "name": "MAULERFIEND",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 120
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 130
-            }
-          ]
-        },
-        {
-          "id": "4e4f495345204d4152494e4553",
-          "name": "NOISE MARINES",
-          "tiers": [
-            {
-              "models": 6,
-              "points": 160
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 6,
-              "points": 175
-            }
-          ]
-        },
-        {
-          "id": "534f524345524552",
-          "name": "SORCERER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 55
-            }
-          ]
-        },
-        {
-          "id": "544f524d454e544f5253",
-          "name": "TORMENTORS",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 85
-            },
-            {
-              "models": 10,
-              "points": 170
-            }
-          ]
         }
       ]
     }
@@ -562,14 +373,14 @@
       ],
       "stratagems": [
         {
-          "name": "Sustained By Agony",
+          "name": "Uncanny Reactions",
           "cp": 1,
           "category": "Battle Tactic",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, just after an Emperor’s Children unit from your army destroys an enemy unit.",
-          "target": "That EMPEROR’S CHILDREN unit.",
-          "effect": "Select one friendly Legions of Excess unit within 6\" of your unit. One model in that LEGIONS OF EXCESS unit recovers up to 3 lost wounds or, if it is a Daemonettes unit, return upto D3+3 destroyed models to it instead."
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+          "target": "One Slaanesh unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
         },
         {
           "name": "Sycophantic Surge",
@@ -582,24 +393,14 @@
           "effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, provided at least one of the targets of that charge is within Engagement Range of one or more Emperor’s Children units from your army."
         },
         {
-          "name": "Uncanny Reactions",
+          "name": "Sustained By Agony",
           "cp": 1,
           "category": "Battle Tactic",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
-          "target": "One Slaanesh unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
-        },
-        {
-          "name": "Ecstatic Slaughter",
-          "cp": 1,
-          "category": "Strategic Ploy",
           "turn": "Either player’s turn",
           "phase": "Fight phase",
-          "when": "Fight phase, just after a LEGIONS OF EXCESS unit from your army destroys an enemy unit.",
-          "target": "That Legions OF Excess unit and one friendly Emperor’s Children unit within 6\" of it that is not within Engagement Range of one or more enemy units.",
-          "effect": "Your EMPEROR’S CHILDREN unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase."
+          "when": "Fight phase, just after an Emperor’s Children unit from your army destroys an enemy unit.",
+          "target": "That EMPEROR’S CHILDREN unit.",
+          "effect": "Select one friendly Legions of Excess unit within 6\" of your unit. One model in that LEGIONS OF EXCESS unit recovers up to 3 lost wounds or, if it is a Daemonettes unit, return upto D3+3 destroyed models to it instead."
         },
         {
           "name": "Violent Crescendo",
@@ -610,6 +411,16 @@
           "when": "Fight phase.",
           "target": "One Slaanesh Beasts, Slaanesh Infantry or SLAANESH Mounted unit from your army that has not been selected to fight this phase.",
           "effect": "Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". When doing so, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit."
+        },
+        {
+          "name": "Ecstatic Slaughter",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, just after a LEGIONS OF EXCESS unit from your army destroys an enemy unit.",
+          "target": "That Legions OF Excess unit and one friendly Emperor’s Children unit within 6\" of it that is not within Engagement Range of one or more enemy units.",
+          "effect": "Your EMPEROR’S CHILDREN unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase."
         },
         {
           "name": "Dark Apparitions",
@@ -671,16 +482,6 @@
           "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll."
         },
         {
-          "name": "Unshakeable Opponents",
-          "cp": 1,
-          "category": "Epic Deed",
-          "turn": "Either player’s turn",
-          "phase": "Command phase",
-          "when": "Command phase.",
-          "target": "One Emperor’s Children unit from your army.",
-          "effect": "Until the end of the turn, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill or Weapon Skill characteristic; the Hit roll; the Wound roll."
-        },
-        {
           "name": "Unbound Arrogance",
           "cp": 1,
           "category": "Epic Deed",
@@ -692,14 +493,14 @@
           "restrictions": "You can only use this Stratagem once per battle round."
         },
         {
-          "name": "Protection Of The Dark Prince",
+          "name": "Unshakeable Opponents",
           "cp": 1,
-          "category": "Strategic Ploy",
+          "category": "Epic Deed",
           "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase, just after a mortal wound or attack is allocated to a model in an Emperor’s Children unit from your army.",
-          "target": "That EMPEROR’S CHILDREN unit.",
-          "effect": "Until the end of the phase, models in your unit have the Feel No Pain 6+ ability, and the Feel No Pain 4+ ability against mortal wounds."
+          "phase": "Command phase",
+          "when": "Command phase.",
+          "target": "One Emperor’s Children unit from your army.",
+          "effect": "Until the end of the turn, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill or Weapon Skill characteristic; the Hit roll; the Wound roll."
         },
         {
           "name": "Embrace The Pain",
@@ -710,6 +511,16 @@
           "when": "Start of the Fight phase.",
           "target": "One Emperor’s Children Infantry unit from your army.",
           "effect": "Until the end of the phase, each time an enemy model within Engagement Range of your unit selects targets, it must select your unit as the target of its attacks."
+        },
+        {
+          "name": "Protection Of The Dark Prince",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "Any phase, just after a mortal wound or attack is allocated to a model in an Emperor’s Children unit from your army.",
+          "target": "That EMPEROR’S CHILDREN unit.",
+          "effect": "Until the end of the phase, models in your unit have the Feel No Pain 6+ ability, and the Feel No Pain 4+ ability against mortal wounds."
         },
         {
           "name": "Armour Of Abhorrence",
@@ -801,16 +612,6 @@
           "effect": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll."
         },
         {
-          "name": "Catalytic Stimulus",
-          "cp": 1,
-          "category": "Court of the Phoenician",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
-          "target": "One EMPEROR’S CHILDREN unit from your army that lost one or more wounds as a result of those attacks.",
-          "effect": "Your unit can make a surge move of up to D6\"."
-        },
-        {
           "name": "Euphoric Inspiration",
           "cp": 1,
           "category": "Court of the Phoenician",
@@ -819,6 +620,16 @@
           "when": "Your Charge phase.",
           "target": "One Emperor’s Children Daemon unit from your army.",
           "effect": "Until the end of the phase, you can re-roll Charge rolls for friendly Emperor’s Children units within 6\" of your unit."
+        },
+        {
+          "name": "Catalytic Stimulus",
+          "cp": 1,
+          "category": "Court of the Phoenician",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+          "target": "One EMPEROR’S CHILDREN unit from your army that lost one or more wounds as a result of those attacks.",
+          "effect": "Your unit can make a surge move of up to D6\"."
         }
       ],
       "rules": [
@@ -852,6 +663,16 @@
       ],
       "stratagems": [
         {
+          "name": "Psychedelic Soulflame",
+          "cp": 1,
+          "category": "Elegant Brutes",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your Shooting phase or the Fight phase, when a friendly EMPEROR’S CHILDREN TERMINATOR unit is selected to attack.",
+          "target": "That EMPEROR’S CHILDREN TERMINATOR unit",
+          "effect": "Your unit’s attacks have +2 S."
+        },
+        {
           "name": "Warp Plunge",
           "cp": 1,
           "category": "Elegant Brutes",
@@ -870,16 +691,6 @@
           "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN TERMINATOR unit.",
           "target": "That EMPEROR’S CHILDREN TERMINATOR unit.",
           "effect": "Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
-        },
-        {
-          "name": "Psychedelic Soulflame",
-          "cp": 1,
-          "category": "Elegant Brutes",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your Shooting phase or the Fight phase, when a friendly EMPEROR’S CHILDREN TERMINATOR unit is selected to attack.",
-          "target": "That EMPEROR’S CHILDREN TERMINATOR unit",
-          "effect": "Your unit’s attacks have +2 S."
         }
       ],
       "rules": [
@@ -978,26 +789,6 @@
       ],
       "stratagems": [
         {
-          "name": "Capricious Reactions",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
-          "target": "One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
-        },
-        {
-          "name": "Honour The Prince",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase.",
-          "target": "One Emperor’s Children Infantry unit from your army that has not been selected to move this phase.",
-          "effect": "Until the end of the phase, if your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
-        },
-        {
           "name": "Combat Stimms",
           "cp": 2,
           "category": "Battle Tactic",
@@ -1018,14 +809,24 @@
           "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability."
         },
         {
-          "name": "Dark Vigour",
+          "name": "Honour The Prince",
           "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
+          "category": "Battle Tactic",
+          "turn": "Your turn",
           "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
-          "target": "One Emperor’s Children unit from your army (excluding Beasts and Vehicles) that is within 8\" of the enemy unit that just ended that move.",
-          "effect": "Your unit can make a Normal move of up to 6\"."
+          "when": "Your Movement phase.",
+          "target": "One Emperor’s Children Infantry unit from your army that has not been selected to move this phase.",
+          "effect": "Until the end of the phase, if your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
+        },
+        {
+          "name": "Capricious Reactions",
+          "cp": 1,
+          "category": "Battle Tactic",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+          "target": "One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
         },
         {
           "name": "Cruel Raiders",
@@ -1036,6 +837,16 @@
           "when": "End of your opponent’s Fight phase.",
           "target": "One Emperor’s Children unit from your army that is wholly within 9\" of one or more battlefield edges and not within 3\" horizontally of one or more enemy units.",
           "effect": "Remove your unit from the battlefield and place it into Strategic Reserves."
+        },
+        {
+          "name": "Dark Vigour",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+          "target": "One Emperor’s Children unit from your army (excluding Beasts and Vehicles) that is within 8\" of the enemy unit that just ended that move.",
+          "effect": "Your unit can make a Normal move of up to 6\"."
         }
       ],
       "rules": [
@@ -1077,6 +888,16 @@
       ],
       "stratagems": [
         {
+          "name": "Deft Parry",
+          "cp": 1,
+          "category": "Battle Tactic",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, just after an enemy unit has selected its targets.",
+          "target": "One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
+        },
+        {
           "name": "Incessant Violence",
           "cp": 1,
           "category": "Battle Tactic",
@@ -1095,16 +916,6 @@
           "when": "Fight phase.",
           "target": "One Emperor’s Children unit from your army that made a Charge move this turn and has not been selected to fight this phase.",
           "effect": "Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1."
-        },
-        {
-          "name": "Deft Parry",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, just after an enemy unit has selected its targets.",
-          "target": "One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
         },
         {
           "name": "Death Ecstasy",
@@ -1186,16 +997,6 @@
           "effect": "Until the end of the phase, each time a model in your unit makes a move, it can move through enemy models (excluding MONSTERS and VEHICLES). When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
         },
         {
-          "name": "Outflanking Strike",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Fight phase",
-          "when": "End of your opponent’s Fight phase.",
-          "target": "One Emperor’s Children Transport from your army, or up to two Emperor’s Children Dedicated Transports from your army.",
-          "effect": "For each of those TRANSPORTS wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into Strategic Reserves."
-        },
-        {
           "name": "Reactive Disembarkation",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1204,6 +1005,16 @@
           "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "target": "One Emperor’s Children Transport from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "effect": "One Emperor’s Children unit embarked within your TRANSPORT can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that TRANSPORT and not within Engagement Range of one or more enemy units."
+        },
+        {
+          "name": "Outflanking Strike",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Fight phase",
+          "when": "End of your opponent’s Fight phase.",
+          "target": "One Emperor’s Children Transport from your army, or up to two Emperor’s Children Dedicated Transports from your army.",
+          "effect": "For each of those TRANSPORTS wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into Strategic Reserves."
         },
         {
           "name": "Onto The Next",
@@ -1216,16 +1027,6 @@
           "effect": "If your EMPEROR’S CHILDREN unit is wholly within 6\" of that TRANSPORT, it can embark within it. Your unit can embark within that TRANSPORT in a turn it disembarked from a TRANSPORT."
         },
         {
-          "name": "Ceaseless Onslaught",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Charge phase",
-          "when": "Your Charge phase.",
-          "target": "One Emperor’s Children unit from your army that disembarked from a Transport that made a Normal move this turn.",
-          "effect": "Your EMPEROR’S CHILDREN unit is treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation."
-        },
-        {
           "name": "Advance And Claim",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1234,6 +1035,16 @@
           "when": "Your Command phase.",
           "target": "One Emperor’s Children Transport from your army that has one or more Tormentors units embarked within it (excluding Battle-shocked units).",
           "effect": "Select one objective marker you control that your TRANSPORT is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+        },
+        {
+          "name": "Ceaseless Onslaught",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Charge phase",
+          "when": "Your Charge phase.",
+          "target": "One Emperor’s Children unit from your army that disembarked from a Transport that made a Normal move this turn.",
+          "effect": "Your EMPEROR’S CHILDREN unit is treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation."
         }
       ],
       "rules": [
@@ -1275,16 +1086,6 @@
       ],
       "stratagems": [
         {
-          "name": "Refusal To Be Outdone",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Your turn",
-          "phase": "Charge phase",
-          "when": "Your Charge phase, when a friendly EMPEROR’S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge.",
-          "target": "That EMPEROR’S CHILDREN CHARACTER unit.",
-          "effect": "Your unit can re-roll charge rolls. Your unit must end that charge move engaged with one or more of those enemy units."
-        },
-        {
           "name": "Heightened Jealousy",
           "cp": 1,
           "category": "Battle Tactic",
@@ -1293,6 +1094,16 @@
           "when": "Your Shooting phase or the Fight phase, just after an Emperor’s Children Character unit becomes your army’s Favoured Champions, or just after your army’s Favoured Champions unit destroys an enemy unit.",
           "target": "Your army’s Favoured Champions unit.",
           "effect": "Until the end of the phase, each time a model in an EMPEROR’S CHILDREN CHARACTER unit from your army that is not your army’s Favoured Champions makes an attack, add 1 to the Strength characteristic of that attack."
+        },
+        {
+          "name": "Refusal To Be Outdone",
+          "cp": 1,
+          "category": "Battle Tactic",
+          "turn": "Your turn",
+          "phase": "Charge phase",
+          "when": "Your Charge phase, when a friendly EMPEROR’S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge.",
+          "target": "That EMPEROR’S CHILDREN CHARACTER unit.",
+          "effect": "Your unit can re-roll charge rolls. Your unit must end that charge move engaged with one or more of those enemy units."
         },
         {
           "name": "Devoted Duellists",
@@ -1316,16 +1127,6 @@
           "restrictions": "You can only use this Stratagem once per battle round."
         },
         {
-          "name": "Vengeful Surge",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged EMPEROR’S CHILDREN CHARACTER unit this phase has shot.",
-          "target": "That EMPEROR’S CHILDREN CHARACTER unit.",
-          "effect": "Your unit can make a surge move of up to D6\". If your unit is not your army’s Favoured Champions, you can re-roll the dice to determine the distance of that surge move."
-        },
-        {
           "name": "Beautiful Death",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1334,6 +1135,16 @@
           "when": "Fight phase, just after an enemy unit has selected its targets.",
           "target": "One Emperor’s Children Character unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is your army’s Favoured Champions. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
+        },
+        {
+          "name": "Vengeful Surge",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged EMPEROR’S CHILDREN CHARACTER unit this phase has shot.",
+          "target": "That EMPEROR’S CHILDREN CHARACTER unit.",
+          "effect": "Your unit can make a surge move of up to D6\". If your unit is not your army’s Favoured Champions, you can re-roll the dice to determine the distance of that surge move."
         }
       ],
       "rules": [
@@ -1363,6 +1174,16 @@
       ],
       "stratagems": [
         {
+          "name": "Intoxicated By Triumph",
+          "cp": 1,
+          "category": "Spectacle of Slaughter",
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall-back move, if that FLAWLESS BLADES unit is unengaged.",
+          "target": "That FLAWLESS BLADES unit.",
+          "effect": "Your unit can make a normal move of up to D3+3\"."
+        },
+        {
           "name": "Honour Is For Fools",
           "cp": 1,
           "category": "Spectacle of Slaughter",
@@ -1381,16 +1202,6 @@
           "when": "Your Charge phase, when a friendly FLAWLESS BLADES unit starts a charge move.",
           "target": "That FLAWLESS BLADES unit.",
           "effect": "Your unit can move through models (excluding MONSTER/VEHICLE models)."
-        },
-        {
-          "name": "Intoxicated By Triumph",
-          "cp": 1,
-          "category": "Spectacle of Slaughter",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall-back move, if that FLAWLESS BLADES unit is unengaged.",
-          "target": "That FLAWLESS BLADES unit.",
-          "effect": "Your unit can make a normal move of up to D3+3\"."
         }
       ],
       "rules": [

@@ -1,8 +1,8 @@
 {
   "slug": "death-guard",
   "name": "Death Guard",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -31,7 +31,7 @@
             },
             {
               "models": 10,
-              "points": 370
+              "points": 390
             }
           ],
           "repeatFromCopy": 3,
@@ -46,7 +46,7 @@
             },
             {
               "models": 10,
-              "points": 400
+              "points": 420
             }
           ]
         },
@@ -107,14 +107,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 75
+              "points": 85
             }
           ],
           "repeatFromCopy": 4,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 85
+              "points": 95
             }
           ]
         },
@@ -134,7 +134,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 185
+              "points": 170
             }
           ]
         },
@@ -191,7 +191,7 @@
             {
               "id": "4841444553204c415343414e4e4f4e",
               "name": "Hades Lascannon",
-              "points": 15
+              "points": 10
             }
           ],
           "repeatFromCopy": 2,
@@ -302,7 +302,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 60
+              "points": 75
+            }
+          ],
+          "repeatFromCopy": 3,
+          "repeatTiers": [
+            {
+              "models": 1,
+              "points": 85
             }
           ]
         },
@@ -322,7 +329,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 375
+              "points": 390
             }
           ]
         },
@@ -332,11 +339,22 @@
           "tiers": [
             {
               "models": 1,
-              "points": 95
+              "points": 105
             },
             {
               "models": 2,
               "points": 190
+            }
+          ],
+          "repeatFromCopy": 3,
+          "repeatTiers": [
+            {
+              "models": 1,
+              "points": 115
+            },
+            {
+              "models": 2,
+              "points": 200
             }
           ]
         },
@@ -373,7 +391,7 @@
           "tiers": [
             {
               "models": 5,
-              "points": 90
+              "points": 100
             },
             {
               "models": 7,
@@ -381,7 +399,7 @@
             },
             {
               "models": 10,
-              "points": 175
+              "points": 190
             }
           ]
         },
@@ -405,7 +423,7 @@
             },
             {
               "models": 20,
-              "points": 130
+              "points": 140
             }
           ]
         },
@@ -425,7 +443,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 90
+              "points": 105
             }
           ]
         }
@@ -454,14 +472,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 265
+              "points": 255
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 280
+              "points": 270
             }
           ]
         },
@@ -471,7 +489,7 @@
           "tiers": [
             {
               "models": 3,
-              "points": 45
+              "points": 40
             },
             {
               "models": 6,
@@ -485,7 +503,7 @@
           "tiers": [
             {
               "models": 10,
-              "points": 115
+              "points": 105
             }
           ]
         },
@@ -495,11 +513,11 @@
           "tiers": [
             {
               "models": 3,
-              "points": 110
+              "points": 100
             },
             {
               "models": 6,
-              "points": 220
+              "points": 200
             }
           ]
         },
@@ -509,318 +527,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 280
-            }
-          ]
-        },
-        {
-          "id": "4348414f5320535041574e",
-          "name": "CHAOS SPAWN",
-          "tiers": [
-            {
-              "models": 2,
-              "points": 80
-            }
-          ]
-        },
-        {
-          "id": "4441454d4f4e205052494e4345204f46204e5552474c45",
-          "name": "DAEMON PRINCE OF NURGLE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 185
-            }
-          ]
-        },
-        {
-          "id": "4441454d4f4e205052494e4345204f46204e5552474c4520574954482057494e4753",
-          "name": "DAEMON PRINCE OF NURGLE WITH WINGS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 160
-            }
-          ]
-        },
-        {
-          "id": "44454154485348524f5544205445524d494e41544f5253",
-          "name": "DEATHSHROUD TERMINATORS",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 150
-            },
-            {
-              "models": 6,
-              "points": 305
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 160
-            },
-            {
-              "models": 6,
-              "points": 315
-            }
-          ]
-        },
-        {
-          "id": "444546494c4552",
-          "name": "DEFILER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 300
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "484541565920524541504552204155544f43414e4e4f4e",
-              "name": "Heavy Reaper Autocannon",
-              "points": 15
-            },
-            {
-              "id": "4841444553204c415343414e4e4f4e",
-              "name": "Hades Lascannon",
-              "points": 15
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 350
-            }
-          ]
-        },
-        {
-          "id": "464f4554494420424c4f41542d44524f4e45",
-          "name": "FOETID BLOAT-DRONE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 100
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 110
-            }
-          ]
-        },
-        {
-          "id": "464f4554494420424c4f41542d44524f4e45205749544820484541565920424c49474854204c41554e43484552",
-          "name": "FOETID BLOAT-DRONE WITH HEAVY BLIGHT LAUNCHER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 125
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 135
-            }
-          ]
-        },
-        {
-          "id": "464f554c20424c49474854535041574e",
-          "name": "FOUL BLIGHTSPAWN",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 60
-            }
-          ]
-        },
-        {
-          "id": "48454c4252555445",
-          "name": "HELBRUTE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 105
-            }
-          ]
-        },
-        {
-          "id": "49434f4e20424541524552",
-          "name": "ICON BEARER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 45
-            }
-          ]
-        },
-        {
-          "id": "4c4f5244204f4620434f4e544147494f4e",
-          "name": "LORD OF CONTAGION",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 110
-            }
-          ]
-        },
-        {
-          "id": "4c4f5244204f4620504f584553",
-          "name": "LORD OF POXES",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 65
-            }
-          ]
-        },
-        {
-          "id": "4c4f5244204f4620564952554c454e4345",
-          "name": "LORD OF VIRULENCE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 90
-            }
-          ]
-        },
-        {
-          "id": "4d414c49474e414e5420504c41475545434153544552",
-          "name": "MALIGNANT PLAGUECASTER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 60
-            }
-          ]
-        },
-        {
-          "id": "4d4941534d4943204d414c49474e4946494552",
-          "name": "MIASMIC MALIGNIFIER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 105
-            }
-          ]
-        },
-        {
-          "id": "4d4f52544152494f4e",
-          "name": "MORTARION",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 375
-            }
-          ]
-        },
-        {
-          "id": "4d5950484954494320424c494748542d4841554c455253",
-          "name": "MYPHITIC BLIGHT-HAULERS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 95
-            },
-            {
-              "models": 2,
-              "points": 190
-            }
-          ]
-        },
-        {
-          "id": "4e4f58494f555320424c494748544252494e474552",
-          "name": "NOXIOUS BLIGHTBRINGER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 50
-            }
-          ]
-        },
-        {
-          "id": "504c41475545425552535420435241574c4552",
-          "name": "PLAGUEBURST CRAWLER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 170
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 200
-            }
-          ]
-        },
-        {
-          "id": "504c41475545204d4152494e4553",
-          "name": "PLAGUE MARINES",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 90
-            },
-            {
-              "models": 7,
-              "points": 125
-            },
-            {
-              "models": 10,
-              "points": 175
-            }
-          ]
-        },
-        {
-          "id": "504c414755452053555247454f4e",
-          "name": "PLAGUE SURGEON",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 50
-            }
-          ]
-        },
-        {
-          "id": "504f5857414c4b455253",
-          "name": "POXWALKERS",
-          "tiers": [
-            {
-              "models": 10,
-              "points": 65
-            },
-            {
-              "models": 20,
-              "points": 130
-            }
-          ]
-        },
-        {
-          "id": "54414c4c594d414e",
-          "name": "TALLYMAN",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 60
-            }
-          ]
-        },
-        {
-          "id": "545950485553",
-          "name": "TYPHUS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 90
+              "points": 270
             }
           ]
         }
@@ -836,7 +543,7 @@
         {
           "id": "434f524e55434f504841475553",
           "name": "Cornucophagus",
-          "points": 35,
+          "points": 20,
           "description": "Lord of Poxes only. In the Declare Battle Formations step select one Plague. Until the end of the battle, while an enemy unit is within Contagion Range of the bearer, that enemy unit has the effect of that Plague in addition to any other."
         },
         {
@@ -947,16 +654,6 @@
       ],
       "stratagems": [
         {
-          "name": "Soulrot Flux",
-          "cp": 1,
-          "category": "Contagion Engines",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, when an enemy unit is selected to make a fall-back move, if that enemy unit is engaged with a friendly CONTAGION ENGINE unit.",
-          "target": "That CONTAGION ENGINE unit.",
-          "effect": "When an enemy unit engaged with your unit is selected to make a fall-back move, roll one D6:\n\nOn a 1, that enemy unit suffers 1 mortal wound.\nOn a 2-5, that enemy unit suffers D3 mortal wounds.\nOn a 6, that enemy unit suffers 3 mortal wounds."
-        },
-        {
           "name": "Bloodrust Deluge",
           "cp": 1,
           "category": "Contagion Engines",
@@ -965,6 +662,16 @@
           "when": "Your Shooting phase, when a friendly CONTAGION ENGINE unit is selected to shoot.",
           "target": "That CONTAGION ENGINE unit.",
           "effect": "Select one visible enemy unit. That enemy unit is Afflicted until your unit has attacked."
+        },
+        {
+          "name": "Soulrot Flux",
+          "cp": 1,
+          "category": "Contagion Engines",
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, when an enemy unit is selected to make a fall-back move, if that enemy unit is engaged with a friendly CONTAGION ENGINE unit.",
+          "target": "That CONTAGION ENGINE unit.",
+          "effect": "When an enemy unit engaged with your unit is selected to make a fall-back move, roll one D6:\n\nOn a 1, that enemy unit suffers 1 mortal wound.\nOn a 2-5, that enemy unit suffers D3 mortal wounds.\nOn a 6, that enemy unit suffers 3 mortal wounds."
         },
         {
           "name": "Fresh Vectors",
@@ -1026,16 +733,6 @@
           "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit (excluding MONSTERS and VEHICLES) you can re-roll the Hit roll."
         },
         {
-          "name": "Blooming Pestilence",
-          "cp": 1,
-          "category": "Epic Deed",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Start of any phase.",
-          "target": "One Terminator unit from your army.",
-          "effect": "Until the end of the phase, add 3\" to the Contagion Range of models in your unit."
-        },
-        {
           "name": "Signal Pox",
           "cp": 1,
           "category": "Epic Deed",
@@ -1044,6 +741,16 @@
           "when": "Your Command phase.",
           "target": "One Lord of Virulence model from your army.",
           "effect": "Select one objective marker within 30\" of and visible to your model. Until the start of your next turn, while an enemy unit is within range of that objective marker, that unit is Afflicted."
+        },
+        {
+          "name": "Blooming Pestilence",
+          "cp": 1,
+          "category": "Epic Deed",
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "Start of any phase.",
+          "target": "One Terminator unit from your army.",
+          "effect": "Until the end of the phase, add 3\" to the Contagion Range of models in your unit."
         },
         {
           "name": "Undying Spite",
@@ -1103,14 +810,14 @@
       ],
       "stratagems": [
         {
-          "name": "Droning Horror",
+          "name": "Eye Of The Swarm",
           "cp": 1,
           "category": "Flyblown Host",
           "turn": "Your turn",
           "phase": "Shooting phase",
           "when": "Your Shooting phase, when a friendly PLAGUE MARINES unit is selected to shoot.",
           "target": "That PLAGUE MARINES unit.",
-          "effect": "Your unit’s ranged attacks:\n\nCan re-roll hit rolls of 1.\nThat target a unit within half range, can re-roll wound rolls of 1."
+          "effect": "Your unit’s ranged attacks have [CLOSE-QUARTERS]."
         },
         {
           "name": "Nauseating Paroxysms",
@@ -1123,14 +830,14 @@
           "effect": "Select one enemy unit engaged with your unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll."
         },
         {
-          "name": "Eye Of The Swarm",
+          "name": "Droning Horror",
           "cp": 1,
           "category": "Flyblown Host",
           "turn": "Your turn",
           "phase": "Shooting phase",
           "when": "Your Shooting phase, when a friendly PLAGUE MARINES unit is selected to shoot.",
           "target": "That PLAGUE MARINES unit.",
-          "effect": "Your unit’s ranged attacks have [CLOSE-QUARTERS]."
+          "effect": "Your unit’s ranged attacks:\n\nCan re-roll hit rolls of 1.\nThat target a unit within half range, can re-roll wound rolls of 1."
         }
       ],
       "rules": [
@@ -1182,24 +889,14 @@
           "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a visible enemy unit (excluding AIRCRAFT) within your opponent’s deployment zone, you can re-roll the Hit roll."
         },
         {
-          "name": "Blighted Land",
-          "cp": 2,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "End of your Movement phase.",
-          "target": "One Death Guard Vehicle unit from your army.",
-          "effect": "Select one terrain feature within 24\" of and visible to your unit. Until the start of your next turn, enemy units are Afflicted while they are within 3\" of that terrain feature."
-        },
-        {
-          "name": "Relentless Grind",
+          "name": "Eyestinger Storm",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement or Charge phase",
-          "when": "Your Movement phase or your Charge phase.",
-          "target": "One Death Guard Vehicle unit from your army that has not been selected to move or charge this phase.",
-          "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features."
+          "turn": "Opponent’s turn",
+          "phase": "Command phase",
+          "when": "Your opponent’s Command phase.",
+          "target": "One Death Guard Vehicle unit from your army.",
+          "effect": "Select one objective marker visible to one or more models in your unit. Each Afflicted enemy unit within range of that objective marker must take a Battle-shock test. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase."
         },
         {
           "name": "Stinking Mire",
@@ -1212,6 +909,16 @@
           "effect": "Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls."
         },
         {
+          "name": "Blighted Land",
+          "cp": 2,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "End of your Movement phase.",
+          "target": "One Death Guard Vehicle unit from your army.",
+          "effect": "Select one terrain feature within 24\" of and visible to your unit. Until the start of your next turn, enemy units are Afflicted while they are within 3\" of that terrain feature."
+        },
+        {
           "name": "Font Of Filth",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1222,14 +929,14 @@
           "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [ASSAULT] ability."
         },
         {
-          "name": "Eyestinger Storm",
+          "name": "Relentless Grind",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Command phase",
-          "when": "Your opponent’s Command phase.",
-          "target": "One Death Guard Vehicle unit from your army.",
-          "effect": "Select one objective marker visible to one or more models in your unit. Each Afflicted enemy unit within range of that objective marker must take a Battle-shock test. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase."
+          "turn": "Your turn",
+          "phase": "Movement or Charge phase",
+          "when": "Your Movement phase or your Charge phase.",
+          "target": "One Death Guard Vehicle unit from your army that has not been selected to move or charge this phase.",
+          "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features."
         }
       ],
       "rules": [
@@ -1247,17 +954,27 @@
         {
           "id": "484f5354204f4620544845204859425249444953454420504f58",
           "name": "Host of the Hybridised Pox",
-          "points": 40,
+          "points": 25,
           "description": "DEATH GUARD INFANTRY model only. (Once per battle, per army) In your Command phase, you can use this ability. If you do, select one of the Plague listed in Nurgle’s Gift. Enemy units within Contagion Range of this unit also have the effect of that Plague in addition to your army’s chosen Plague until the end of the battle."
         },
         {
           "id": "52454a5556454e4154494e4720535741524d",
           "name": "Rejuvenating Swarm",
-          "points": 20,
+          "points": 30,
           "description": "DEATH GUARD INFANTRY model only (excluding TERMINATOR models). Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls."
         }
       ],
       "stratagems": [
+        {
+          "name": "Simultaneous Contamination",
+          "cp": 1,
+          "category": "Paragons of Putrescence",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly DEATH GUARD CHARACTER unit starts an action.",
+          "target": "That DEATH GUARD CHARACTER unit.",
+          "effect": "That action does not prevent your unit from being eligible to shoot."
+        },
         {
           "name": "Aggravus Spasms",
           "cp": 1,
@@ -1277,16 +994,6 @@
           "when": "Start of the Command phase.",
           "target": "One friendly DEATH GUARD CHARACTER unit.",
           "effect": "Your unit has +1 OC until the end of the turn."
-        },
-        {
-          "name": "Simultaneous Contamination",
-          "cp": 1,
-          "category": "Paragons of Putrescence",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly DEATH GUARD CHARACTER unit starts an action.",
-          "target": "That DEATH GUARD CHARACTER unit.",
-          "effect": "That action does not prevent your unit from being eligible to shoot."
         }
       ],
       "rules": [
@@ -1348,26 +1055,6 @@
           "effect": "Select one enemy unit that made one or more attacks that targeted your unit this phase. Until the end of the battle, that enemy unit is Afflicted."
         },
         {
-          "name": "Shambling Wall",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
-          "target": "One Death Guard unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly Poxwalkers unit within 3\" of your unit and visible to both your unit and the attacking unit.",
-          "effect": "Until the end of the phase, each time you would allocate an attack to a model in your DEATH GUARD unit, if your POXWALKERS unit is visible to the attacking model and is an eligible target for that attack, no saving throw is made for that attack; instead a number of POXWALKERS from your POXWALKERS unit equal to the Damage characteristic of that attack are destroyed."
-        },
-        {
-          "name": "Shock And Horror",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Charge phase",
-          "when": "Your Charge phase, just after a Death Guard unit from your army ends a Charge move.",
-          "target": "That DEATH GUARD unit.",
-          "effect": "Each enemy unit within Engagement Range of your unit must take a Battle-shock test, subtracting 1 from that test."
-        },
-        {
           "name": "Hidden Amongst The Dead",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1386,6 +1073,26 @@
           "when": "Fight phase, just after an enemy unit has selected its targets.",
           "target": "One Poxwalkers unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "effect": "After the attacking unit has fought, roll one D6 for each model from your unit that was destroyed as a result of those attacks: on a 6, the attacking unit suffers 1 mortal wound. If your unit is not destroyed after the attacking unit has fought, enemy models destroyed as a result of this Stratagem count as enemy models destroyed by an attack made by a model in your unit for the purposes of the Curse of the Walking Pox ability."
+        },
+        {
+          "name": "Shock And Horror",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Charge phase",
+          "when": "Your Charge phase, just after a Death Guard unit from your army ends a Charge move.",
+          "target": "That DEATH GUARD unit.",
+          "effect": "Each enemy unit within Engagement Range of your unit must take a Battle-shock test, subtracting 1 from that test."
+        },
+        {
+          "name": "Shambling Wall",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+          "target": "One Death Guard unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly Poxwalkers unit within 3\" of your unit and visible to both your unit and the attacking unit.",
+          "effect": "When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that DEATH GUARD unit and if your POXWALKERS unit is visible to the attacking unit, your opponent does the following:\n\nSelect one wound.\nEnd the attack sequence for that wound.\nA number of models in your POXWALKERS unit equal to that attack’s D are destroyed.Your opponent repeats these steps until there are no wounds to resolve, or until your POXWALKERS unit is destroyed (whichever happens first). When your POXWALKERS unit is destroyed, the attack sequence continues for any remaining attacks."
         }
       ],
       "rules": [
@@ -1437,26 +1144,6 @@
           "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit that is within Engagement Range of one or more Plague Legions units from your army, you can re-roll the Hit roll."
         },
         {
-          "name": "Mireslick",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, when an enemy unit (excluding MONSTERS and VEHICLES) is selected to Fall Back.",
-          "target": "One Plague Legions unit from your army that is within Engagement Range of that enemy unit.",
-          "effect": "Until the end of the phase, while an enemy unit is within Engagement Range of your unit, each time that unit is selected to Fall Back, it must take a Leadership test. If that test is failed, that unit must Remain Stationary this phase instead."
-        },
-        {
-          "name": "Fleshy Avalanche",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement or Charge phase",
-          "when": "Your Movement phase or your Charge phase.",
-          "target": "One Plague Legions Monster unit from your army that has not been selected to move or charge this phase.",
-          "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features."
-        },
-        {
           "name": "All Is Rot",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1486,6 +1173,26 @@
           "when": "Your Shooting phase.",
           "target": "One Plague Legions unit from your army.",
           "effect": "Until the end of the phase, while an enemy unit is within 6\" of your unit, that enemy unit is Afflicted."
+        },
+        {
+          "name": "Mireslick",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, when an enemy unit (excluding MONSTERS and VEHICLES) is selected to Fall Back.",
+          "target": "One Plague Legions unit from your army that is within Engagement Range of that enemy unit.",
+          "effect": "Until the end of the phase, while an enemy unit is within Engagement Range of your unit, each time that unit is selected to Fall Back, it must take a Leadership test. If that test is failed, that unit must Remain Stationary this phase instead."
+        },
+        {
+          "name": "Fleshy Avalanche",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Movement or Charge phase",
+          "when": "Your Movement phase or your Charge phase.",
+          "target": "One Plague Legions Monster unit from your army that has not been selected to move or charge this phase.",
+          "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features."
         }
       ],
       "rules": [
@@ -1537,16 +1244,6 @@
           "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack."
         },
         {
-          "name": "Plaguesurge",
-          "cp": 2,
-          "category": "Epic Deed",
-          "turn": "Your turn",
-          "phase": "Command phase",
-          "when": "Your Command phase.",
-          "target": "Your Death Guard WARLORD that is on the battlefield.",
-          "effect": "Until the start of your next Command phase, add 3\" to the Contagion Range of models from your army."
-        },
-        {
           "name": "Leechspore Eruption",
           "cp": 1,
           "category": "Epic Deed",
@@ -1555,6 +1252,16 @@
           "when": "Your Command phase.",
           "target": "One Death Guard model your army that has lost one or more wounds.",
           "effect": "Select one enemy unit within 3\" of your model. Roll a number of D6 equal to the number of wounds your model has lost: for each 5+, that enemy unit suffers one mortal wound (to a maximum of 6 mortal wounds) and your model regains 1 lost wound (to a maximum of 6 lost wounds)."
+        },
+        {
+          "name": "Plaguesurge",
+          "cp": 2,
+          "category": "Epic Deed",
+          "turn": "Your turn",
+          "phase": "Command phase",
+          "when": "Your Command phase.",
+          "target": "Your Death Guard WARLORD that is on the battlefield.",
+          "effect": "Until the start of your next Command phase, add 3\" to the Contagion Range of models from your army."
         },
         {
           "name": "Putrid Detonation",

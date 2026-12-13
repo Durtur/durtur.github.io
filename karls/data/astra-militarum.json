@@ -1,8 +1,8 @@
 {
   "slug": "astra-militarum",
   "name": "Astra Militarum",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -215,11 +215,11 @@
           "tiers": [
             {
               "models": 10,
-              "points": 70
+              "points": 65
             },
             {
               "models": 20,
-              "points": 145
+              "points": 130
             }
           ]
         },
@@ -249,11 +249,11 @@
           "tiers": [
             {
               "models": 10,
-              "points": 70
+              "points": 65
             },
             {
               "models": 20,
-              "points": 135
+              "points": 120
             }
           ]
         },
@@ -327,7 +327,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 110
+              "points": 130
             }
           ]
         },
@@ -354,11 +354,11 @@
           "tiers": [
             {
               "models": 10,
-              "points": 70
+              "points": 65
             },
             {
               "models": 20,
-              "points": 135
+              "points": 130
             }
           ]
         },
@@ -422,7 +422,7 @@
           "wargearCosts": [
             {
               "id": "424f4d42415354204649454c442047554e",
-              "name": "Bombast field gun",
+              "name": "Bombast Field Gun",
               "points": 10
             }
           ]
@@ -460,14 +460,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 115
+              "points": 105
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 125
+              "points": 115
             }
           ]
         },
@@ -481,7 +481,7 @@
             },
             {
               "models": 2,
-              "points": 140
+              "points": 130
             }
           ]
         },
@@ -559,7 +559,7 @@
           "wargearCosts": [
             {
               "id": "4b5249454720484541565920464c414d4552",
-              "name": "Krieg heavy flamer",
+              "name": "Krieg Heavy Flamer",
               "points": 5
             }
           ]
@@ -604,13 +604,13 @@
           "tiers": [
             {
               "models": 1,
-              "points": 195
+              "points": 180
             }
           ],
           "wargearCosts": [
             {
               "id": "44454d4f4c495348455220424154544c452043414e4e4f4e",
-              "name": "Demolisher battle cannon",
+              "name": "Demolisher Battle Cannon",
               "points": 15
             },
             {
@@ -633,7 +633,7 @@
           "repeatTiers": [
             {
               "models": 1,
-              "points": 210
+              "points": 195
             }
           ]
         },
@@ -884,14 +884,14 @@
           "tiers": [
             {
               "models": 5,
-              "points": 85
+              "points": 90
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 5,
-              "points": 95
+              "points": 110
             }
           ]
         },
@@ -969,14 +969,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 260
+              "points": 245
             }
           ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 275
+              "points": 260
             }
           ]
         },
@@ -986,14 +986,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 290
+              "points": 275
             }
           ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 305
+              "points": 290
             }
           ]
         },
@@ -1132,22 +1132,11 @@
           "tiers": [
             {
               "models": 5,
-              "points": 75
+              "points": 70
             },
             {
               "models": 10,
               "points": 150
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 85
-            },
-            {
-              "models": 10,
-              "points": 160
             }
           ]
         },
@@ -1157,7 +1146,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 85
+              "points": 70
             }
           ]
         },
@@ -1219,16 +1208,6 @@
       ],
       "stratagems": [
         {
-          "name": "Stirred To Action",
-          "cp": 1,
-          "category": "Abhuman Auxiliaries",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged BULLGRYN SQUAD/OGRYN SQUAD unit has shot.",
-          "target": "That BULLGRYN SQUAD/OGRYN SQUAD unit.",
-          "effect": "Your unit can make a surge move of up to D6\"."
-        },
-        {
           "name": "Low Profile",
           "cp": 1,
           "category": "Abhuman Auxiliaries",
@@ -1237,6 +1216,16 @@
           "when": "Your Shooting phase, when a friendly RATLINGS unit has shot.",
           "target": "That RATLINGS unit.",
           "effect": "Those ranged attacks do not prevent your unit from being hidden."
+        },
+        {
+          "name": "Stirred To Action",
+          "cp": 1,
+          "category": "Abhuman Auxiliaries",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged BULLGRYN SQUAD/OGRYN SQUAD unit has shot.",
+          "target": "That BULLGRYN SQUAD/OGRYN SQUAD unit.",
+          "effect": "Your unit can make a surge move of up to D6\"."
         },
         {
           "name": "Thick-Skulled Obdurance",
@@ -1252,7 +1241,7 @@
       "rules": [
         {
           "name": "Absolutist Principles",
-          "description": "■ Friendly BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS units have ABHUMAN.\n\n■ Friendly COMMISSAR models can:\n\n■ Issue the Take Aim! Order.\n\n■ Issue 1 Order to a friendly ABHUMAN unit.\n\nThis detachment has the ABHUMAN tag and cannot be taken with another ABHUMAN detachment."
+          "description": "■ Friendly BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS units have ABHUMAN.\n\n■ Friendly COMMISSAR models can:\n\n■ Issue the Take Aim! Order.\n\n■ Issue 1 Order to a friendly ABHUMAN unit.\n\n■ Friendly COMMISSAR/RATLINGS units have the following ability:\n\nEnemy Position Identified (Once per phase, per army): In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ASTRA MILITARUM units’ ranged attacks that target that enemy unit have [IGNORES COVER].\n\nThis detachment has the ABHUMAN tag and cannot be taken with another ABHUMAN detachment."
         }
       ]
     },
@@ -1308,16 +1297,6 @@
           "effect": "Until the end of the phase, each time a model in your unit makes an attack, add 1 to the Wound roll."
         },
         {
-          "name": "Combined Fire",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, just after an Armoured Skirmisher unit from your army has shot.",
-          "target": "That ARMOURED SKIRMISHER unit.",
-          "effect": "Select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover, and each time an ARMOURED SKIRMISHER unit from your army makes an attack that targets that unit, improve the Strength characteristic of that attack by 2."
-        },
-        {
           "name": "Supporting Ordnance",
           "cp": 1,
           "category": "Battle Tactic",
@@ -1328,14 +1307,14 @@
           "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a visible MONSTER or VEHICLE unit, you can re-roll the Hit roll."
         },
         {
-          "name": "Mobile Firebase",
+          "name": "Combined Fire",
           "cp": 1,
-          "category": "Strategic Ploy",
+          "category": "Battle Tactic",
           "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, just after an Armoured Skirmisher unit from your army Advances or Falls Back.",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, just after an Armoured Skirmisher unit from your army has shot.",
           "target": "That ARMOURED SKIRMISHER unit.",
-          "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced or Fell Back."
+          "effect": "Select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover, and each time an ARMOURED SKIRMISHER unit from your army makes an attack that targets that unit, improve the Strength characteristic of that attack by 2."
         },
         {
           "name": "Burst Of Speed",
@@ -1346,6 +1325,16 @@
           "when": "End of your Movement phase.",
           "target": "One ASTRA MILITARUM unit from your army that did not Remain Stationary or arrive from Reserves this phase.",
           "effect": "Your unit can make a Normal move of up to D6\"."
+        },
+        {
+          "name": "Mobile Firebase",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase, just after an Armoured Skirmisher unit from your army Advances or Falls Back.",
+          "target": "That ARMOURED SKIRMISHER unit.",
+          "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced or Fell Back."
         }
       ],
       "rules": [
@@ -1375,14 +1364,14 @@
       ],
       "stratagems": [
         {
-          "name": "Servo‑designators",
+          "name": "On My Position",
           "cp": 1,
           "category": "Bridgehead Strike",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly MILITARUM TEMPESTUS unit has shot.",
-          "target": "That MILITARUM TEMPESTUS unit.",
-          "effect": "Select one enemy unit hit by those ranged attacks. Friendly MILITARUM TEMPESTUS units’ ranged attacks that target that enemy unit have [IGNORES COVER]."
+          "turn": "Opponent’s turn",
+          "phase": "Charge phase",
+          "when": "End of your opponent’s Charge phase.",
+          "target": "One friendly engaged REGIMENT unit.",
+          "effect": "Roll one D6 for each enemy unit engaged with your unit:\n\nOn a 2+ that enemy unit suffers D6 mortal wounds.Then, your unit suffers 3D3 mortal wounds."
         },
         {
           "name": "Firing Hot",
@@ -1395,20 +1384,20 @@
           "effect": "Your unit’s Hot-shot Lascarbines, Hot-shot Lasguns, Hot-shot Laspistols, Hot-shot Marksman Rifles, Hot-shot Volley Guns and Sentry Hot-shot Volley Guns weapons that targeted an enemy unit within 12\" have +1 S and AP."
         },
         {
-          "name": "On My Position",
+          "name": "Servo‑designators",
           "cp": 1,
           "category": "Bridgehead Strike",
-          "turn": "Opponent’s turn",
-          "phase": "Charge phase",
-          "when": "End of your opponent’s Charge phase.",
-          "target": "One friendly engaged REGIMENT unit.",
-          "effect": "Roll one D6 for each enemy unit engaged with your unit:\n\nOn a 2+ that enemy unit suffers D6 mortal wounds.Then, your unit suffers 3D3 mortal wounds."
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly MILITARUM TEMPESTUS unit has shot.",
+          "target": "That MILITARUM TEMPESTUS unit.",
+          "effect": "Select one enemy unit hit by those ranged attacks. Friendly MILITARUM TEMPESTUS units’ ranged attacks that target that enemy unit have [IGNORES COVER]."
         }
       ],
       "rules": [
         {
           "name": "Fire Zone Purge",
-          "description": "■ If a friendly MILITARUM TEMPESTUS OFFICER model is your WARLORD, friendly TEMPESTUS SCIONS units have:\n\n■ BATTLELINE.\n\n■ +1 OC.\n\n■ When a friendly MILITARUM TEMPESTUS unit is selected to shoot, if that unit was set up this turn, that unit’s ranged attacks have +1 to hit rolls."
+          "description": "■ If a friendly 000043265MILITARUM TEMPESTUS OFFICER% model is your WARLORD, friendly TEMPESTUS SCIONS units have:\n\n■ BATTLELINE.\n\n■ +1 OC.\n\n■ When a friendly MILITARUM TEMPESTUS unit is selected to shoot, if that unit was set up this turn, that unit’s ranged attacks have +1 to hit rolls.\n\n■ Friendly MILITARUM TEMPESTUS COMMAND SQUAD units have the following ability:\n\nEnemy Position Identified (Once per phase, per army): In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ASTRA MILITARUM units’ ranged attacks that target that enemy unit have [IGNORES COVER]."
         }
       ]
     },
@@ -1427,7 +1416,7 @@
           "id": "4452494c4c20434f4d4d414e444552",
           "name": "Drill Commander",
           "points": 20,
-          "description": "Officer model only. While the bearer is leading a unit, each time a model in that unit makes a ranged attack, if that unit Remained Stationary this turn, a Critical Hit is scored on a successful unmodified Hit roll of 5+."
+          "description": "OFFICER model only. Add 1 to the number of Orders this OFFICER can issue and this OFFICER can issue Orders to:\n\n■ REGIMENT units.\n\n■ SQUADRON units.\n\n■ TITANIC units."
         },
         {
           "id": "4752414e442053545241544547495354",
@@ -1444,16 +1433,6 @@
       ],
       "stratagems": [
         {
-          "name": "Stalwart Protector",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
-          "target": "One Astra Militarum Vehicle unit from your army.",
-          "effect": "Until the end of the phase, each time a ranged attack is allocated to an INFANTRY model from your army, if that model is not fully visible to every model in the attacking unit because of your VEHICLE, that model has the Benefit of Cover against that attack."
-        },
-        {
           "name": "Coordinated Action",
           "cp": 1,
           "category": "Battle Tactic",
@@ -1462,6 +1441,16 @@
           "when": "Start of any phase.",
           "target": "One Regiment unit from your army and one Squadron unit from your army within 6\" of and visible to that REGIMENT unit.",
           "effect": "Until the end of the phase, Orders affecting one of your units affect the other, and vice versa."
+        },
+        {
+          "name": "Stalwart Protector",
+          "cp": 1,
+          "category": "Battle Tactic",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+          "target": "One Astra Militarum Vehicle unit from your army.",
+          "effect": "Until the end of the phase, each time a ranged attack is allocated to an INFANTRY model from your army, if that model is not fully visible to every model in the attacking unit because of your VEHICLE, that model has the Benefit of Cover against that attack."
         },
         {
           "name": "Fields Of Fire",
@@ -1542,16 +1531,6 @@
           "effect": "Your unit can make a normal move of up to D3+3\""
         },
         {
-          "name": "Close-Range Detection",
-          "cp": 1,
-          "category": "Designation Force",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Start of your Shooting phase.",
-          "target": "One friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY unit.",
-          "effect": "While a visible enemy unit is within 6\" of your unit, that unit has +3\" detection range."
-        },
-        {
           "name": "Sump-Smog Screen",
           "cp": 1,
           "category": "Designation Force",
@@ -1560,12 +1539,22 @@
           "when": "Start of your opponent’s Shooting phase",
           "target": "One friendly ASTRA MILITARUM INFANTRY SMOKE unit.",
           "effect": "When an attack targets either your unit, or a unit that is not fully visible to the attacking model because of one or more models in your unit, the target has the benefit of cover against that attack."
+        },
+        {
+          "name": "Close-Range Detection",
+          "cp": 1,
+          "category": "Designation Force",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Start of your Shooting phase.",
+          "target": "One friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY unit.",
+          "effect": "While a visible enemy unit is within 6\" of your unit, that unit has +3\" detection range."
         }
       ],
       "rules": [
         {
           "name": "Designated Targets",
-          "description": "Friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE units have the following ability:\n\nSignal Flares: In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is designated:\n\n■ While a unit is designated, that unit has +3\" detection range.\n\nThis detachment has the RECON tag and cannot be taken with another RECON detachment."
+          "description": "Friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE units have the following abilities:\n\nSignal Flares: In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is designated:\n\n■ While a unit is designated, that unit has +3\" detection range.\n\nEnemy Position Identified (Once per phase, per army): In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ASTRA MILITARUM units’ ranged attacks that target that enemy unit have [IGNORES COVER]."
         }
       ]
     },
@@ -1601,14 +1590,14 @@
       ],
       "stratagems": [
         {
-          "name": "Additional Armour",
+          "name": "Snap To It",
           "cp": 1,
           "category": "Grizzled Company",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
-          "target": "One ASTRA MILITARUM unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "Start of any phase.",
+          "target": "One Astra Militarum Officer unit from your army.",
+          "effect": "Your unit’s OFFICER model can issue 1 Order as if it were your Command phase."
         },
         {
           "name": "Veteran Sharpshooters",
@@ -1619,26 +1608,6 @@
           "when": "Your Shooting phase.",
           "target": "One ASTRA MILITARUM unit from your army that has not been selected to shoot this phase.",
           "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability."
-        },
-        {
-          "name": "No Retreat!",
-          "cp": 1,
-          "category": "Grizzled Company",
-          "turn": "Your turn",
-          "phase": "Command phase",
-          "when": "Your Command phase.",
-          "target": "One ASTRA MILITARUM unit from your army affected by the Duty and Honour! Order.",
-          "effect": "If your unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of a phase."
-        },
-        {
-          "name": "Snap To It",
-          "cp": 1,
-          "category": "Grizzled Company",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Start of any phase.",
-          "target": "One Astra Militarum Officer unit from your army.",
-          "effect": "Your unit’s OFFICER model can issue 1 Order as if it were your Command phase."
         },
         {
           "name": "Purging Fire",
@@ -1659,6 +1628,26 @@
           "when": "Your Shooting phase.",
           "target": "One Astra Militarum Infantry unit from your army affected by the First Rank, Fire! Second Rank, Fire! Order.",
           "effect": "Until the end of the phase, each time a model in your unit makes an attack, improve the Strength characteristic of that attack by 1."
+        },
+        {
+          "name": "Additional Armour",
+          "cp": 1,
+          "category": "Grizzled Company",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+          "target": "One ASTRA MILITARUM unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
+        },
+        {
+          "name": "No Retreat!",
+          "cp": 1,
+          "category": "Grizzled Company",
+          "turn": "Your turn",
+          "phase": "Command phase",
+          "when": "Your Command phase.",
+          "target": "One ASTRA MILITARUM unit from your army affected by the Duty and Honour! Order.",
+          "effect": "If your unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of a phase."
         }
       ],
       "rules": [
@@ -1730,16 +1719,6 @@
           "effect": "Until the end of the battle round, ranged weapons equipped by models in your unit (excluding [ONE SHOT] weapons) have the [HAZARDOUS] ability, and each time a model in your unit makes a ranged attack, you can ignore any or all modifiers to that attack’s Ballistic Skill characteristic and to the Hit roll."
         },
         {
-          "name": "Tactical Withdrawal",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, just after a Squadron unit from your army Falls Back.",
-          "target": "That SQUADRON unit.",
-          "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back."
-        },
-        {
           "name": "Crash Through",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1748,6 +1727,16 @@
           "when": "Your Movement phase or your Charge phase.",
           "target": "One Astra Militarum Vehicle unit from your army that has not been selected to move or charge this phase.",
           "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features as if they were not there."
+        },
+        {
+          "name": "Tactical Withdrawal",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase, just after a Squadron unit from your army Falls Back.",
+          "target": "That SQUADRON unit.",
+          "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back."
         },
         {
           "name": "Ablative Plating",
@@ -1799,16 +1788,6 @@
       ],
       "stratagems": [
         {
-          "name": "Clear And Secure",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase.",
-          "target": "One ASTRA MILITARUM unit from your army that disembarked from a Transport this turn and has not been selected to shoot this phase.",
-          "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit within range of an objective marker, you can re-roll the Hit roll and you can re-roll the Wound roll."
-        },
-        {
           "name": "Swift Interception",
           "cp": 1,
           "category": "Battle Tactic",
@@ -1829,14 +1808,14 @@
           "effect": "Provided your unit is not within Engagement Range of one or more enemy units and every model in your unit is within 3\" of an AsTRA Militarum Transport from your army, it can embark within that TRANSPORT."
         },
         {
-          "name": "Rapid Dispersal",
+          "name": "Clear And Secure",
           "cp": 1,
-          "category": "Strategic Ploy",
+          "category": "Battle Tactic",
           "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase.",
-          "target": "One Astra Militarum Infantry unit from your army that disembarked from a Transport this phase.",
-          "effect": "Your INFANTRY unit can make a Normal move of up to D6\"."
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase.",
+          "target": "One ASTRA MILITARUM unit from your army that disembarked from a Transport this turn and has not been selected to shoot this phase.",
+          "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit within range of an objective marker, you can re-roll the Hit roll and you can re-roll the Wound roll."
         },
         {
           "name": "Move Out",
@@ -1847,6 +1826,16 @@
           "when": "End of your opponent’s turn.",
           "target": "One ASTRA MILITARUM unit from your army.",
           "effect": "Provided your unit is not within Engagement Range of one or more enemy units and every model in your unit is within 3\" of an Astra Militarum Transport from your army, it can embark within that TRANSPORT."
+        },
+        {
+          "name": "Rapid Dispersal",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase.",
+          "target": "One Astra Militarum Infantry unit from your army that disembarked from a Transport this phase.",
+          "effect": "Your INFANTRY unit can make a Normal move of up to D6\"."
         },
         {
           "name": "Vox-Relay",
@@ -1898,16 +1887,6 @@
       ],
       "stratagems": [
         {
-          "name": "Scouting Outriders",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Opponent’s turn",
-          "phase": "Any phase",
-          "when": "End of your opponent’s turn.",
-          "target": "One Astra Militarum Mounted or Astra Militarum Walker unit from your army that is wholly within 10\" of one or more battlefield edges and not within Engagement Range of one or more enemy units.",
-          "effect": "Remove your unit from the battlefield and place it into Strategic Reserves."
-        },
-        {
           "name": "Crack Shots",
           "cp": 1,
           "category": "Battle Tactic",
@@ -1918,14 +1897,14 @@
           "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [PRECISION] ability."
         },
         {
-          "name": "Draw Them Out",
+          "name": "Scouting Outriders",
           "cp": 1,
-          "category": "Strategic Ploy",
+          "category": "Battle Tactic",
           "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
-          "target": "One Platoon unit from your army that is within 8\" of that enemy unit, and is not within Engagement Range of one or more enemy units.",
-          "effect": "Your unit can make a Normal move of up to 6\"."
+          "phase": "Any phase",
+          "when": "End of your opponent’s turn.",
+          "target": "One Astra Militarum Mounted or Astra Militarum Walker unit from your army that is wholly within 10\" of one or more battlefield edges and not within Engagement Range of one or more enemy units.",
+          "effect": "Remove your unit from the battlefield and place it into Strategic Reserves."
         },
         {
           "name": "Courageous Diversion",
@@ -1936,6 +1915,16 @@
           "when": "Start of your opponent’s Shooting phase.",
           "target": "One Astra Militarum Infantry or Astra Militarum Mounted unit from your army.",
           "effect": "Until the end of the phase, your unit has the Feel No Pain 6+ ability, and each time an enemy model makes an attack, if your unit is the closest eligible target, subtract 1 from the Hit roll."
+        },
+        {
+          "name": "Draw Them Out",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+          "target": "One Platoon unit from your army that is within 8\" of that enemy unit, and is not within Engagement Range of one or more enemy units.",
+          "effect": "Your unit can make a Normal move of up to 6\"."
         },
         {
           "name": "Scramble Field",
@@ -1961,7 +1950,7 @@
       "rules": [
         {
           "name": "Masters of Camouflage",
-          "description": "Friendly ASTRA MILITARUM units (excluding TITANIC units) have Stealth."
+          "description": "In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly ASTRA MILITARUM units (excluding TITANIC units) more than 12\" from that enemy unit have Stealth until that unit has shot."
         }
       ]
     },
@@ -1997,16 +1986,6 @@
       ],
       "stratagems": [
         {
-          "name": "Trench Fighters",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, just after an enemy unit has selected its targets.",
-          "target": "One Astra Militarum Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 2 to the result if it is a Regiment model. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
-        },
-        {
           "name": "Callous Sacrifice",
           "cp": 1,
           "category": "Battle Tactic",
@@ -2015,6 +1994,16 @@
           "when": "Your Shooting phase.",
           "target": "One Platoon unit from your army that is within Engagement Range of one or more enemy units.",
           "effect": "Until the end of the phase, enemy units are not considered to be within Engagement Range of your unit for the purposes of selecting targets of ranged weapons. Until the end of the phase, each time an enemy model loses a wound, while that model’s unit is within Engagement Range of your unit, roll one D6: on a 4+, one model from your unit is destroyed after the attacking unit has finished making its attacks."
+        },
+        {
+          "name": "Trench Fighters",
+          "cp": 1,
+          "category": "Battle Tactic",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, just after an enemy unit has selected its targets.",
+          "target": "One Astra Militarum Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 2 to the result if it is a Regiment model. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
         },
         {
           "name": "Over The Top",
@@ -2037,16 +2026,6 @@
           "effect": "Until the end of the phase, add 1 to the Attacks characteristic of ranged weapons equipped by models in your unit while targeting an enemy unit within half range."
         },
         {
-          "name": "Flare Burst",
-          "cp": 1,
-          "category": "Wargear",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase.",
-          "target": "One Astra Militarum Character unit from your army that has not been selected to shoot this phase.",
-          "effect": "Until the end of the phase, each time your unit makes an attack that targets a visible enemy unit within 12\", you can re-roll the Hit roll."
-        },
-        {
           "name": "Minefield",
           "cp": 1,
           "category": "Wargear",
@@ -2055,6 +2034,16 @@
           "when": "Start of your opponent’s Charge phase.",
           "target": "One Platoon unit from your army.",
           "effect": "Until the end of the phase, each time an enemy unit ends a Charge move within Engagement Range of your unit, roll one D6 for each model in that enemy unit: for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds)."
+        },
+        {
+          "name": "Flare Burst",
+          "cp": 1,
+          "category": "Wargear",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase.",
+          "target": "One Astra Militarum Character unit from your army that has not been selected to shoot this phase.",
+          "effect": "Until the end of the phase, each time your unit makes an attack that targets a visible enemy unit within 12\", you can re-roll the Hit roll."
         }
       ],
       "rules": [
@@ -2116,6 +2105,16 @@
           "effect": "Select one enemy unit within Engagement Range of your unit. Until the end of the phase, add 6 to the Attacks characteristic of melee weapons equipped by models in your unit, improve the Armour Penetration characteristic of those weapons by 2, and each time a model in your unit fights, it can only target that enemy unit."
         },
         {
+          "name": "Withering Firepower",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, just after an Astra Militarum Vehicle unit from your army has shot.",
+          "target": "That ASTRA MILITARUM VEHICLE unit.",
+          "effect": "Select one enemy unit hit by one or more of those attacks. That enemy unit must take a Battle-shock test, subtracting 1 from that test."
+        },
+        {
           "name": "Adamantine Behemoth",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -2134,16 +2133,6 @@
           "when": "Reinforcements step of your Movement phase, from the second battle round onwards.",
           "target": "One Astra Militarum Titanic unit from your army that is in Reserves.",
           "effect": "Set up your unit on the battlefield, wholly within 8\" of the battlefield edge and more than 6\" horizontally away from all enemy units."
-        },
-        {
-          "name": "Withering Firepower",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, just after an Astra Militarum Vehicle unit from your army has shot.",
-          "target": "That ASTRA MILITARUM VEHICLE unit.",
-          "effect": "Select one enemy unit hit by one or more of those attacks. That enemy unit must take a Battle-shock test, subtracting 1 from that test."
         },
         {
           "name": "Shattering Salvo",

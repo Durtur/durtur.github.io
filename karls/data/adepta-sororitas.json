@@ -1,8 +1,8 @@
 {
   "slug": "adepta-sororitas",
   "name": "Adepta Sororitas",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -67,14 +67,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 165
+              "points": 175
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 185
+              "points": 195
             }
           ]
         },
@@ -85,6 +85,13 @@
             {
               "models": 10,
               "points": 115
+            }
+          ],
+          "repeatFromCopy": 3,
+          "repeatTiers": [
+            {
+              "models": 10,
+              "points": 125
             }
           ]
         },
@@ -129,7 +136,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 40
+              "points": 30
             }
           ]
         },
@@ -139,7 +146,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 45
+              "points": 35
             }
           ]
         },
@@ -149,7 +156,7 @@
           "tiers": [
             {
               "models": 10,
-              "points": 90
+              "points": 100
             }
           ],
           "wargearCosts": [
@@ -163,7 +170,7 @@
           "repeatTiers": [
             {
               "models": 10,
-              "points": 100
+              "points": 110
             }
           ]
         },
@@ -173,14 +180,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 175
+              "points": 180
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 215
+              "points": 220
             }
           ]
         },
@@ -207,7 +214,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 55
+              "points": 45
             }
           ]
         },
@@ -217,7 +224,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 100
+              "points": 110
             }
           ],
           "wargearCosts": [
@@ -231,7 +238,7 @@
           "repeatTiers": [
             {
               "models": 1,
-              "points": 115
+              "points": 125
             }
           ]
         },
@@ -241,7 +248,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 135
+              "points": 155
             }
           ]
         },
@@ -275,7 +282,7 @@
             },
             {
               "models": 2,
-              "points": 130
+              "points": 140
             }
           ]
         },
@@ -285,7 +292,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 215
+              "points": 245
             }
           ]
         },
@@ -305,21 +312,21 @@
           "tiers": [
             {
               "models": 3,
-              "points": 165
+              "points": 185
             }
           ],
           "wargearCosts": [
             {
               "id": "4d554c54492d4d454c5441",
               "name": "Multi-melta",
-              "points": 10
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 3,
-              "points": 175
+              "points": 195
             }
           ]
         },
@@ -347,7 +354,18 @@
             },
             {
               "models": 10,
-              "points": 140
+              "points": 150
+            }
+          ],
+          "repeatFromCopy": 3,
+          "repeatTiers": [
+            {
+              "models": 5,
+              "points": 80
+            },
+            {
+              "models": 10,
+              "points": 160
             }
           ]
         },
@@ -381,7 +399,7 @@
           "tiers": [
             {
               "models": 3,
-              "points": 135
+              "points": 125
             }
           ]
         },
@@ -436,14 +454,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 65
+              "points": 75
             }
           ],
           "repeatFromCopy": 4,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 75
+              "points": 85
             }
           ]
         },
@@ -453,7 +471,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 245
+              "points": 260
             }
           ]
         },
@@ -518,26 +536,6 @@
       ],
       "stratagems": [
         {
-          "name": "Shield Of Faith",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase, just after an ADEPTA SORORITAS unit from your army suffers a mortal wound.",
-          "target": "That ADEPTA SORORITAS unit, or one friendly ADEPTA SORORITAS JUMP PACK unit within 3\" of it.",
-          "effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability against mortal wounds. If you targeted an ADEPTA SORORITAS JUMP PACK unit from your army with this Stratagem, then until the end of the phase, while a friendly ADEPTA SORORITAS unit is unit is within 3\" of your unit, models in that unit have the Feel No Pain 5+ ability against mortal wounds."
-        },
-        {
-          "name": "Light Of The Emperor",
-          "cp": 2,
-          "category": "Battle Tactic",
-          "turn": "Either player’s turn",
-          "phase": "Command phase",
-          "when": "Command phase.",
-          "target": "One ADEPTA SORORITAS unit from your army.",
-          "effect": "Until the end of the turn, your unit is blessed. While a unit is blessed, it can ignore any or all modifiers to the following: the profile characteristics of its models; the Weapon Skill or Ballistic Skill characteristics of weapons equipped by its models; any roll or test made for it (excluding modifiers to saving throws). If your unit has the JUMP PACK keyword, until the end of the turn, while a friendly ADEPTA SORORITAS unit is within 3\" of your unit, that friendly unit is also blessed."
-        },
-        {
           "name": "Divine Guidance",
           "cp": 1,
           "category": "Battle Tactic",
@@ -556,6 +554,26 @@
           "when": "Fight phase.",
           "target": "One ADEPTA SORORITAS unit from your army that has not been selected to fight this phase.",
           "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [LANCE] ability. If one or more enemy models are destroyed as the result of your unit's attacks this phase, you gain 1 Miracle dice."
+        },
+        {
+          "name": "Light Of The Emperor",
+          "cp": 2,
+          "category": "Battle Tactic",
+          "turn": "Either player’s turn",
+          "phase": "Command phase",
+          "when": "Command phase.",
+          "target": "One ADEPTA SORORITAS unit from your army.",
+          "effect": "Until the end of the turn, your unit is blessed. While a unit is blessed, it can ignore any or all modifiers to the following: the profile characteristics of its models; the Weapon Skill or Ballistic Skill characteristics of weapons equipped by its models; any roll or test made for it (excluding modifiers to saving throws). If your unit has the JUMP PACK keyword, until the end of the turn, while a friendly ADEPTA SORORITAS unit is within 3\" of your unit, that friendly unit is also blessed."
+        },
+        {
+          "name": "Shield Of Faith",
+          "cp": 1,
+          "category": "Battle Tactic",
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "Any phase, just after an ADEPTA SORORITAS unit from your army suffers a mortal wound.",
+          "target": "That ADEPTA SORORITAS unit, or one friendly ADEPTA SORORITAS JUMP PACK unit within 3\" of it.",
+          "effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability against mortal wounds. If you targeted an ADEPTA SORORITAS JUMP PACK unit from your army with this Stratagem, then until the end of the phase, while a friendly ADEPTA SORORITAS unit is unit is within 3\" of your unit, models in that unit have the Feel No Pain 5+ ability against mortal wounds."
         },
         {
           "name": "Angelic Descent",
@@ -618,16 +636,6 @@
       ],
       "stratagems": [
         {
-          "name": "Cleansing Flames",
-          "cp": 2,
-          "category": "Battle Tactic",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase.",
-          "target": "One ADEPTA SORORITAS unit from your army that has not been selected to shoot this phase.",
-          "effect": "Until the end of the phase, Torrent weapons equipped by models in your unit have the [DEVASTATING WOUNDS] ability"
-        },
-        {
           "name": "Shield Of Aversion",
           "cp": 1,
           "category": "Battle Tactic",
@@ -666,6 +674,16 @@
           "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
           "target": "One ADEPTA SORORITAS TRANSPORT unit from your army that was selected as the target of one or more of the attacking unit's attacks.",
           "effect": "One unit embarked within your TRANSPORT can disembark as if it were your Movement phase, and can then shoot as if it were your Shooting phase, but must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target."
+        },
+        {
+          "name": "Cleansing Flames",
+          "cp": 2,
+          "category": "Battle Tactic",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase.",
+          "target": "One ADEPTA SORORITAS unit from your army that has not been selected to shoot this phase.",
+          "effect": "Until the end of the phase, Torrent weapons equipped by models in your unit have the [DEVASTATING WOUNDS] ability"
         },
         {
           "name": "Carry Forth The Faithful",
@@ -717,16 +735,6 @@
       ],
       "stratagems": [
         {
-          "name": "Path Of The Righteous",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase.",
-          "target": "One ADEPTA SORORITAS unit from your army that has not been selected to fight this phase.",
-          "effect": "Until the end of the turn, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". When doing so, if your unit is Righteous, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit."
-        },
-        {
           "name": "Bastion Of Faith",
           "cp": 1,
           "category": "Battle Tactic",
@@ -737,14 +745,14 @@
           "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll. In addition, if your unit is Righteous, you can select one other CELESTIAN SACRESANTS unit from your army that is not Battle-shocked and is within 6\" of your unit. Until the end of the phase, each time an attack targets that CELESTIAN SACRESANTS unit, subtract 1 from the Hit roll as well."
         },
         {
-          "name": "To The Heart Of Heresy",
+          "name": "Path Of The Righteous",
           "cp": 1,
           "category": "Battle Tactic",
           "turn": "Either player’s turn",
           "phase": "Fight phase",
           "when": "Fight phase.",
           "target": "One ADEPTA SORORITAS unit from your army that has not been selected to fight this phase.",
-          "effect": "Until the end of the turn, improve the Strength characteristic of melee weapons equipped by models in your unit by 1. If your unit is Righteous, until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1 as well."
+          "effect": "Until the end of the turn, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". When doing so, if your unit is Righteous, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit."
         },
         {
           "name": "Shield Of Denial",
@@ -755,6 +763,16 @@
           "when": "Any phase, just after a mortal wound is allocated to an ADEPTA SORORITAS unit from your army.",
           "target": "That ADEPTA SORORITAS unit.",
           "effect": "Until the end of the phase, models in your unit have the Feel No Pain 6+ ability against mortal wounds. If your unit is Righteous, until the end of the phase, models in your unit have the Feel No Pain 5+ ability against mortal wounds instead."
+        },
+        {
+          "name": "To The Heart Of Heresy",
+          "cp": 1,
+          "category": "Battle Tactic",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase.",
+          "target": "One ADEPTA SORORITAS unit from your army that has not been selected to fight this phase.",
+          "effect": "Until the end of the turn, improve the Strength characteristic of melee weapons equipped by models in your unit by 1. If your unit is Righteous, until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1 as well."
         },
         {
           "name": "Indefatigable Dedication",
@@ -798,20 +816,20 @@
         {
           "id": "53594d50484f4e4943205041594c4f414420285550475241444529",
           "name": "Symphonic Payload (Upgrade)",
-          "points": 10,
+          "points": 15,
           "description": "EXORCIST unit only. This unit can re-roll rolls to determine the A of a weapon."
         }
       ],
       "stratagems": [
         {
-          "name": "Devastating Reprise",
+          "name": "Inspirational Battle Canticles",
           "cp": 1,
           "category": "Chorus of Condemnation",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly EXORCIST unit has shot.",
-          "target": "One friendly ADEPTA SORORITAS INFANTRY FLY unit.",
-          "effect": "Select one enemy unit (excluding MONSTER/VEHICLE units) hit by those ranged attacks. Your unit’s ranged attacks that target that unit have [DEVASTATING WOUNDS]."
+          "turn": "Either player’s turn",
+          "phase": "Command phase",
+          "when": "Start of the Command phase.",
+          "target": "One friendly ADEPTA SORORITAS INFANTRY FLY unit or one friendly EXORCIST unit.",
+          "effect": "Select one friendly battle-shocked ADEPTA SORORITAS unit within 6\" of your unit. That unit is no longer battle-shocked."
         },
         {
           "name": "Harmonised Exorcism",
@@ -824,14 +842,14 @@
           "effect": "Select one unit visible to and within 9\" of a friendly ADEPTA SORORITAS INFANTRY FLY unit. Your unit’s ranged attacks that target that unit have +1 to hit rolls."
         },
         {
-          "name": "Inspirational Battle Canticles",
+          "name": "Devastating Reprise",
           "cp": 1,
           "category": "Chorus of Condemnation",
-          "turn": "Either player’s turn",
-          "phase": "Command phase",
-          "when": "Start of the Command phase.",
-          "target": "One friendly ADEPTA SORORITAS INFANTRY FLY unit or one friendly EXORCIST unit.",
-          "effect": "Select one friendly battle-shocked ADEPTA SORORITAS unit within 6\" of your unit. That unit is no longer battle-shocked."
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly EXORCIST unit has shot.",
+          "target": "One friendly ADEPTA SORORITAS INFANTRY FLY unit.",
+          "effect": "Select one enemy unit (excluding MONSTER/VEHICLE units) hit by those ranged attacks. Your unit’s ranged attacks that target that unit have [DEVASTATING WOUNDS]."
         }
       ],
       "rules": [
@@ -893,16 +911,6 @@
           "effect": "You can discard 1-3 Miracle dice. At the end of the phase, set up that model on the battlefield, unengaged and as close as possible to where it was destroyed. That model is not part of an attached unit and its unit has a starting strength of 1. Roll one D3, adding 1 to the result for each Miracle dice you discarded. That model has that number of wounds remaining (up to its starting number of wounds).\n\nRESTRICTION: You cannot select SAINT CELESTINE as the target of this Stratagem. You cannot select the same CHARACTER as the target of this Stratagem more than once per battle."
         },
         {
-          "name": "Sanctified Immolation",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase.",
-          "target": "One ADEPTA SORORITAS VEHICLE model from your army with the Deadly Demise ability that was just destroyed. You can use this Stratagem on that model even though It was just destroyed.",
-          "effect": "Do not roll one D6 to determine whether mortal wounds are inflicted by your model's Deadly Demise ability. Instead, mortal wounds are automatically inflicted."
-        },
-        {
           "name": "Suffering And Sacrifice",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -931,6 +939,16 @@
           "when": "Fight phase, just after an enemy unit has selected its targets.",
           "target": "One ADEPTA SORORITAS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
+        },
+        {
+          "name": "Sanctified Immolation",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "Any phase.",
+          "target": "One ADEPTA SORORITAS VEHICLE model from your army with the Deadly Demise ability that was just destroyed. You can use this Stratagem on that model even though It was just destroyed.",
+          "effect": "Do not roll one D6 to determine whether mortal wounds are inflicted by your model's Deadly Demise ability. Instead, mortal wounds are automatically inflicted."
         }
       ],
       "rules": [
@@ -972,6 +990,16 @@
       ],
       "stratagems": [
         {
+          "name": "Lash Of Guilt",
+          "cp": 1,
+          "category": "Battle Tactic",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase, just before a PENITENT unit from your army Advances.",
+          "target": "That PENITENT unit.",
+          "effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced. If your unit has the PENITENT ENGINES keyword, do not make an Advance roll for it; instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
+        },
+        {
           "name": "Passion Of The Penitent",
           "cp": 1,
           "category": "Battle Tactic",
@@ -992,16 +1020,6 @@
           "effect": "Until the end of the phase, PENITENT models in your unit have the Feel No Pain 4+ ability."
         },
         {
-          "name": "Lash Of Guilt",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, just before a PENITENT unit from your army Advances.",
-          "target": "That PENITENT unit.",
-          "effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced. If your unit has the PENITENT ENGINES keyword, do not make an Advance roll for it; instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
-        },
-        {
           "name": "Final Redemption",
           "cp": 1,
           "category": "Epic Deed",
@@ -1012,16 +1030,6 @@
           "effect": "That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
         },
         {
-          "name": "Boundless Zeal",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, just after an ADEPTA SORORITAS unit from your army Falls Back.",
-          "target": "That ADEPTA SORORITAS unit.",
-          "effect": "Until the end of the turn, your unit is eligible to shoot or declare a charge in a turn in which it Fell Back. If your unit has the PENITENT keyword, it is eligible to shoot and declare a charge in a turn in which it Fell Back instead."
-        },
-        {
           "name": "Devout Fanaticism",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1030,6 +1038,16 @@
           "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
           "target": "One PENITENT unit from your army that was selected as the target as one or more of the attacking unit’s attacks.",
           "effect": "Your unit can make a surge move of up to D6\"\"."
+        },
+        {
+          "name": "Boundless Zeal",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase, just after an ADEPTA SORORITAS unit from your army Falls Back.",
+          "target": "That ADEPTA SORORITAS unit.",
+          "effect": "Until the end of the turn, your unit is eligible to shoot or declare a charge in a turn in which it Fell Back. If your unit has the PENITENT keyword, it is eligible to shoot and declare a charge in a turn in which it Fell Back instead."
         }
       ],
       "rules": [
@@ -1059,6 +1077,16 @@
       ],
       "stratagems": [
         {
+          "name": "Sanctified Blows",
+          "cp": 1,
+          "category": "Sacred Champions",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, when a friendly CELESTIAN SACRESANTS unit is selected to fight.",
+          "target": "That CELESTIAN SACRESANTS unit.",
+          "effect": "Your unit’s melee attacks have +1 A and S."
+        },
+        {
           "name": "Faithful Fortitude",
           "cp": 1,
           "category": "Sacred Champions",
@@ -1077,16 +1105,6 @@
           "when": "Your Movement phase, when a friendly CELESTIAN SACRESANTS unit is selected to make an advance/fall-back move.",
           "target": "That CELESTIAN SACRESANTS unit.",
           "effect": "Your unit’s ranged attacks have [ASSAULT] until the end of the turn.\nThat move does not prevent your unit from being eligible to shoot/declare a charge."
-        },
-        {
-          "name": "Sanctified Blows",
-          "cp": 1,
-          "category": "Sacred Champions",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when a friendly CELESTIAN SACRESANTS unit is selected to fight.",
-          "target": "That CELESTIAN SACRESANTS unit.",
-          "effect": "Your unit’s melee attacks have +1 A and S."
         }
       ],
       "rules": [

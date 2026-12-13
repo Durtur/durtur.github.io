@@ -1,8 +1,8 @@
 {
   "slug": "world-eaters",
   "name": "World Eaters",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -13,7 +13,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 330
+              "points": 350
             }
           ]
         },
@@ -74,14 +74,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 75
+              "points": 80
             }
           ],
           "repeatFromCopy": 4,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 85
+              "points": 90
             }
           ]
         },
@@ -126,7 +126,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 200
+              "points": 180
             }
           ]
         },
@@ -153,7 +153,7 @@
             {
               "id": "4841444553204c415343414e4e4f4e",
               "name": "Hades Lascannon",
-              "points": 15
+              "points": 10
             },
             {
               "id": "484541565920524541504552204155544f43414e4e4f4e",
@@ -200,22 +200,22 @@
           "tiers": [
             {
               "models": 3,
-              "points": 130
+              "points": 135
             },
             {
               "models": 6,
-              "points": 260
+              "points": 270
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 3,
-              "points": 145
+              "points": 150
             },
             {
               "models": 6,
-              "points": 275
+              "points": 285
             }
           ]
         },
@@ -225,7 +225,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 140
+              "points": 150
             }
           ],
           "wargearCosts": [
@@ -239,7 +239,7 @@
           "repeatTiers": [
             {
               "models": 1,
-              "points": 155
+              "points": 165
             }
           ]
         },
@@ -269,7 +269,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 175
+              "points": 155
             }
           ]
         },
@@ -303,11 +303,11 @@
           "tiers": [
             {
               "models": 10,
-              "points": 170
+              "points": 180
             },
             {
               "models": 20,
-              "points": 330
+              "points": 340
             }
           ]
         },
@@ -344,7 +344,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 95
+              "points": 105
             }
           ]
         },
@@ -431,14 +431,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 320
+              "points": 310
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 335
+              "points": 325
             }
           ]
         },
@@ -463,306 +463,6 @@
             {
               "models": 1,
               "points": 315
-            }
-          ]
-        },
-        {
-          "id": "4348414f5320535041574e",
-          "name": "CHAOS SPAWN",
-          "tiers": [
-            {
-              "models": 2,
-              "points": 95
-            }
-          ]
-        },
-        {
-          "id": "4348414f53205445524d494e41544f5253",
-          "name": "CHAOS TERMINATORS",
-          "tiers": [
-            {
-              "models": 5,
-              "points": 175
-            },
-            {
-              "models": 10,
-              "points": 350
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 5,
-              "points": 185
-            },
-            {
-              "models": 10,
-              "points": 360
-            }
-          ]
-        },
-        {
-          "id": "4441454d4f4e205052494e4345204f46204b484f524e45",
-          "name": "DAEMON PRINCE OF KHORNE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 200
-            }
-          ]
-        },
-        {
-          "id": "4441454d4f4e205052494e4345204f46204b484f524e4520574954482057494e4753",
-          "name": "DAEMON PRINCE OF KHORNE WITH WINGS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 170
-            }
-          ]
-        },
-        {
-          "id": "444546494c4552",
-          "name": "DEFILER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 270
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "4841444553204c415343414e4e4f4e",
-              "name": "Hades Lascannon",
-              "points": 15
-            },
-            {
-              "id": "484541565920524541504552204155544f43414e4e4f4e",
-              "name": "Heavy Reaper Autocannon",
-              "points": 15
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 310
-            }
-          ]
-        },
-        {
-          "id": "4549474854424f554e44",
-          "name": "EIGHTBOUND",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 125
-            },
-            {
-              "models": 6,
-              "points": 250
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 140
-            },
-            {
-              "models": 6,
-              "points": 265
-            }
-          ]
-        },
-        {
-          "id": "4558414c544544204549474854424f554e44",
-          "name": "EXALTED EIGHTBOUND",
-          "tiers": [
-            {
-              "models": 3,
-              "points": 130
-            },
-            {
-              "models": 6,
-              "points": 260
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 3,
-              "points": 145
-            },
-            {
-              "models": 6,
-              "points": 275
-            }
-          ]
-        },
-        {
-          "id": "464f5247454649454e44",
-          "name": "FORGEFIEND",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 140
-            }
-          ],
-          "wargearCosts": [
-            {
-              "id": "4543544f504c41534d412043414e4e4f4e",
-              "name": "Ectoplasma cannon",
-              "points": 5
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 155
-            }
-          ]
-        },
-        {
-          "id": "474f52454d4f4e47455253",
-          "name": "GOREMONGERS",
-          "tiers": [
-            {
-              "models": 8,
-              "points": 70
-            }
-          ]
-        },
-        {
-          "id": "48454c4252555445",
-          "name": "HELBRUTE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 120
-            }
-          ]
-        },
-        {
-          "id": "48454c4452414b45",
-          "name": "HELDRAKE",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 175
-            }
-          ]
-        },
-        {
-          "id": "4a414b48414c53",
-          "name": "JAKHALS",
-          "tiers": [
-            {
-              "models": 10,
-              "points": 65
-            },
-            {
-              "models": 20,
-              "points": 120
-            }
-          ]
-        },
-        {
-          "id": "4b48c382524e20544845204245545241594552",
-          "name": "KHÂRN THE BETRAYER",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 115
-            }
-          ]
-        },
-        {
-          "id": "4b484f524e45204245525a45524b455253",
-          "name": "KHORNE BERZERKERS",
-          "tiers": [
-            {
-              "models": 10,
-              "points": 170
-            },
-            {
-              "models": 20,
-              "points": 330
-            }
-          ]
-        },
-        {
-          "id": "4b484f524e45204c4f5244204f4620534b554c4c53",
-          "name": "KHORNE LORD OF SKULLS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 505
-            }
-          ],
-          "repeatFromCopy": 2,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 535
-            }
-          ]
-        },
-        {
-          "id": "4c4f524420494e564f4341545553",
-          "name": "LORD INVOCATUS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 100
-            }
-          ]
-        },
-        {
-          "id": "4c4f5244204f4e204a55474745524e415554",
-          "name": "LORD ON JUGGERNAUT",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 95
-            }
-          ]
-        },
-        {
-          "id": "4d4153544552204f4620455845435554494f4e53",
-          "name": "MASTER OF EXECUTIONS",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 60
-            }
-          ]
-        },
-        {
-          "id": "4d41554c45524649454e44",
-          "name": "MAULERFIEND",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 140
-            }
-          ],
-          "repeatFromCopy": 3,
-          "repeatTiers": [
-            {
-              "models": 1,
-              "points": 150
-            }
-          ]
-        },
-        {
-          "id": "534c41554748544552424f554e44",
-          "name": "SLAUGHTERBOUND",
-          "tiers": [
-            {
-              "models": 1,
-              "points": 90
             }
           ]
         }
@@ -889,6 +589,16 @@
       ],
       "stratagems": [
         {
+          "name": "Trail Of Destruction",
+          "cp": 1,
+          "category": "Brazen Engines",
+          "turn": "Your turn",
+          "phase": "Movement or Charge phase",
+          "when": "Your Movement phase, when a friendly DAEMON VEHICLE unit is selected to move.",
+          "target": "That DAEMON VEHICLE unit.",
+          "effect": "Your unit has MOBILE."
+        },
+        {
           "name": "Apoplectic Clarity",
           "cp": 1,
           "category": "Brazen Engines",
@@ -907,16 +617,6 @@
           "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged DAEMON VEHICLE unit (excluding TITANIC units) has shot.",
           "target": "That DAEMON VEHICLE unit.",
           "effect": "Your unit can make a surge move of up to D6\"."
-        },
-        {
-          "name": "Trail Of Destruction",
-          "cp": 1,
-          "category": "Brazen Engines",
-          "turn": "Your turn",
-          "phase": "Movement or Charge phase",
-          "when": "Your Movement phase, when a friendly DAEMON VEHICLE unit is selected to move.",
-          "target": "That DAEMON VEHICLE unit.",
-          "effect": "Your unit has MOBILE."
         }
       ],
       "rules": [
@@ -946,14 +646,14 @@
       ],
       "stratagems": [
         {
-          "name": "Wrath Beyond Reason",
-          "cp": 2,
+          "name": "Focused Ferocity",
+          "cp": 1,
           "category": "Butchers of Khorne",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting Phase, when an enemy unit targets a friendly TERMINATOR SQUAD unit.",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, when a friendly TERMINATOR SQUAD unit is selected to fight.",
           "target": "That TERMINATOR SQUAD unit.",
-          "effect": "Ranged attacks that target your unit have -1 D until that enemy unit has attacked."
+          "effect": "Your unit’s melee attacks have +1 A."
         },
         {
           "name": "A Trophy For The Throne",
@@ -966,14 +666,14 @@
           "effect": "Your unit’s attacks that target a MONSTER/VEHICLE unit have +1 to wound rolls."
         },
         {
-          "name": "Focused Ferocity",
-          "cp": 1,
+          "name": "Wrath Beyond Reason",
+          "cp": 2,
           "category": "Butchers of Khorne",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when a friendly TERMINATOR SQUAD unit is selected to fight.",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting Phase, when an enemy unit targets a friendly TERMINATOR SQUAD unit.",
           "target": "That TERMINATOR SQUAD unit.",
-          "effect": "Your unit’s melee attacks have +1 A."
+          "effect": "Ranged attacks that target your unit have -1 D until that enemy unit has attacked."
         }
       ],
       "rules": [
@@ -1025,6 +725,16 @@
           "effect": "Until the end of the phase, each time your unit is selected to fight, when determining which models in it are eligible to fight, any models in your unit that are within 3\" of one or more enemy models are eligible to fight. When resolving those attacks, such models can target one of those enemy units that is within 3\" of them and within Engagement Range of their unit."
         },
         {
+          "name": "Bloody Vengeance",
+          "cp": 1,
+          "category": "Epic Deed",
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "Any phase.",
+          "target": "One World Eaters Monster or World Eaters Titanic unit from your army that was just destroyed by an enemy unit. You can use this Stratagem on that unit even though it was just destroyed.",
+          "effect": "Until the end of the battle, each time a model in a Jakhals or Goremongers unit from your army makes an attack that targets the enemy unit that just destroyed your unit, you can re-roll the Hit roll."
+        },
+        {
           "name": "Brazen Idol",
           "cp": 2,
           "category": "Epic Deed",
@@ -1036,25 +746,14 @@
           "restrictions": "You can only use this Stratagem once per battle."
         },
         {
-          "name": "Bloody Vengeance",
+          "name": "Fail Not The Blood God",
           "cp": 1,
-          "category": "Epic Deed",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase.",
-          "target": "One World Eaters Monster or World Eaters Titanic unit from your army that was just destroyed by an enemy unit. You can use this Stratagem on that unit even though it was just destroyed.",
-          "effect": "Until the end of the battle, each time a model in a Jakhals or Goremongers unit from your army makes an attack that targets the enemy unit that just destroyed your unit, you can re-roll the Hit roll."
-        },
-        {
-          "name": "Drawn To The Slaughter",
-          "cp": 2,
           "category": "Strategic Ploy",
           "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase.",
-          "target": "One Jakhals unit from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.",
-          "effect": "Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength.",
-          "restrictions": "This Stratagem cannot be used to return destroyed Character units to Attached units. You can only use this Stratagem once per battle."
+          "phase": "Fight phase",
+          "when": "Fight phase.",
+          "target": "One Jakhals or Goremongers unit from your army.",
+          "effect": "Until the end of the phase, each time a model in your unit makes an attack, re-roll a Hit roll of 1. If that model’s unit is within 6\" of one or more friendly World Eaters Monster units, or within 9\" of one or more friendly World Eaters Titanic units, you can re-roll the Hit roll instead."
         },
         {
           "name": "In The Shadow Of Brass Idols",
@@ -1067,14 +766,15 @@
           "effect": "Until the end of the phase, models in your unit have the Feel No Pain 6+ ability. If your unit is within 6\" of one or more friendly World Eaters Monster units, or within 9\" of one or more friendly World Eaters Titanic units, your unit has the Feel No Pain 5+ ability instead."
         },
         {
-          "name": "Fail Not The Blood God",
-          "cp": 1,
+          "name": "Drawn To The Slaughter",
+          "cp": 2,
           "category": "Strategic Ploy",
           "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase.",
-          "target": "One Jakhals or Goremongers unit from your army.",
-          "effect": "Until the end of the phase, each time a model in your unit makes an attack, re-roll a Hit roll of 1. If that model’s unit is within 6\" of one or more friendly World Eaters Monster units, or within 9\" of one or more friendly World Eaters Titanic units, you can re-roll the Hit roll instead."
+          "phase": "Any phase",
+          "when": "Any phase.",
+          "target": "One Jakhals unit from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.",
+          "effect": "Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength.",
+          "restrictions": "This Stratagem cannot be used to return destroyed Character units to Attached units. You can only use this Stratagem once per battle."
         }
       ],
       "rules": [
@@ -1116,24 +816,24 @@
       ],
       "stratagems": [
         {
-          "name": "Smash Through",
+          "name": "Endless Pursuit Of Violence",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase.",
-          "target": "One World Eaters Vehicle model from your army that has not been selected to move this phase.",
-          "effect": "Until the end of the phase, each time your unit makes a Normal or Advance move, it can move horizontally through terrain features."
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "End of the Fight phase.",
+          "target": "One World Eaters Infantry unit from your army and one friendly Transport that it is able to embark within.",
+          "effect": "If your WORLD EATERS INFANTRY unit is wholly within 6\" of that TRANSPORT, it can embark within it."
         },
         {
-          "name": "Full-Throttle Assault",
+          "name": "Fury Unleashed",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase.",
-          "target": "One World Eaters Rhino model from your army that has not been selected to move this phase.",
-          "effect": "Until the end of the phase, each time a WORLD EATERS unit disembarks from that model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation."
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+          "target": "One WORLD EATERS RHINO model from your army that has one or more wounds remaining and was hit by one or more of the attacking unit’s attacks.",
+          "effect": "One KHORNE BERZERKERS unit embarked within your model can make a disembark move and then make a surge move of up to D6+2\".\n\nRESTRICTION: A unit cannot be targeted by this Stratagem and the Unrelenting Advance Stratagem in the same phase."
         },
         {
           "name": "Unrelenting Advance",
@@ -1157,24 +857,24 @@
           "effect": "One WORLD EATERS unit embarked within your RHINO can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of your RHINO and can be set up within Engagement Range of one or more enemy units."
         },
         {
-          "name": "Endless Pursuit Of Violence",
+          "name": "Full-Throttle Assault",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "End of the Fight phase.",
-          "target": "One World Eaters Infantry unit from your army and one friendly Transport that it is able to embark within.",
-          "effect": "If your WORLD EATERS INFANTRY unit is wholly within 6\" of that TRANSPORT, it can embark within it."
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase.",
+          "target": "One World Eaters Rhino model from your army that has not been selected to move this phase.",
+          "effect": "Until the end of the phase, each time a WORLD EATERS unit disembarks from that model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation."
         },
         {
-          "name": "Fury Unleashed",
+          "name": "Smash Through",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
-          "target": "One WORLD EATERS RHINO model from your army that has one or more wounds remaining and was hit by one or more of the attacking unit’s attacks.",
-          "effect": "One KHORNE BERZERKERS unit embarked within your model can make a disembark move and then make a surge move of up to D6+2\".\n\nRESTRICTION: A unit cannot be targeted by this Stratagem and the Unrelenting Advance Stratagem in the same phase."
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase.",
+          "target": "One World Eaters Vehicle model from your army that has not been selected to move this phase.",
+          "effect": "Until the end of the phase, each time your unit makes a Normal or Advance move, it can move horizontally through terrain features."
         }
       ],
       "rules": [
@@ -1263,8 +963,8 @@
           "phase": "Command phase",
           "when": "Your Command phase.",
           "target": "One World Eaters unit from your army.",
-          "effect": "Select one friendly Blood Legions unit within 6\" of your unit. One destroyed Mounted model, up to D3 destroyed Beast models, or up to D6 destroyed Infantry models are returned to that BLOOD LEGIONS unit with their full wounds remaining.",
-          "restrictions": "This Stratagem cannot be used to return destroyed Character models to Attached units."
+          "effect": "Select one friendly BLOOD LEGIONS unit within 6\" of your unit. One destroyed BLOODCRUSHERS model, up to D3 destroyed FLESH HOUNDS models, or up to D6 destroyed BLOODLETTERS models are returned to that BLOOD LEGIONS unit with their full wounds remaining.",
+          "restrictions": "This stratagem cannot be used to return destroyed Character models to Attached units."
         },
         {
           "name": "Summoned By Slaughter",
@@ -1317,16 +1017,6 @@
       ],
       "stratagems": [
         {
-          "name": "Daemonic Resistance",
-          "cp": 2,
-          "category": "Battle Tactic",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
-          "target": "One World Eaters Possessed unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll."
-        },
-        {
           "name": "Daemonic Strength",
           "cp": 1,
           "category": "Battle Tactic",
@@ -1347,15 +1037,24 @@
           "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
         },
         {
-          "name": "Rapid Manifestation",
+          "name": "Daemonic Resistance",
+          "cp": 2,
+          "category": "Battle Tactic",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+          "target": "One World Eaters Possessed unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll."
+        },
+        {
+          "name": "Horrifying Violence",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase.",
-          "target": "One Exalted Eightbound unit from your army that is arriving using the Deep Strike ability this phase.",
-          "effect": "Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units.",
-          "restrictions": "A unit targeted with this Stratagem is not eligible to declare a charge in the same turn."
+          "turn": "Opponent’s turn",
+          "phase": "Command phase",
+          "when": "Your opponent’s Command phase.",
+          "target": "One World Eaters Possessed unit from your army.",
+          "effect": "Each enemy unit within Engagement Range of your unit must take a Battle-shock test, subtracting 1 from that test."
         },
         {
           "name": "Warp Stalkers",
@@ -1368,14 +1067,15 @@
           "effect": "Until the end of the phase, each time a model in your unit makes a Normal, Advance, Fall Back or Charge move, it can move through enemy models (excluding MONSTERS and VEHICLES). When doing so, it can move within Engagement Range of such models but, unless that move was a Charge move, it cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
         },
         {
-          "name": "Horrifying Violence",
+          "name": "Rapid Manifestation",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Command phase",
-          "when": "Your opponent’s Command phase.",
-          "target": "One World Eaters Possessed unit from your army.",
-          "effect": "Each enemy unit within Engagement Range of your unit must take a Battle-shock test, subtracting 1 from that test."
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase.",
+          "target": "One Exalted Eightbound unit from your army that is arriving using the Deep Strike ability this phase.",
+          "effect": "Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units.",
+          "restrictions": "A unit targeted with this Stratagem is not eligible to declare a charge in the same turn."
         }
       ],
       "rules": [
@@ -1405,16 +1105,6 @@
       ],
       "stratagems": [
         {
-          "name": "Scorn The Witch",
-          "cp": 1,
-          "category": "Vessels of Wrath",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase, when a friendly WORLD EATERS CHARACTER unit (excluding EPIC HERO units) suffers a mortal wound.",
-          "target": "That WORLD EATERS CHARACTER unit.",
-          "effect": "Your unit has Feel No Pain 4+ against mortal wounds."
-        },
-        {
           "name": "Aspire To Infamy",
           "cp": 1,
           "category": "Vessels of Wrath",
@@ -1433,6 +1123,16 @@
           "when": "Your opponent’s Movement phase, when a unit is selected to make a fall-back move, if that unit is engaged with a friendly WORLD EATERS CHARACTER unit.",
           "target": "That WORLD EATERS CHARACTER unit.",
           "effect": "When an enemy unit engaged with your unit is selected to make a fall-back move, that enemy unit must use the desperate escape mode. If that enemy unit is battle-shocked, -1 from those hazard rolls."
+        },
+        {
+          "name": "Scorn The Witch",
+          "cp": 1,
+          "category": "Vessels of Wrath",
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "Any phase, when a friendly WORLD EATERS CHARACTER unit (excluding EPIC HERO units) suffers a mortal wound.",
+          "target": "That WORLD EATERS CHARACTER unit.",
+          "effect": "Your unit has Feel No Pain 4+ against mortal wounds."
         }
       ],
       "rules": [

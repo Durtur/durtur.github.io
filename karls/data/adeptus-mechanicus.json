@@ -1,8 +1,8 @@
 {
   "slug": "adeptus-mechanicus",
   "name": "Adeptus Mechanicus",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -43,7 +43,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 220
+              "points": 245
             }
           ]
         },
@@ -53,11 +53,11 @@
           "tiers": [
             {
               "models": 5,
-              "points": 60
+              "points": 50
             },
             {
               "models": 10,
-              "points": 120
+              "points": 100
             }
           ]
         },
@@ -77,11 +77,11 @@
           "tiers": [
             {
               "models": 5,
-              "points": 65
+              "points": 55
             },
             {
               "models": 10,
-              "points": 130
+              "points": 110
             }
           ]
         },
@@ -91,14 +91,14 @@
           "tiers": [
             {
               "models": 5,
-              "points": 100
+              "points": 90
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 5,
-              "points": 115
+              "points": 105
             }
           ]
         },
@@ -125,37 +125,37 @@
           "tiers": [
             {
               "models": 1,
-              "points": 80
+              "points": 85
             },
             {
               "models": 2,
-              "points": 160
+              "points": 170
             },
             {
               "models": 3,
-              "points": 250
+              "points": 265
             }
           ],
           "wargearCosts": [
             {
               "id": "5457494e20434f474e4953204c415343414e4e4f4e",
               "name": "Twin Cognis Lascannon",
-              "points": 10
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 95
+              "points": 100
             },
             {
               "models": 2,
-              "points": 175
+              "points": 185
             },
             {
               "models": 3,
-              "points": 265
+              "points": 280
             }
           ]
         },
@@ -169,7 +169,7 @@
             },
             {
               "models": 4,
-              "points": 300
+              "points": 320
             }
           ],
           "repeatFromCopy": 3,
@@ -180,7 +180,7 @@
             },
             {
               "models": 4,
-              "points": 330
+              "points": 350
             }
           ]
         },
@@ -190,11 +190,11 @@
           "tiers": [
             {
               "models": 3,
-              "points": 140
+              "points": 130
             },
             {
               "models": 6,
-              "points": 290
+              "points": 260
             }
           ]
         },
@@ -218,7 +218,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 150
+              "points": 160
             }
           ]
         },
@@ -373,7 +373,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 35
+              "points": 30
             }
           ]
         },
@@ -393,7 +393,7 @@
           "tiers": [
             {
               "models": 10,
-              "points": 85
+              "points": 80
             }
           ]
         },
@@ -403,7 +403,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 160
+              "points": 170
             }
           ],
           "wargearCosts": [
@@ -437,15 +437,15 @@
           "tiers": [
             {
               "models": 1,
-              "points": 55
+              "points": 50
             },
             {
               "models": 2,
-              "points": 95
+              "points": 90
             },
             {
               "models": 3,
-              "points": 140
+              "points": 130
             }
           ]
         },
@@ -503,7 +503,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 55
+              "points": 65
             }
           ]
         },
@@ -523,7 +523,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 180
+              "points": 205
             }
           ]
         }
@@ -551,16 +551,6 @@
       ],
       "stratagems": [
         {
-          "name": "Repolarised Augurs",
-          "cp": 1,
-          "category": "Cohort Acquisitus",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Start of your opponent’s Movement phase.",
-          "target": "One friendly unengaged RECON AUGURY unit.",
-          "effect": "Your unit has -3\" detection range until the end of the turn."
-        },
-        {
           "name": "Defect Scrutiny",
           "cp": 1,
           "category": "Cohort Acquisitus",
@@ -579,6 +569,16 @@
           "when": "End of your opponent’s Fight phase.",
           "target": "One friendly unengaged INFILTRATORS/PTERAXII unit.",
           "effect": "Place your unit in strategic reserves."
+        },
+        {
+          "name": "Repolarised Augurs",
+          "cp": 1,
+          "category": "Cohort Acquisitus",
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Start of your opponent’s Movement phase.",
+          "target": "One friendly unengaged RECON AUGURY unit.",
+          "effect": "Your unit has -3\" detection range until the end of the turn."
         }
       ],
       "rules": [
@@ -614,20 +614,20 @@
         {
           "id": "4e4543524f4d454348414e4943",
           "name": "Necromechanic",
-          "points": 20,
+          "points": 40,
           "description": "TECH-PRIEST model only. Once per battle round, when a saving throw made for a friendly LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE model within 12\" of the bearer is failed, the bearer can use this Enhancement. If they do, change the Damage characteristic of that attack to 0."
         }
       ],
       "stratagems": [
         {
-          "name": "Motive Imperative",
+          "name": "Benevolence Of The Omnissiah",
           "cp": 1,
           "category": "Battle Tactic",
           "turn": "Your turn",
           "phase": "Command phase",
           "when": "Your Command phase.",
-          "target": "One ADEPTUS MECHANICUS VEHICLE unit from your army.",
-          "effect": "Until the start of your next Command phase, add 3\" to the Move characteristic of models in your unit and add 1 to Advance and Charge rolls made for it."
+          "target": "One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army.",
+          "effect": "Until the start of your next Command phase, models in your unit have the Feel No Pain 6+ ability, which is improved to Feel No Pain 5+ against mortal wounds."
         },
         {
           "name": "Auto-Divinatory Targeting",
@@ -640,24 +640,14 @@
           "effect": "Until the start of your next Command phase, ranged weapons equipped by models in your unit have a Ballistic Skill characteristic of 3+ and the [IGNORES COVER] ability, but they can only target units within range of the selected objective marker."
         },
         {
-          "name": "Benevolence Of The Omnissiah",
+          "name": "Motive Imperative",
           "cp": 1,
           "category": "Battle Tactic",
           "turn": "Your turn",
           "phase": "Command phase",
           "when": "Your Command phase.",
-          "target": "One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army.",
-          "effect": "Until the start of your next Command phase, models in your unit have the Feel No Pain 6+ ability, which is improved to Feel No Pain 5+ against mortal wounds."
-        },
-        {
-          "name": "Machine Spirit Resurgent",
-          "cp": 1,
-          "category": "Epic Deed",
-          "turn": "Your turn",
-          "phase": "Command phase",
-          "when": "Your Command phase.",
-          "target": "One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army that is below its Starting Strength.",
-          "effect": "Until the start of your next Command phase, each time a model in your unit makes an attack, you can re-roll the Hit roll. If your unit is Below Half-strength, you can re-roll the Wound roll as well."
+          "target": "One ADEPTUS MECHANICUS VEHICLE unit from your army.",
+          "effect": "Until the start of your next Command phase, add 3\" to the Move characteristic of models in your unit and add 1 to Advance and Charge rolls made for it."
         },
         {
           "name": "Machine Superiority",
@@ -668,6 +658,16 @@
           "when": "Your Command phase.",
           "target": "One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army.",
           "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back and you can ignore any or all modifiers to its characteristics and/or to any roll or test made for it (excluding modifiers to saving throws)."
+        },
+        {
+          "name": "Machine Spirit Resurgent",
+          "cp": 1,
+          "category": "Epic Deed",
+          "turn": "Your turn",
+          "phase": "Command phase",
+          "when": "Your Command phase.",
+          "target": "One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army that is below its Starting Strength.",
+          "effect": "Until the start of your next Command phase, each time a model in your unit makes an attack, you can re-roll the Hit roll. If your unit is Below Half-strength, you can re-roll the Wound roll as well."
         },
         {
           "name": "Transcendent Cogitation",
@@ -828,16 +828,6 @@
           "effect": "Until the end of the phase, when your unit ends a Charge move, select one enemy unit within Engagement Range of it, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound."
         },
         {
-          "name": "Analytic Reprisals",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
-          "target": "One Skitarii Infantry unit from your army that lost one or more models as a result of the attacking unit’s attacks.",
-          "effect": "Your unit can shoot as if it were your Shooting phase, but must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target."
-        },
-        {
           "name": "Unrelenting Aggression",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -848,14 +838,24 @@
           "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back. If your unit has the Skitarii keyword, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back instead."
         },
         {
-          "name": "Threat‑cogitation Targeters",
+          "name": "Analytic Reprisals",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+          "target": "One Skitarii Infantry unit from your army that lost one or more models as a result of the attacking unit’s attacks.",
+          "effect": "Your unit can shoot as if it were your Shooting phase, but must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target."
+        },
+        {
+          "name": "Unshackled Wrath",
           "cp": 1,
           "category": "Wargear",
           "turn": "Your turn",
           "phase": "Shooting phase",
           "when": "Your Shooting phase.",
-          "target": "One Skitarii Vehicle unit from your army that has not been selected to shoot this phase.",
-          "effect": "Until the end of the phase, each time a ranged attack made by a model in your unit is allocated to a MONSTER or VEHICLE model, you can re-roll the Damage roll."
+          "target": "One Skitarii unit from your army that has not been selected to shoot this phase.",
+          "effect": "Select the [SUSTAINED HITS 1] or [LETHAL HITS] ability. Until the end of the phase, ranged weapons equipped by models in your unit have the selected ability. You can instead select the [SUSTAINED HITS 1], [LETHAL HITS] and [HAZARDOUS] abilities to apply to those weapons until the end of the phase."
         },
         {
           "name": "Servo‑driven Charge",
@@ -868,14 +868,14 @@
           "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [LANCE] ability."
         },
         {
-          "name": "Unshackled Wrath",
+          "name": "Threat‑cogitation Targeters",
           "cp": 1,
           "category": "Wargear",
           "turn": "Your turn",
           "phase": "Shooting phase",
           "when": "Your Shooting phase.",
-          "target": "One Skitarii unit from your army that has not been selected to shoot this phase.",
-          "effect": "Select the [SUSTAINED HITS 1] or [LETHAL HITS] ability. Until the end of the phase, ranged weapons equipped by models in your unit have the selected ability. You can instead select the [SUSTAINED HITS 1], [LETHAL HITS] and [HAZARDOUS] abilities to apply to those weapons until the end of the phase."
+          "target": "One Skitarii Vehicle unit from your army that has not been selected to shoot this phase.",
+          "effect": "Until the end of the phase, each time a ranged attack made by a model in your unit is allocated to a MONSTER or VEHICLE model, you can re-roll the Damage roll."
         }
       ],
       "rules": [
@@ -1038,6 +1038,26 @@
           "effect": "Until the end of the phase, each time a model in your unit makes an attack, re-roll a Wound roll of 1, and, if it is a HALO OVERRIDE unit, re-roll a Hit roll of 1."
         },
         {
+          "name": "Analytical Divination",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+          "target": "One Adeptus Mechanicus Infantry unit (excluding Kataphron units) from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
+          "effect": "Your unit can make a Normal move of up to D6\", or up to 6\" instead if it is a HALO OVERRIDE unit."
+        },
+        {
+          "name": "Guided Retreat",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase, when a friendly ADEPTUS MECHANICUS unit is selected to make a fall-back move.",
+          "target": "That ADEPTUS MECHANICUS unit.",
+          "effect": "If your unit is a HALO OVERRIDE unit, your unit can re-roll hazard rolls.\nThat fall-back move does not prevent your unit from:\n\nBeing eligible to shoot.\nBeing eligible to declare a charge."
+        },
+        {
           "name": "Neural Overload",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1056,26 +1076,6 @@
           "when": "Your Movement phase.",
           "target": "One Skorpius Dunerider model from your army that has not been selected to move this phase.",
           "effect": "Until the end of the turn, each time an ADEPTUS MECHANICUS unit disembarks from that model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation."
-        },
-        {
-          "name": "Guided Retreat",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, when a friendly ADEPTUS MECHANICUS unit is selected to make a fall-back move.",
-          "target": "That ADEPTUS MECHANICUS unit.",
-          "effect": "If your unit is a HALO OVERRIDE unit, your unit can re-roll hazard rolls.\nThat fall-back move does not prevent your unit from:\n\nBeing eligible to shoot.\nBeing eligible to declare a charge."
-        },
-        {
-          "name": "Analytical Divination",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
-          "target": "One Adeptus Mechanicus Infantry unit (excluding Kataphron units) from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
-          "effect": "Your unit can make a Normal move of up to D6\", or up to 6\" instead if it is a HALO OVERRIDE unit."
         }
       ],
       "rules": [
@@ -1104,16 +1104,6 @@
       ],
       "stratagems": [
         {
-          "name": "Scriptural Prognosis",
-          "cp": 1,
-          "category": "Lords of the Forge",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "In your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TECH-PRIEST unit that is within range of an objective.",
-          "target": "That TECH-PRIEST unit.",
-          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
-        },
-        {
           "name": "Overloaded Safeguards",
           "cp": 1,
           "category": "Lords of the Forge",
@@ -1132,6 +1122,16 @@
           "when": "Your Shooting phase, when a friendly TECH-PRIEST unit starts an action.",
           "target": "That TECH-PRIEST unit.",
           "effect": "That action does not prevent your unit from being eligible to shoot."
+        },
+        {
+          "name": "Scriptural Prognosis",
+          "cp": 1,
+          "category": "Lords of the Forge",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "In your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TECH-PRIEST unit that is within range of an objective.",
+          "target": "That TECH-PRIEST unit.",
+          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
         }
       ],
       "rules": [
@@ -1161,16 +1161,6 @@
       ],
       "stratagems": [
         {
-          "name": "Echoes Of The Conduit Wars",
-          "cp": 1,
-          "category": "Luminen Auto-choir",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your Shooting phase or the Fight phase, when a friendly ELECTRO-PRIESTS unit is selected to attack.",
-          "target": "That ELECTRO-PRIESTS unit.",
-          "effect": "Your unit’s attacks that target a unit within range of an objective can:\n\nRe-roll hit rolls of 1.\nRe-roll wound rolls of 1."
-        },
-        {
           "name": "Chant Of Electrotraction",
           "cp": 1,
           "category": "Luminen Auto-choir",
@@ -1179,6 +1169,16 @@
           "when": "Your Movement phase, when a friendly ELECTRO-PRIESTS unit is selected to make an advance move.",
           "target": "That ELECTRO-PRIESTS unit.",
           "effect": "That move does not prevent your unit from being eligible to declare a charge."
+        },
+        {
+          "name": "Echoes Of The Conduit Wars",
+          "cp": 1,
+          "category": "Luminen Auto-choir",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your Shooting phase or the Fight phase, when a friendly ELECTRO-PRIESTS unit is selected to attack.",
+          "target": "That ELECTRO-PRIESTS unit.",
+          "effect": "Your unit’s attacks that target a unit within range of an objective can:\n\nRe-roll hit rolls of 1.\nRe-roll wound rolls of 1."
         },
         {
           "name": "Momentum Feedback",
@@ -1230,24 +1230,14 @@
       ],
       "stratagems": [
         {
-          "name": "Aggressor Imperative",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase.",
-          "target": "One SKITARII unit from your army that has not been selected to move this phase. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.",
-          "effect": "Until the end of the phase, each time one of those units Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit."
-        },
-        {
-          "name": "Baleful Halo",
+          "name": "Bulwark Imperative",
           "cp": 2,
           "category": "Battle Tactic",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, just after an enemy unit has selected its targets.",
-          "target": "One ADEPTUS MECHANICUS unit from your army (excluding Vehicle units) that was selected as the target of one or more of that enemy unit’s attacks. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.",
-          "effect": "Until the end of the phase, each time an attack targets one of those units from your army, subtract 1 from the Wound roll."
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+          "target": "One SKITARII unit from your army that was selected as the target of one or more of the attacking unit’s attacks. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.",
+          "effect": "Until the end of the phase, models in those units from your army have a 4+ invulnerable save."
         },
         {
           "name": "Pre-Calibrated Purge Solution",
@@ -1260,14 +1250,24 @@
           "effect": "Until the end of the phase, each time a model in one of those units makes a ranged attack, if the target of that attack is within your opponent’s deployment zone, you can re-roll the Hit roll."
         },
         {
-          "name": "Bulwark Imperative",
+          "name": "Baleful Halo",
           "cp": 2,
           "category": "Battle Tactic",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
-          "target": "One SKITARII unit from your army that was selected as the target of one or more of the attacking unit’s attacks. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.",
-          "effect": "Until the end of the phase, models in those units from your army have a 4+ invulnerable save."
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, just after an enemy unit has selected its targets.",
+          "target": "One ADEPTUS MECHANICUS unit from your army (excluding Vehicle units) that was selected as the target of one or more of that enemy unit’s attacks. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.",
+          "effect": "Until the end of the phase, each time an attack targets one of those units from your army, subtract 1 from the Wound roll."
+        },
+        {
+          "name": "Aggressor Imperative",
+          "cp": 1,
+          "category": "Battle Tactic",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase.",
+          "target": "One SKITARII unit from your army that has not been selected to move this phase. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.",
+          "effect": "Until the end of the phase, each time one of those units Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit."
         },
         {
           "name": "Extinction Order",
@@ -1329,6 +1329,16 @@
       ],
       "stratagems": [
         {
+          "name": "Isolate And Destroy",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase.",
+          "target": "One SICARIAN, PTERAXII, SYDONIAN,\nIRONSTRIDER BALLISTARII or SKITARII MOUNTED unit from your army that has not been selected to shoot this phase.",
+          "effect": "Until the end of the phase, each time a model in your unit makes an attack, if there are no other enemy units within 6\" of the unit targeted by that attack, add 1 to the Wound roll."
+        },
+        {
           "name": "Expedited Purge Protocol",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1339,14 +1349,14 @@
           "effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced."
         },
         {
-          "name": "Shroud Protocols",
+          "name": "Bionic Endurance",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
-          "target": "One SKITARII INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+          "target": "One SICARIAN, PTERAXII or SYDONIAN unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability."
         },
         {
           "name": "Programmed Withdrawal",
@@ -1360,6 +1370,16 @@
           "restrictions": "Each unit targeted with this Stratagem must be more than 3\" away from all enemy units."
         },
         {
+          "name": "Shroud Protocols",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+          "target": "One SKITARII INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+        },
+        {
           "name": "Binharic Offence",
           "cp": 2,
           "category": "Strategic Ploy",
@@ -1369,32 +1389,12 @@
           "target": "Two SKITARII units from your army that have not been selected to shoot or fight this phase, and one enemy unit.",
           "effect": "Until the end of the phase, improve the Armour Penetration characteristic of weapons equipped by models in both of your units by 1.",
           "restrictions": "Until the end of the phase, each time a model in either of your units makes an attack, it can only target that enemy unit (and only if it is an eligible target]."
-        },
-        {
-          "name": "Isolate And Destroy",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase.",
-          "target": "One SICARIAN, PTERAXII, SYDONIAN,\nIRONSTRIDER BALLISTARII or SKITARII MOUNTED unit from your army that has not been selected to shoot this phase.",
-          "effect": "Until the end of the phase, each time a model in your unit makes an attack, if there are no other enemy units within 6\" of the unit targeted by that attack, add 1 to the Wound roll."
-        },
-        {
-          "name": "Bionic Endurance",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
-          "target": "One SICARIAN, PTERAXII or SYDONIAN unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability."
         }
       ],
       "rules": [
         {
           "name": "Stealth Optimisation",
-          "description": "Friendly SKITARII INFANTRY, SKITARII MOUNTED and IRONSTRIDER BALLISTARII units have Stealth."
+          "description": "In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly SKITARII INFANTRY/SKITARII MOUNTED/IRONSTRIDER BALLISTARII units more than 12\" from that enemy unit have Stealth until that unit has shot."
         }
       ]
     }

@@ -1,8 +1,8 @@
 {
   "slug": "drukhari",
   "name": "Drukhari",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -37,7 +37,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 85
+              "points": 80
             }
           ]
         },
@@ -57,7 +57,7 @@
           "tiers": [
             {
               "models": 10,
-              "points": 115
+              "points": 110
             }
           ]
         },
@@ -117,7 +117,7 @@
           "tiers": [
             {
               "models": 10,
-              "points": 110
+              "points": 100
             }
           ]
         },
@@ -147,22 +147,22 @@
           "tiers": [
             {
               "models": 5,
-              "points": 80
+              "points": 75
             },
             {
               "models": 10,
-              "points": 160
+              "points": 150
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 5,
-              "points": 90
+              "points": 85
             },
             {
               "models": 10,
-              "points": 170
+              "points": 160
             }
           ]
         },
@@ -206,7 +206,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 170
+              "points": 155
             }
           ]
         },
@@ -270,14 +270,14 @@
           "tiers": [
             {
               "models": 5,
-              "points": 75
+              "points": 70
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 5,
-              "points": 85
+              "points": 80
             }
           ]
         },
@@ -346,7 +346,7 @@
           "tiers": [
             {
               "models": 1,
-              "points": 245
+              "points": 225
             }
           ]
         },
@@ -424,14 +424,14 @@
           "effect": "Spend 1 Pain token. Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1. At the end of the phase, if your unit is still on the battlefield and it is a Haemonculus Covens unit, you gain 1 Pain token."
         },
         {
-          "name": "Poisoner’s Art",
+          "name": "Postmortality",
           "cp": 1,
           "category": "Epic Deed",
           "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, just after a Haemonculus Covens unit from your army has fought.",
-          "target": "That HAEMONCULUS COVENS unit.",
-          "effect": "Select one enemy unit (excluding VEHICLES) hit by one or more of your unit’s attacks this phase. Until the end of the battle, that enemy unit is poisoned. At the start of each Command phase, roll one D6 for each poisoned unit on the battlefield: on a 4+, that unit suffers D3 mortal wounds."
+          "phase": "Any phase",
+          "when": "Any phase.",
+          "target": "One HAEMONCULUS model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.",
+          "effect": "Spend 1-3 Pain tokens. At the end of the phase, set up the destroyed model on the battlefield, unengaged and as close as possible to where it was destroyed. That model is not part of an attached unit and its unit has a starting strength of 1. That model has a number of wounds remaining equal to the number of Pain tokens you just spent.\n\nRESTRICTION: You cannot use this Stratagem if you have 0 Pain tokens, and you cannot target the same HAEMONCULUS model with this Stratagem more than once per battle."
         },
         {
           "name": "Symphony Of Suffering",
@@ -444,24 +444,14 @@
           "effect": "Each enemy unit within 9\" of and visible to your unit must take a Battle-shock test, subtracting 1 from that test if your unit is a Haemonculus Covens unit."
         },
         {
-          "name": "Postmortality",
+          "name": "Poisoner’s Art",
           "cp": 1,
           "category": "Epic Deed",
           "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase.",
-          "target": "One HAEMONCULUS model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.",
-          "effect": "Spend 1-3 Pain tokens. At the end of the phase, set up the destroyed model on the battlefield, unengaged and as close as possible to where it was destroyed. That model is not part of an attached unit and its unit has a starting strength of 1. That model has a number of wounds remaining equal to the number of Pain tokens you just spent.\n\nRESTRICTION: You cannot use this Stratagem if you have 0 Pain tokens, and you cannot target the same HAEMONCULUS model with this Stratagem more than once per battle."
-        },
-        {
-          "name": "Enfolding Nightmare",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
-          "target": "One HAEMONCULUS COVENS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Your unit can make a surge move of up to D6\"."
+          "phase": "Fight phase",
+          "when": "Fight phase, just after a Haemonculus Covens unit from your army has fought.",
+          "target": "That HAEMONCULUS COVENS unit.",
+          "effect": "Select one enemy unit (excluding VEHICLES) hit by one or more of your unit’s attacks this phase. Until the end of the battle, that enemy unit is poisoned. At the start of each Command phase, roll one D6 for each poisoned unit on the battlefield: on a 4+, that unit suffers D3 mortal wounds."
         },
         {
           "name": "Distillers Of Fear",
@@ -472,6 +462,16 @@
           "when": "Fight phase.",
           "target": "One Haemonculus Covens unit from your army that has not been selected to fight this phase.",
           "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit that is Battle-shocked, that attack has the [DEVASTATING WOUNDS] ability."
+        },
+        {
+          "name": "Enfolding Nightmare",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+          "target": "One HAEMONCULUS COVENS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Your unit can make a surge move of up to D6\"."
         }
       ],
       "rules": [
@@ -493,22 +493,32 @@
           "description": "SUCCUBUS model only. This unit has +1 T."
         },
         {
-          "id": "50455249415054204f4620544f524d454e5453",
-          "name": "Periapt of Torments",
+          "id": "5052454c55444520504552464f524d4552",
+          "name": "Prelude Performer",
           "points": 20,
-          "description": "SUCCUBUS model only. Enemy units cannot target this unit with snap shooting attacks."
+          "description": "SUCCUBUS model only. This unit has Scouts 8\"."
         }
       ],
       "stratagems": [
         {
-          "name": "Acrobatic Display",
+          "name": "Sculpting The Stage",
           "cp": 1,
           "category": "Exhibition of Slaughter",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly WYCH CULT unit.",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase, when a friendly WYCH CULT unit is selected to make an advance/fall-back move.",
           "target": "That WYCH CULT unit.",
-          "effect": "Your unit has 5+ InSv."
+          "effect": "That move does not prevent your unit from being eligible to start an action."
+        },
+        {
+          "name": "Archdisruptor Darts",
+          "cp": 1,
+          "category": "Exhibition of Slaughter",
+          "turn": "Your turn",
+          "phase": "Charge phase",
+          "when": "Your Charge phase, when a friendly WYCH CULT unit ends a charge move.",
+          "target": "That WYCH CULT unit.",
+          "effect": "Select one enemy MONSTER/VEHICLE unit engaged with your unit and roll six D6:\n\nFor each 4+, that enemy unit suffers 1 mortal wound."
         },
         {
           "name": "Planned Strikes",
@@ -519,22 +529,12 @@
           "when": "Fight phase, when a friendly WYCH CULT unit is selected to fight.",
           "target": "That WYCH CULT unit.",
           "effect": "Your unit’s melee attacks have [LETHAL HITS]."
-        },
-        {
-          "name": "Sculpting The Stage",
-          "cp": 1,
-          "category": "Exhibition of Slaughter",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, when a friendly WYCH CULT unit is selected to make an advance/fall-back move.",
-          "target": "That WYCH CULT unit.",
-          "effect": "That move does not prevent your unit from being eligible to start an action."
         }
       ],
       "rules": [
         {
           "name": "Exacting Cruelty",
-          "description": "Friendly WYCH CULT units’ melee attacks have [LETHAL HITS: non-MONSTER/VEHICLE].\n\nThis detachment has the WYCH CULT tag and cannot be taken with another WYCH CULT detachment."
+          "description": "■ Friendly WYCH CULT units’ melee attacks have [LETHAL HITS: non-MONSTER/VEHICLE].\n\n■ If a friendly WYCH CULT unit made a charge move this turn, that unit’s melee attacks have +1 S."
         }
       ]
     },
@@ -558,6 +558,16 @@
       ],
       "stratagems": [
         {
+          "name": "Shadows’ Reach",
+          "cp": 1,
+          "category": "Kabalite Agonysts",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly BLADES FOR HIRE/KABAL unit has shot.",
+          "target": "That BLADES FOR HIRE/KABAL unit.",
+          "effect": "Those attacks do not prevent your unit from being hidden."
+        },
+        {
           "name": "Prioritised Victim",
           "cp": 1,
           "category": "Kabalite Agonysts",
@@ -576,22 +586,12 @@
           "when": "Your Shooting phase, when a friendly KABALITE WARRIORS unit is selected to shoot.",
           "target": "That KABALITE WARRIORS unit.",
           "effect": "Your unit’s ranged attacks have [IGNORES COVER]."
-        },
-        {
-          "name": "Shadows’ Reach",
-          "cp": 1,
-          "category": "Kabalite Agonysts",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly BLADES FOR HIRE/KABAL unit has shot.",
-          "target": "That BLADES FOR HIRE/KABAL unit.",
-          "effect": "Those attacks do not prevent your unit from being hidden."
         }
       ],
       "rules": [
         {
           "name": "Contracted Harvest",
-          "description": "Friendly BLADES FOR HIRE/KABAL units’ ranged attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE].\n\nThis detachment has the KABAL tag and cannot be taken with another KABAL detachment."
+          "description": "■ Friendly BLADES FOR HIRE/KABAL units’ ranged attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE].\n\n■ If a friendly BLADES FOR HIRE/KABAL unit made a charge move this turn, that unit’s melee attacks have +1 S."
         }
       ]
     },
@@ -667,16 +667,6 @@
           "effect": "Select one new Contract (this can be one you have already completed), then select one unit from your opponent’s army that is on the battlefield and matches the ‘Contract’ description in that Contract. Until that Contract is completed, that unit is your Contract unit and the Murderous Agenda Detachment rule applies as normal."
         },
         {
-          "name": "Double-Cross",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, just after an enemy unit has selected its targets.",
-          "target": "One Kabal or Blades for Hire unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly Drukhari unit (excluding Vehicles).",
-          "effect": "Until the end of the phase, each time you would allocate an attack to a model in your KABAL or BLADES FOR HIRE unit, if your DRUKHARI unit is within Engagement Range of the attacking model, no saving throw is made for that attack; instead, your DRUKHARI unit suffers a number of mortal wounds equal to the Damage characteristic of that attack."
-        },
-        {
           "name": "Deadly Deceivers",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -685,6 +675,16 @@
           "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "target": "One Kabal or Blades for Hire unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+        },
+        {
+          "name": "Double-Cross",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, just after an enemy unit has selected its targets.",
+          "target": "One Kabal or Blades for Hire unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly Drukhari unit (excluding Vehicles).",
+          "effect": "When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that KABAL or BLADES FOR HIRE unit and if your DRUKHARI unit is engaged with the attacking unit, your opponent does the following:\n\nSelect one wound.\nEnd the attack sequence for that wound.\nYour DRUKHARI unit suffers a number of mortal wounds equal to that attack’s D.Your opponent repeats these steps until there are no wounds to resolve, or until your DRUKHARI unit is destroyed (whichever happens first). When your DRUKHARI unit is destroyed, the attack sequence continues for any remaining attacks."
         }
       ],
       "rules": [
@@ -721,30 +721,10 @@
           "id": "4c41425952494e5448494e452043554e4e494e47",
           "name": "Labyrinthine Cunning",
           "points": 25,
-          "description": "Archon model only. At the start of your Command phase, if the bearer is on the battlefield, you can do one of the following:\n\n■ Spend 1 Pain token and gain 1CP.\n\n■ Roll one D6: on a 4+, you gain 1CP."
+          "description": "ARCHON model only.\n\n■ This unit’s ranged attacks have [ASSAULT].\n\n■ When this unit is selected to make an advance/fall-back move, that advance/fall-back move does not prevent this unit from being:\n\n■ Eligible to shoot.\n\n■ Eligible to declare a charge.\n\n■ Eligible to start an action."
         }
       ],
       "stratagems": [
-        {
-          "name": "Insensible To Pain",
-          "cp": 2,
-          "category": "Battle Tactic",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
-          "target": "One Haemonculus Covens unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack."
-        },
-        {
-          "name": "Instinctive Spite",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Start of your Shooting phase or the start of the Fight phase.",
-          "target": "Up to two Drukhari Battleline units from your army, or one other Drukhari unit from your army.",
-          "effect": "You can spend 1 Pain token. Until the end of the phase, each time a model in each of those units makes an attack that targets an enemy unit that is Below Half-strength, add 1 to the Hit roll. If you spent 1 Pain token, add 1 to the Wound roll as well."
-        },
         {
           "name": "Eager For The Kill",
           "cp": 1,
@@ -754,6 +734,16 @@
           "when": "Start of your Movement phase.",
           "target": "Up to two Wyches units from your army, or one other Drukhari unit from your army, that have not been selected to move this phase.",
           "effect": "Until the end of the phase, each time one of those units Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit (this is not cumulative with the Reavers’ Matchless Swiftness ability)."
+        },
+        {
+          "name": "Insensible To Pain",
+          "cp": 2,
+          "category": "Battle Tactic",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+          "target": "One Haemonculus Covens unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack."
         },
         {
           "name": "Fighting Shadows",
@@ -766,14 +756,14 @@
           "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
         },
         {
-          "name": "Dark Harvest",
+          "name": "Instinctive Spite",
           "cp": 1,
-          "category": "Strategic Ploy",
+          "category": "Battle Tactic",
           "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Start of the Fight phase.",
-          "target": "Up to two Wracks units from your army, or one other Drukhari unit from your army.",
-          "effect": "Until the end of the phase, melee weapons equipped by models in each of those units have the [LETHAL HITS] ability."
+          "phase": "Shooting or Fight phase",
+          "when": "Start of your Shooting phase or the start of the Fight phase.",
+          "target": "Up to two Drukhari Battleline units from your army, or one other Drukhari unit from your army.",
+          "effect": "You can spend 1 Pain token. Until the end of the phase, each time a model in each of those units makes an attack that targets an enemy unit that is Below Half-strength, add 1 to the Hit roll. If you spent 1 Pain token, add 1 to the Wound roll as well."
         },
         {
           "name": "Raid And Fade",
@@ -785,6 +775,16 @@
           "target": "Up to two Kabalite Warriors units from your army, or one other Drukhari unit from your army (excluding ScouRGES and Aircraft).",
           "effect": "Each of those units can make a Normal move of up to 6\".",
           "restrictions": "You cannot select units that are within Engagement Range of one or more enemy units. Until the end of the turn, those units are not eligible to declare a charge."
+        },
+        {
+          "name": "Dark Harvest",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Start of the Fight phase.",
+          "target": "Up to two Wracks units from your army, or one other Drukhari unit from your army.",
+          "effect": "Until the end of the phase, melee weapons equipped by models in each of those units have the [LETHAL HITS] ability."
         }
       ],
       "rules": [
@@ -797,7 +797,7 @@
     {
       "id": "524541504552e2809953205741474552",
       "name": "REAPER’S WAGER",
-      "dp": 3,
+      "dp": 2,
       "enhancements": [
         {
           "id": "41524348524149444552",
@@ -846,16 +846,6 @@
           "effect": "Select [LETHAL HITS] or [SUSTAINED HITS 1]. Until the end of the phase, weapons equipped by models in your unit have the selected ability."
         },
         {
-          "name": "Shorten The Odds",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, just after a Drukhari or Harlequins unit from your army has Advanced.",
-          "target": "That unit.",
-          "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced."
-        },
-        {
           "name": "Dance Macabre",
           "cp": 2,
           "category": "Strategic Ploy",
@@ -866,16 +856,6 @@
           "effect": "Your unit can make a Normal move of up to D6\". If your unit is currently losing the wager, it can make a Normal move of up to 6\" instead."
         },
         {
-          "name": "Scintillating Tempo",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement or Charge phase",
-          "when": "Your Movement phase or your Charge phase, just after a Drukhari or Harlequins unit from your army is selected to make a Normal, Advance or Fall Back move, is set up on the battlefield, or declares a charge.",
-          "target": "That unit.",
-          "effect": "Until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at your unit."
-        },
-        {
           "name": "Fateful Role",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -884,6 +864,26 @@
           "when": "Fight phase, just after an enemy unit has selected its targets.",
           "target": "One Drukhari or Harlequins unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if that unit is losing the wager: on a 4+, do not remove it from play. That destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
+        },
+        {
+          "name": "Shorten The Odds",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase, just after a Drukhari or Harlequins unit from your army has Advanced.",
+          "target": "That unit.",
+          "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced."
+        },
+        {
+          "name": "Scintillating Tempo",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Movement or Charge phase",
+          "when": "Your Movement phase or your Charge phase, just after a Drukhari or Harlequins unit from your army is selected to make a Normal, Advance or Fall Back move, is set up on the battlefield, or declares a charge.",
+          "target": "That unit.",
+          "effect": "Until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at your unit."
         }
       ],
       "rules": [
@@ -945,14 +945,14 @@
           "effect": "Your unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation."
         },
         {
-          "name": "Swooping Mockery",
+          "name": "Wraithlike Retreat",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
-          "target": "One Drukhari Transport from your army that is within 8\" of that enemy unit.",
-          "effect": "Your TRANSPORT can make a Normal move of up to 6\"."
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "End of the Fight phase.",
+          "target": "One DRUKHARI INFANTRY unit from your army that fought this phase.",
+          "effect": "Your unit can make a Normal or Fall Back move, but unless it is a WYCHES unit, it must end that move wholly within 3\" horizontally and 5\" vertically of a friendly DRUKHARI TRANSPORT and must embark within that TRANSPORT at the end of that move (otherwise, it cannot make that move). Your unit can embark within that TRANSPORT in a turn it disembarked from that TRANSPORT."
         },
         {
           "name": "Vicious Blades",
@@ -965,14 +965,14 @@
           "effect": "After your TRANSPORT has fought, select one enemy unit that was the target of one or more of those attacks and roll one D6 for each model embarked within your TRANSPORT, adding 1 to the result if that embarked model is a Wracks model: for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds)."
         },
         {
-          "name": "Wraithlike Retreat",
+          "name": "Swooping Mockery",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "End of the Fight phase.",
-          "target": "One DRUKHARI INFANTRY unit from your army that fought this phase.",
-          "effect": "Your unit can make a Normal or Fall Back move, but unless it is a WYCHES unit, it must end that move wholly within 3\" horizontally and 5\" vertically of a friendly DRUKHARI TRANSPORT and must embark within that TRANSPORT at the end of that move (otherwise, it cannot make that move). Your unit can embark within that TRANSPORT in a turn it disembarked from that TRANSPORT."
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+          "target": "One Drukhari Transport from your army that is within 8\" of that enemy unit.",
+          "effect": "Your TRANSPORT can make a Normal move of up to 6\"."
         },
         {
           "name": "Night Shield",
@@ -1034,16 +1034,6 @@
           "effect": "Declare a charge with your unit. When selecting charge targets, you can only select enemy units that made a fall-back move this phase and are within the maximum distance."
         },
         {
-          "name": "Acrobatic Display",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Opponent’s turn",
-          "phase": "Shooting phase",
-          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
-          "target": "One Wych Cult unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the end of the phase, models in your unit have a 5+ invulnerable save."
-        },
-        {
           "name": "Deadly Debut",
           "cp": 1,
           "category": "Battle Tactic",
@@ -1054,14 +1044,24 @@
           "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [LETHAL HITS] ability. If your unit is a Wyches unit, until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1 as well."
         },
         {
-          "name": "Preternatural Agility",
+          "name": "Acrobatic Display",
           "cp": 1,
+          "category": "Battle Tactic",
+          "turn": "Opponent’s turn",
+          "phase": "Shooting phase",
+          "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+          "target": "One Wych Cult unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the end of the phase, models in your unit have a 5+ invulnerable save."
+        },
+        {
+          "name": "Berserk Fugue",
+          "cp": 2,
           "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Movement or Charge phase",
-          "when": "Start of your Movement or Charge phase.",
-          "target": "One Wych Cult unit from your army.",
-          "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, you can ignore any or all modifiers to its Move characteristic and to Advance and Charge rolls made for it and, until the end of the turn, each time a model in your unit makes such a move, it can move horizontally through models (when doing so, such a model can move within Engagement Range of such models but cannot end a Normal or Advance move within Engagement Range of them)."
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase, just after an enemy unit has selected its targets.",
+          "target": "One Wych Cult unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+          "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
         },
         {
           "name": "Feigned Weakness",
@@ -1074,14 +1074,14 @@
           "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in turn in which it Fell Back."
         },
         {
-          "name": "Berserk Fugue",
-          "cp": 2,
+          "name": "Preternatural Agility",
+          "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, just after an enemy unit has selected its targets.",
-          "target": "One Wych Cult unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
+          "turn": "Your turn",
+          "phase": "Movement or Charge phase",
+          "when": "Start of your Movement or Charge phase.",
+          "target": "One Wych Cult unit from your army.",
+          "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, you can ignore any or all modifiers to its Move characteristic and to Advance and Charge rolls made for it and, until the end of the turn, each time a model in your unit makes such a move, it can move horizontally through models (when doing so, such a model can move within Engagement Range of such models but cannot end a Normal or Advance move within Engagement Range of them)."
         }
       ],
       "rules": [
@@ -1111,26 +1111,6 @@
       ],
       "stratagems": [
         {
-          "name": "Urgent Metamorphosis",
-          "cp": 1,
-          "category": "Tools of Torment",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, when a friendly HAEMONCULUS COVENS unit is selected to make a fall-back move.",
-          "target": "That HAEMONCULUS COVENS unit.",
-          "effect": "That move does not prevent your unit from being eligible to declare a charge."
-        },
-        {
-          "name": "Salting The Wound",
-          "cp": 1,
-          "category": "Tools of Torment",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase, when a friendly CRONOS/TALOS unit is selected to fight.",
-          "target": "That CRONOS/TALOS unit.",
-          "effect": "Your unit’s attacks that target a battle-shocked unit have [DEVASTATING WOUNDS]."
-        },
-        {
           "name": "Dividends Of Agony",
           "cp": 1,
           "category": "Tools of Torment",
@@ -1139,12 +1119,32 @@
           "when": "Fight phase, when a friendly HAEMONCULUS COVENS unit destroys an enemy unit.",
           "target": "That HAEMONCULUS COVENS unit.",
           "effect": "Select one visible enemy unit within 12\" of your unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll."
+        },
+        {
+          "name": "Urgent Metamorphosis",
+          "cp": 1,
+          "category": "Tools of Torment",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase, when a friendly HAEMONCULUS COVENS unit is selected to make a fall-back move.",
+          "target": "That HAEMONCULUS COVENS unit.",
+          "effect": "That move does not prevent your unit from being eligible to shoot and eligible to declare a charge."
+        },
+        {
+          "name": "Sacrificial Sloughskin",
+          "cp": 1,
+          "category": "Tools of Torment",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly HAEMONCULUS COVENS unit.",
+          "target": "That HAEMONCULUS COVENS unit.",
+          "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
         }
       ],
       "rules": [
         {
           "name": "Darkest Artifice",
-          "description": "Attacks that target friendly CRONOS/TALOS units with a S greater than that unit’s T have -1 to wound rolls.\n\nThis detachment has the COVENS tag and cannot be taken with another COVENS detachment."
+          "description": "■ Friendly CRONOS/TALOS units have +2 T.\n\n■ If a friendly HAEMONCULUS COVENS unit made a charge move this turn, that unit’s melee attacks have +1 S."
         }
       ]
     }

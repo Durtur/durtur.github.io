@@ -1,8 +1,8 @@
 {
   "slug": "imperial-knights",
   "name": "Imperial Knights",
-  "version": "v1.6",
-  "fetchedAt": "2026-12-08T16:10:32.945Z",
+  "version": "v1.7",
+  "fetchedAt": "2026-12-13T21:31:23.764Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -162,14 +162,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 425
+              "points": 435
             }
           ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 450
+              "points": 460
             }
           ]
         },
@@ -305,14 +305,14 @@
           "tiers": [
             {
               "models": 1,
-              "points": 390
+              "points": 400
             }
           ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
               "models": 1,
-              "points": 405
+              "points": 415
             }
           ]
         },
@@ -470,16 +470,6 @@
           "effect": "Until the end of the phase, each time a model in your unit makes an attack, if there are no other friendly units within 9\" of your unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1."
         },
         {
-          "name": "Noble Sacrifice",
-          "cp": 1,
-          "category": "Epic Deed",
-          "turn": "Either player’s turn",
-          "phase": "Any phase",
-          "when": "Any phase.",
-          "target": "One Imperial Knights unit from your army that was just destroyed. You can target that unit with this Stratagem even though it was just destroyed.",
-          "effect": "Your unit’s Deadly Demise ability inflicts mortal wounds on a D6 roll of 4+, adding 1 to the result if it is an Armiger unit, instead of only a 6."
-        },
-        {
           "name": "Survivor Of Strife",
           "cp": 1,
           "category": "Epic Deed",
@@ -490,14 +480,14 @@
           "effect": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll."
         },
         {
-          "name": "Point‑blank Barrage",
+          "name": "Noble Sacrifice",
           "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase.",
-          "target": "One Imperial Knights unit from your army that has not been selected to shoot this phase.",
-          "effect": "Until the end of the phase, when making ranged attacks with Blast weapons, models in your unit can target enemy units within Engagement Range of your unit (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, until the end of the phase, your unit does not suffer the penalty to its Hit rolls for being within Engagement Range of one or more enemy units, but each time a model in your unit makes an attack with a Blast weapon that targets a unit within Engagement Range of your unit, on an unmodified Hit roll of 1, your unit suffers 1 mortal wound after all of its attacks have been resolved."
+          "category": "Epic Deed",
+          "turn": "Either player’s turn",
+          "phase": "Any phase",
+          "when": "Any phase.",
+          "target": "One Imperial Knights unit from your army that was just destroyed. You can target that unit with this Stratagem even though it was just destroyed.",
+          "effect": "Your unit’s Deadly Demise ability inflicts mortal wounds on a D6 roll of 4+, adding 1 to the result if it is an Armiger unit, instead of only a 6."
         },
         {
           "name": "Flanking Manoeuvres",
@@ -508,6 +498,16 @@
           "when": "End of your opponent’s Fight phase.",
           "target": "One Armiger unit from your army that is within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units.",
           "effect": "Remove your unit from the battlefield and place it into Strategic Reserves."
+        },
+        {
+          "name": "Point‑blank Barrage",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase.",
+          "target": "One Imperial Knights unit from your army that has not been selected to shoot this phase.",
+          "effect": "Until the end of the phase, when making ranged attacks with Blast weapons, models in your unit can target enemy units within Engagement Range of your unit (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, until the end of the phase, your unit does not suffer the penalty to its Hit rolls for being within Engagement Range of one or more enemy units, but each time a model in your unit makes an attack with a Blast weapon that targets a unit within Engagement Range of your unit, on an unmodified Hit roll of 1, your unit suffers 1 mortal wound after all of its attacks have been resolved."
         },
         {
           "name": "Full Tilt",
@@ -559,14 +559,14 @@
       ],
       "stratagems": [
         {
-          "name": "Drive Them Out!",
+          "name": "Marshal The Defence",
           "cp": 1,
           "category": "Battle Tactic",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your Shooting phase or the Fight phase.",
-          "target": "One Imperial Knights unit from your army that has not been selected to shoot or fight this phase.",
-          "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit on your defensive line, an unmodified Hit roll of 5+ scores a Critical Hit."
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase.",
+          "target": "Up to two Imperial Knights units from your army that have not been selected to move this phase.",
+          "effect": "Until the end of the phase, add 3\" to the Move characteristic of models in your units."
         },
         {
           "name": "Titanic Bombardment",
@@ -589,14 +589,14 @@
           "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll."
         },
         {
-          "name": "Marshal The Defence",
+          "name": "Drive Them Out!",
           "cp": 1,
           "category": "Battle Tactic",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase.",
-          "target": "Up to two Imperial Knights units from your army that have not been selected to move this phase.",
-          "effect": "Until the end of the phase, add 3\" to the Move characteristic of models in your units."
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your Shooting phase or the Fight phase.",
+          "target": "One Imperial Knights unit from your army that has not been selected to shoot or fight this phase.",
+          "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit on your defensive line, an unmodified Hit roll of 5+ scores a Critical Hit."
         },
         {
           "name": "Fortress Of Intimidation",
@@ -686,7 +686,7 @@
     {
       "id": "51554553544f52495320434f4d50414e494f4e53",
       "name": "QUESTORIS COMPANIONS",
-      "dp": 3,
+      "dp": 2,
       "enhancements": [
         {
           "id": "4352555348494e4720434f4e44454d4e4154494f4e",
@@ -714,16 +714,6 @@
         }
       ],
       "stratagems": [
-        {
-          "name": "Unstoppable Warrior",
-          "cp": 2,
-          "category": "Epic Deed",
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "when": "Your Movement phase, just after an Imperial Knights Titanic unit from your army Falls Back.",
-          "target": "That IMPERIAL KNIGHTS TITANIC unit.",
-          "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
-        },
         {
           "name": "Driven By The Past",
           "cp": 1,
@@ -773,6 +763,16 @@
           "when": "End of your Command phase.",
           "target": "One Imperial Knights Titanic model from your army that is within range of an objective marker you control.",
           "effect": "Your Level of Control over that objective marker is 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+        },
+        {
+          "name": "Unstoppable Warrior",
+          "cp": 2,
+          "category": "Epic Deed",
+          "turn": "Your turn",
+          "phase": "Movement phase",
+          "when": "Your Movement phase, just after an Imperial Knights Titanic unit from your army Falls Back.",
+          "target": "That IMPERIAL KNIGHTS TITANIC unit.",
+          "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
         }
       ],
       "rules": [
@@ -828,16 +828,6 @@
           "effect": "Select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time one of your ARMIGER models makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1."
         },
         {
-          "name": "Thin Their Ranks",
-          "cp": 1,
-          "category": "Battle Tactic",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Start of your Shooting phase.",
-          "target": "One Armiger model from your army, or one Imperial Knights Titanic model from your army, and one or more friendly ARMIGER models affected by that model’s Bondsman ability.",
-          "effect": "Until the end of the phase, ranged weapons equipped by your ARMIGER models have the [RAPID FIRE 1] ability."
-        },
-        {
           "name": "Virtue Of Courage",
           "cp": 1,
           "category": "Battle Tactic",
@@ -846,6 +836,16 @@
           "when": "Start of the Fight phase.",
           "target": "One Armiger model from your army, or one Imperial Knights Titanic model from your army, and one or more friendly ARMIGER models affected by that model’s Bondsman ability.",
           "effect": "Select one enemy unit. Until the end of the phase, each time one of your ARMIGER models makes an attack that targets that enemy unit, add 1 to the Hit roll."
+        },
+        {
+          "name": "Thin Their Ranks",
+          "cp": 1,
+          "category": "Battle Tactic",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Start of your Shooting phase.",
+          "target": "One Armiger model from your army, or one Imperial Knights Titanic model from your army, and one or more friendly ARMIGER models affected by that model’s Bondsman ability.",
+          "effect": "Until the end of the phase, ranged weapons equipped by your ARMIGER models have the [RAPID FIRE 1] ability."
         },
         {
           "name": "Let Duty Be Your Shield",
@@ -905,16 +905,6 @@
       ],
       "stratagems": [
         {
-          "name": "Honoured To Serve",
-          "cp": 1,
-          "category": "Throne-Bonded Outriders",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Shooting phase, when a friendly ARMIGER unit has shot.",
-          "target": "That ARMIGER unit.",
-          "effect": "Those attacks do not prevent your unit from being eligible to start an action."
-        },
-        {
           "name": "Neural Lash",
           "cp": 1,
           "category": "Throne-Bonded Outriders",
@@ -933,6 +923,16 @@
           "when": "Your Command phase, when a friendly IMPERIAL KNIGHTS unit uses a Bondsman ability.",
           "target": "That IMPERIAL KNIGHTS unit.",
           "effect": "When selecting an ARMIGER model for that Bondsman ability, you can select one within 18\" of your unit (excluding models already affected by a Bondsman ability)."
+        },
+        {
+          "name": "Honoured To Serve",
+          "cp": 1,
+          "category": "Throne-Bonded Outriders",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Shooting phase, when a friendly ARMIGER unit has shot.",
+          "target": "That ARMIGER unit.",
+          "effect": "Those attacks do not prevent your unit from being eligible to start an action."
         }
       ],
       "rules": [
@@ -994,16 +994,6 @@
           "effect": "Until the end of the phase, add 2\" to the Move characteristic of your models and add 2 to Advance rolls made for those model’s units."
         },
         {
-          "name": "Tactical Foil",
-          "cp": 1,
-          "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
-          "target": "One Imperial Knights model from your army that is within 8\" of that unit.",
-          "effect": "Your model can make a Normal move of up to D6\"."
-        },
-        {
           "name": "Vow Of Retribution",
           "cp": 1,
           "category": "Strategic Ploy",
@@ -1022,6 +1012,16 @@
           "when": "Fight phase.",
           "target": "One Imperial Knights unit from your army that has not been selected to fight this phase.",
           "effect": "Until the end of the phase, melee weapons equipped by your models have the [LANCE] ability."
+        },
+        {
+          "name": "Tactical Foil",
+          "cp": 1,
+          "category": "Strategic Ploy",
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+          "target": "One Imperial Knights model from your army that is within 8\" of that unit.",
+          "effect": "Your model can make a Normal move of up to D6\"."
         },
         {
           "name": "Rotate Ion Shields",

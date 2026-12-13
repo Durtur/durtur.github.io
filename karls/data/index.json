@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:10:32.945Z",
+  "generatedAt": "2026-12-13T21:31:23.764Z",
   "armies": [
     {
       "slug": "adepta-sororitas",
@@ -10,7 +10,7 @@
     {
       "slug": "adeptus-custodes",
       "name": "Adeptus Custodes",
-      "unitCount": 49,
+      "unitCount": 29,
       "detachmentCount": 13
     },
     {
@@ -22,7 +22,7 @@
     {
       "slug": "aeldari",
       "name": "Aeldari",
-      "unitCount": 129,
+      "unitCount": 76,
       "detachmentCount": 15
     },
     {
@@ -34,13 +34,13 @@
     {
       "slug": "black-templars",
       "name": "Black Templars",
-      "unitCount": 84,
-      "detachmentCount": 18
+      "unitCount": 76,
+      "detachmentCount": 19
     },
     {
       "slug": "blood-angels",
       "name": "Blood Angels",
-      "unitCount": 90,
+      "unitCount": 85,
       "detachmentCount": 19
     },
     {
@@ -70,19 +70,19 @@
     {
       "slug": "dark-angels",
       "name": "Dark Angels",
-      "unitCount": 97,
+      "unitCount": 86,
       "detachmentCount": 19
     },
     {
       "slug": "death-guard",
       "name": "Death Guard",
-      "unitCount": 60,
+      "unitCount": 36,
       "detachmentCount": 9
     },
     {
       "slug": "deathwatch",
       "name": "Deathwatch",
-      "unitCount": 80,
+      "unitCount": 77,
       "detachmentCount": 16
     },
     {
@@ -94,7 +94,7 @@
     {
       "slug": "emperors-children",
       "name": "Emperor’s Children",
-      "unitCount": 36,
+      "unitCount": 23,
       "detachmentCount": 10
     },
     {
@@ -142,13 +142,13 @@
     {
       "slug": "space-marines",
       "name": "Space Marines",
-      "unitCount": 155,
+      "unitCount": 88,
       "detachmentCount": 22
     },
     {
       "slug": "space-wolves",
       "name": "Space Wolves",
-      "unitCount": 102,
+      "unitCount": 89,
       "detachmentCount": 19
     },
     {
@@ -160,7 +160,7 @@
     {
       "slug": "thousand-sons",
       "name": "Thousand Sons",
-      "unitCount": 58,
+      "unitCount": 34,
       "detachmentCount": 9
     },
     {
@@ -178,7 +178,7 @@
     {
       "slug": "world-eaters",
       "name": "World Eaters",
-      "unitCount": 50,
+      "unitCount": 30,
       "detachmentCount": 8
     }
   ]
