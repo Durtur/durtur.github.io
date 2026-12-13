@@ -2,7 +2,7 @@
   "slug": "aeldari",
   "name": "Aeldari",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -699,6 +699,13 @@
             {
               "models": 1,
               "points": 385
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "48454156592057524149544843414e4e4f4e",
+              "name": "Heavy Wraithcannon",
+              "points": 10
             }
           ],
           "repeatFromCopy": 2,
@@ -1610,6 +1617,13 @@
             {
               "models": 1,
               "points": 385
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "48454156592057524149544843414e4e4f4e",
+              "name": "Heavy Wraithcannon",
+              "points": 10
             }
           ],
           "repeatFromCopy": 2,

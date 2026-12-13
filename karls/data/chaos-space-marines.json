@@ -2,7 +2,7 @@
   "slug": "chaos-space-marines",
   "name": "Chaos Space Marines",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -308,6 +308,18 @@
               "points": 300
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "484541565920524541504552204155544f43414e4e4f4e",
+              "name": "Heavy Reaper Autocannon",
+              "points": 15
+            },
+            {
+              "id": "4841444553204c415343414e4e4f4e",
+              "name": "Hades Lascannon",
+              "points": 15
+            }
+          ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
@@ -343,6 +355,13 @@
             {
               "models": 1,
               "points": 155
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4543544f504c41534d412043414e4e4f4e",
+              "name": "Ectoplasma cannon",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -1670,16 +1689,6 @@
       ],
       "stratagems": [
         {
-          "name": "Prey On The Weak",
-          "cp": 1,
-          "category": "Nightmare Hunt",
-          "turn": "Either player’s turn",
-          "phase": "Shooting or Fight phase",
-          "when": "Your Shooting phase or the Fight phase.",
-          "target": "One Heretic Astartes Infantry unit from your army that has not been selected to shoot or fight this phase.",
-          "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, you can re-roll the Hit roll."
-        },
-        {
           "name": "Sadistic Display",
           "cp": 1,
           "category": "Nightmare Hunt",
@@ -1688,6 +1697,16 @@
           "when": "Fight phase, just after a HERETIC ASTARTES unit from your army destroys an enemy unit.",
           "target": "That HERETIC ASTARTES unit.",
           "effect": "Each enemy unit within 6\" of and visible to your unit (excluding MONSTER and VEHICLE units) must take a Battle-shock test."
+        },
+        {
+          "name": "Prey On The Weak",
+          "cp": 1,
+          "category": "Nightmare Hunt",
+          "turn": "Either player’s turn",
+          "phase": "Shooting or Fight phase",
+          "when": "Your Shooting phase or the Fight phase.",
+          "target": "One Heretic Astartes Infantry unit from your army that has not been selected to shoot or fight this phase.",
+          "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, you can re-roll the Hit roll."
         },
         {
           "name": "Malicious Surge",
@@ -2094,14 +2113,14 @@
           "effect": "Until the end of the battle, your unit has the DAEMON keyword."
         },
         {
-          "name": "Predatory Pursuit",
+          "name": "Glut Of Souls",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Opponent’s turn",
-          "phase": "Movement phase",
-          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall back move.",
-          "target": "One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
-          "effect": "Your unit can make a Normal move of up to 6\", but must end that move as close as possible to that enemy unit."
+          "turn": "Either player’s turn",
+          "phase": "Fight phase",
+          "when": "Fight phase.",
+          "target": "One HERETIC ASTARTES DAEMON VEHICLE unit from your army (excluding Titanic units) that has not been selected to fight this phase.",
+          "effect": "Until the end of the phase, if your unit invokes its contract, each time it makes an attack that destroys an enemy model, roll one D6: on 5+, your unit regains 1 lost wound after all of its attacks have been resolved (to a maximum of 6 wound)."
         },
         {
           "name": "Feeding Frenzy",
@@ -2111,17 +2130,17 @@
           "phase": "Movement phase",
           "when": "Your opponent’s Movement phase, when an enemy unit (excluding MONSTER and VEHICLES) is selected to Fall Back.",
           "target": "One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that is within Engagement Range of that enemy unit.",
-          "effect": "Until the end of the phase, each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, of that enemy unit is Battle-shocked, substract 1 from each of those tests."
+          "effect": "Until the end of the phase, each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, substract 1 from each of those tests."
         },
         {
-          "name": "Glut Of Souls",
+          "name": "Predatory Pursuit",
           "cp": 1,
           "category": "Strategic Ploy",
-          "turn": "Either player’s turn",
-          "phase": "Fight phase",
-          "when": "Fight phase.",
-          "target": "One HERETIC ASTARTES DAEMON VEHICLE unit from your army (excluding Titanic units) that has not been selected to fight this phase.",
-          "effect": "Until the end of the phase, if your unit invokes its contract, each time it makes an attack that destroys an enemy model, roll one D6: on 5+, your unit regains 1 lost wound after all of its attacks have been resolved (to a maximum of 6 wound)."
+          "turn": "Opponent’s turn",
+          "phase": "Movement phase",
+          "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall back move.",
+          "target": "One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
+          "effect": "Your unit can make a Normal move of up to 6\", but must end that move as close as possible to that enemy unit."
         },
         {
           "name": "Unstoppable Rampage",

@@ -2,7 +2,7 @@
   "slug": "adeptus-custodes",
   "name": "Adeptus Custodes",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -295,6 +295,13 @@
             {
               "models": 1,
               "points": 180
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "5052414553494449554d20534849454c44",
+              "name": "Praesidium Shield",
+              "points": 25
             }
           ],
           "repeatFromCopy": 2,
@@ -735,6 +742,13 @@
             {
               "models": 1,
               "points": 180
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "5052414553494449554d20534849454c44",
+              "name": "Praesidium Shield",
+              "points": 25
             }
           ],
           "repeatFromCopy": 2,

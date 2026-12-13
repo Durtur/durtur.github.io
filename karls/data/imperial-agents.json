@@ -2,7 +2,7 @@
   "slug": "imperial-agents",
   "name": "Imperial Agents",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -92,6 +92,13 @@
             {
               "models": 5,
               "points": 175
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "50535943414e4e4f4e",
+              "name": "Psycannon",
+              "points": 5
             }
           ]
         },
@@ -250,6 +257,13 @@
             {
               "models": 1,
               "points": 90
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "5457494e204d554c54492d4d454c5441",
+              "name": "Twin Multi-melta",
+              "points": 15
             }
           ],
           "repeatFromCopy": 4,
@@ -421,6 +435,13 @@
               "models": 5,
               "points": 190
             }
+          ],
+          "wargearCosts": [
+            {
+              "id": "50535943414e4e4f4e",
+              "name": "Psycannon",
+              "points": 5
+            }
           ]
         },
         {
@@ -578,6 +599,13 @@
             {
               "models": 1,
               "points": 105
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "5457494e204d554c54492d4d454c5441",
+              "name": "Twin Multi-melta",
+              "points": 15
             }
           ],
           "repeatFromCopy": 4,

@@ -2,7 +2,7 @@
   "slug": "chaos-knights",
   "name": "Chaos Knights",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -184,6 +184,18 @@
             {
               "models": 1,
               "points": 360
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "444553504f494c4552204741544c494e472043414e4e4f4e",
+              "name": "Despoiler gatling cannon",
+              "points": 25
+            },
+            {
+              "id": "444553504f494c455220424154544c452043414e4e4f4e",
+              "name": "Despoiler battle cannon",
+              "points": 10
             }
           ],
           "repeatFromCopy": 2,

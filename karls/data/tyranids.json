@@ -2,7 +2,7 @@
   "slug": "tyranids",
   "name": "Tyranids",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -657,6 +657,18 @@
             {
               "models": 1,
               "points": 170
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "41434944205350524159",
+              "name": "Acid spray",
+              "points": 10
+            },
+            {
+              "id": "525550545552452043414e4e4f4e",
+              "name": "Rupture Cannon",
+              "points": 20
             }
           ],
           "repeatFromCopy": 3,

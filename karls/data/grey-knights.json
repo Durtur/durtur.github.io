@@ -2,7 +2,7 @@
   "slug": "grey-knights",
   "name": "Grey Knights",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -84,6 +84,13 @@
               "models": 10,
               "points": 380
             }
+          ],
+          "wargearCosts": [
+            {
+              "id": "50535943414e4e4f4e",
+              "name": "Psycannon",
+              "points": 5
+            }
           ]
         },
         {
@@ -113,6 +120,18 @@
             {
               "models": 1,
               "points": 210
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "5355424c494d41544f52",
+              "name": "Sublimator",
+              "points": 15
+            },
+            {
+              "id": "48454156592050535943414e4e4f4e",
+              "name": "Heavy psycannon",
+              "points": 15
             }
           ],
           "repeatFromCopy": 3,
@@ -235,6 +254,13 @@
               "points": 205
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "48454156592050535943414e4e4f4e",
+              "name": "Heavy psycannon",
+              "points": 15
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -262,6 +288,13 @@
             {
               "models": 10,
               "points": 490
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "50535943414e4e4f4e",
+              "name": "Psycannon",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -295,6 +328,13 @@
             {
               "models": 10,
               "points": 230
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "50535943414e4e4f4e",
+              "name": "Psycannon",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -385,6 +425,13 @@
             {
               "models": 1,
               "points": 280
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "485552524943414e4520424f4c544552",
+              "name": "Hurricane Bolter",
+              "points": 10
             }
           ],
           "repeatFromCopy": 2,

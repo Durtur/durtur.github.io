@@ -2,7 +2,7 @@
   "slug": "adeptus-mechanicus",
   "name": "Adeptus Mechanicus",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -134,6 +134,13 @@
             {
               "models": 3,
               "points": 250
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "5457494e20434f474e4953204c415343414e4e4f4e",
+              "name": "Twin Cognis Lascannon",
+              "points": 10
             }
           ],
           "repeatFromCopy": 3,
@@ -397,6 +404,13 @@
             {
               "models": 1,
               "points": 160
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "46455252554d4954452043414e4e4f4e",
+              "name": "Ferrumite cannon",
+              "points": 10
             }
           ]
         },

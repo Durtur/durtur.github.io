@@ -2,7 +2,7 @@
   "slug": "tau-empire",
   "name": "T’au Empire",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -49,6 +49,13 @@
             {
               "models": 3,
               "points": 255
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "484947482d5949454c44204d495353494c4520504f4453",
+              "name": "High-yield Missile Pods",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -126,6 +133,13 @@
               "points": 100
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4d495353494c4520504f44",
+              "name": "Missile pod",
+              "points": 5
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -141,6 +155,13 @@
             {
               "models": 3,
               "points": 100
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "5427415520464c414d4552",
+              "name": "T'au flamer",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -222,6 +243,13 @@
             {
               "models": 1,
               "points": 150
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4359434c494320494f4e2052414b4552",
+              "name": "Cyclic Ion Raker",
+              "points": 15
             }
           ],
           "repeatFromCopy": 3,
@@ -396,6 +424,13 @@
               "points": 85
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "494f4e205249464c45",
+              "name": "Ion Rifle",
+              "points": 5
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -454,6 +489,13 @@
             {
               "models": 1,
               "points": 190
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "494f4e20414343454c455241544f52",
+              "name": "Ion Accelerator",
+              "points": 25
             }
           ],
           "repeatFromCopy": 3,

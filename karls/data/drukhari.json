@@ -2,7 +2,7 @@
   "slug": "drukhari",
   "name": "Drukhari",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -191,6 +191,13 @@
               "models": 1,
               "points": 110
             }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4441524b204c414e4345",
+              "name": "Dark Lance",
+              "points": 5
+            }
           ]
         },
         {
@@ -235,6 +242,18 @@
             {
               "models": 5,
               "points": 110
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4841595749524520424c4153544552",
+              "name": "Haywire blaster",
+              "points": 5
+            },
+            {
+              "id": "4441524b204c414e4345",
+              "name": "Dark Lance",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -283,6 +302,13 @@
             {
               "models": 2,
               "points": 140
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "5457494e204841595749524520424c4153544552",
+              "name": "Twin haywire blaster",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,

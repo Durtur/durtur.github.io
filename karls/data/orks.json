@@ -2,7 +2,7 @@
   "slug": "orks",
   "name": "Orks",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -393,6 +393,13 @@
               "points": 150
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "5a5a41502047554e",
+              "name": "Zzap Gun",
+              "points": 10
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -489,6 +496,18 @@
             {
               "models": 6,
               "points": 210
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "5457494e204b494c4c53415753",
+              "name": "Twin Killsaws",
+              "points": 5
+            },
+            {
+              "id": "4b494c4c534157",
+              "name": "Killsaw",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -602,6 +621,13 @@
             {
               "models": 10,
               "points": 230
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "504149524544204b52554d504153",
+              "name": "Paired Krumpas",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,

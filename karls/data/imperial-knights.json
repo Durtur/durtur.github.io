@@ -2,7 +2,7 @@
   "slug": "imperial-knights",
   "name": "Imperial Knights",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -180,6 +180,13 @@
             {
               "models": 1,
               "points": 395
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "52415049442d4649524520424154544c452043414e4e4f4e",
+              "name": "Rapid-fire battle cannon",
+              "points": 15
             }
           ],
           "repeatFromCopy": 2,

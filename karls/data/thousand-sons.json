@@ -2,7 +2,7 @@
   "slug": "thousand-sons",
   "name": "Thousand Sons",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -148,6 +148,18 @@
               "points": 300
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4841444553204c415343414e4e4f4e",
+              "name": "Hades Lascannon",
+              "points": 15
+            },
+            {
+              "id": "484541565920524541504552204155544f43414e4e4f4e",
+              "name": "Heavy Reaper Autocannon",
+              "points": 15
+            }
+          ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
@@ -183,6 +195,13 @@
             {
               "models": 1,
               "points": 135
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4543544f504c41534d412043414e4e4f4e",
+              "name": "Ectoplasma cannon",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -588,6 +607,18 @@
               "points": 300
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4841444553204c415343414e4e4f4e",
+              "name": "Hades Lascannon",
+              "points": 15
+            },
+            {
+              "id": "484541565920524541504552204155544f43414e4e4f4e",
+              "name": "Heavy Reaper Autocannon",
+              "points": 15
+            }
+          ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
@@ -623,6 +654,13 @@
             {
               "models": 1,
               "points": 135
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4543544f504c41534d412043414e4e4f4e",
+              "name": "Ectoplasma cannon",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -1190,16 +1228,6 @@
       ],
       "stratagems": [
         {
-          "name": "Multitudinous Limbs",
-          "cp": 1,
-          "category": "Ritual of Regeneration",
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "when": "Your Movement phase, when a friendly INFANTRY/MOUNTED THOUSAND SONS PSYKER unit is selected to make an advance/fall back move.",
-          "target": "That INFANTRY/MOUNTED THOUSAND SONS PSYKER unit.",
-          "effect": "That move does not prevent your unit from being eligible to start an action."
-        },
-        {
           "name": "Relentless Rebirth",
           "cp": 1,
           "category": "Ritual of Regeneration",
@@ -1210,6 +1238,16 @@
           "effect": "Your unit has Feel No Pain 5+ against mortal wounds."
         },
         {
+          "name": "Multitudinous Limbs",
+          "cp": 1,
+          "category": "Ritual of Regeneration",
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "when": "Your Movement phase, when a friendly INFANTRY/MOUNTED THOUSAND SONS PSYKER unit is selected to make an advance/fall back move.",
+          "target": "That INFANTRY/MOUNTED THOUSAND SONS PSYKER unit.",
+          "effect": "That move does not prevent your unit from being eligible to start an action."
+        },
+        {
           "name": "Mutagenic Magicks",
           "cp": 1,
           "category": "Ritual of Regeneration",
@@ -1217,7 +1255,7 @@
           "phase": "Fight phase",
           "when": "Start of the Fight phase.",
           "target": "One friendly engaged THOUSAND SONS PSYKER unit.",
-          "effect": "Start of the Fight phase. One friendly engaged Thousand Sons Psyker unit. Select one enemy unit engaged with your unit. Roll six D6: For each 4+, that enemy unit suffers 1 mortal wound."
+          "effect": "Select one enemy unit engaged with your unit. Roll six D6: For each 4+, that enemy unit suffers 1 mortal wound."
         }
       ],
       "rules": [

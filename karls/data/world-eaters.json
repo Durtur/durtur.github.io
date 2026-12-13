@@ -2,7 +2,7 @@
   "slug": "world-eaters",
   "name": "World Eaters",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -149,6 +149,18 @@
               "points": 270
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4841444553204c415343414e4e4f4e",
+              "name": "Hades Lascannon",
+              "points": 15
+            },
+            {
+              "id": "484541565920524541504552204155544f43414e4e4f4e",
+              "name": "Heavy Reaper Autocannon",
+              "points": 15
+            }
+          ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
@@ -214,6 +226,13 @@
             {
               "models": 1,
               "points": 140
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4543544f504c41534d412043414e4e4f4e",
+              "name": "Ectoplasma cannon",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -511,6 +530,18 @@
               "points": 270
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4841444553204c415343414e4e4f4e",
+              "name": "Hades Lascannon",
+              "points": 15
+            },
+            {
+              "id": "484541565920524541504552204155544f43414e4e4f4e",
+              "name": "Heavy Reaper Autocannon",
+              "points": 15
+            }
+          ],
           "repeatFromCopy": 2,
           "repeatTiers": [
             {
@@ -576,6 +607,13 @@
             {
               "models": 1,
               "points": 140
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4543544f504c41534d412043414e4e4f4e",
+              "name": "Ectoplasma cannon",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,

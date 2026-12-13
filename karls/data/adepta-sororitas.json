@@ -2,7 +2,7 @@
   "slug": "adepta-sororitas",
   "name": "Adepta Sororitas",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -152,6 +152,13 @@
               "points": 90
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4d454c544147554e",
+              "name": "Meltagun",
+              "points": 5
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -211,6 +218,13 @@
             {
               "models": 1,
               "points": 100
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "5457494e204d554c54492d4d454c5441",
+              "name": "Twin Multi-melta",
+              "points": 15
             }
           ],
           "repeatFromCopy": 4,
@@ -294,6 +308,13 @@
               "points": 165
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4d554c54492d4d454c5441",
+              "name": "Multi-melta",
+              "points": 10
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -337,6 +358,13 @@
             {
               "models": 5,
               "points": 105
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4d554c54492d4d454c5441",
+              "name": "Multi-melta",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,

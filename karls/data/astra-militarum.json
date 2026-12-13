@@ -2,7 +2,7 @@
   "slug": "astra-militarum",
   "name": "Astra Militarum",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -418,6 +418,13 @@
               "models": 2,
               "points": 90
             }
+          ],
+          "wargearCosts": [
+            {
+              "id": "424f4d42415354204649454c442047554e",
+              "name": "Bombast field gun",
+              "points": 10
+            }
           ]
         },
         {
@@ -548,6 +555,13 @@
               "models": 4,
               "points": 70
             }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4b5249454720484541565920464c414d4552",
+              "name": "Krieg heavy flamer",
+              "points": 5
+            }
           ]
         },
         {
@@ -557,6 +571,23 @@
             {
               "models": 1,
               "points": 160
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4d554c54492d4d454c5441",
+              "name": "Multi-melta",
+              "points": 5
+            },
+            {
+              "id": "4c415343414e4e4f4e",
+              "name": "Lascannon",
+              "points": 5
+            },
+            {
+              "id": "504c41534d412043414e4e4f4e",
+              "name": "Plasma cannon",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -576,6 +607,28 @@
               "points": 195
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "44454d4f4c495348455220424154544c452043414e4e4f4e",
+              "name": "Demolisher battle cannon",
+              "points": 15
+            },
+            {
+              "id": "4d554c54492d4d454c5441",
+              "name": "Multi-melta",
+              "points": 5
+            },
+            {
+              "id": "4c415343414e4e4f4e",
+              "name": "Lascannon",
+              "points": 5
+            },
+            {
+              "id": "504c41534d412043414e4e4f4e",
+              "name": "Plasma cannon",
+              "points": 5
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -591,6 +644,23 @@
             {
               "models": 1,
               "points": 160
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4d554c54492d4d454c5441",
+              "name": "Multi-melta",
+              "points": 5
+            },
+            {
+              "id": "4c415343414e4e4f4e",
+              "name": "Lascannon",
+              "points": 5
+            },
+            {
+              "id": "504c41534d412043414e4e4f4e",
+              "name": "Plasma cannon",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -610,6 +680,23 @@
               "points": 145
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4d554c54492d4d454c5441",
+              "name": "Multi-melta",
+              "points": 5
+            },
+            {
+              "id": "4c415343414e4e4f4e",
+              "name": "Lascannon",
+              "points": 5
+            },
+            {
+              "id": "504c41534d412043414e4e4f4e",
+              "name": "Plasma cannon",
+              "points": 5
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -625,6 +712,23 @@
             {
               "models": 1,
               "points": 145
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4d554c54492d4d454c5441",
+              "name": "Multi-melta",
+              "points": 5
+            },
+            {
+              "id": "4c415343414e4e4f4e",
+              "name": "Lascannon",
+              "points": 5
+            },
+            {
+              "id": "504c41534d412043414e4e4f4e",
+              "name": "Plasma cannon",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -644,6 +748,23 @@
               "points": 160
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4d554c54492d4d454c5441",
+              "name": "Multi-melta",
+              "points": 5
+            },
+            {
+              "id": "4c415343414e4e4f4e",
+              "name": "Lascannon",
+              "points": 5
+            },
+            {
+              "id": "504c41534d412043414e4e4f4e",
+              "name": "Plasma cannon",
+              "points": 5
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -661,6 +782,23 @@
               "points": 130
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4d554c54492d4d454c5441",
+              "name": "Multi-melta",
+              "points": 5
+            },
+            {
+              "id": "4c415343414e4e4f4e",
+              "name": "Lascannon",
+              "points": 5
+            },
+            {
+              "id": "504c41534d412043414e4e4f4e",
+              "name": "Plasma cannon",
+              "points": 5
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -676,6 +814,23 @@
             {
               "models": 1,
               "points": 130
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4d554c54492d4d454c5441",
+              "name": "Multi-melta",
+              "points": 5
+            },
+            {
+              "id": "4c415343414e4e4f4e",
+              "name": "Lascannon",
+              "points": 5
+            },
+            {
+              "id": "504c41534d412043414e4e4f4e",
+              "name": "Plasma cannon",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,

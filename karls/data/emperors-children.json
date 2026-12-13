@@ -2,7 +2,7 @@
   "slug": "emperors-children",
   "name": "Emperor’s Children",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -102,6 +102,18 @@
             {
               "models": 1,
               "points": 300
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "484541565920524541504552204155544f43414e4e4f4e",
+              "name": "Heavy Reaper Autocannon",
+              "points": 15
+            },
+            {
+              "id": "4841444553204c415343414e4e4f4e",
+              "name": "Hades Lascannon",
+              "points": 15
             }
           ],
           "repeatFromCopy": 2,
@@ -349,6 +361,18 @@
             {
               "models": 1,
               "points": 300
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "484541565920524541504552204155544f43414e4e4f4e",
+              "name": "Heavy Reaper Autocannon",
+              "points": 15
+            },
+            {
+              "id": "4841444553204c415343414e4e4f4e",
+              "name": "Hades Lascannon",
+              "points": 15
             }
           ],
           "repeatFromCopy": 2,

@@ -2,7 +2,7 @@
   "slug": "blood-angels",
   "name": "Blood Angels",
   "version": "v1.6",
-  "fetchedAt": "2026-11-03T19:24:27.551Z",
+  "fetchedAt": "2026-12-08T16:10:32.945Z",
   "unitSections": [
     {
       "title": "UNITS",
@@ -516,6 +516,13 @@
               "points": 140
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "56454e474f52204c41554e43484552",
+              "name": "Vengor Launcher",
+              "points": 5
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -714,6 +721,13 @@
               "points": 70
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4f52424954414c20434f4d4d53204152524159",
+              "name": "Orbital Comms Array",
+              "points": 10
+            }
+          ],
           "repeatFromCopy": 4,
           "repeatTiers": [
             {
@@ -836,6 +850,13 @@
             {
               "models": 2,
               "points": 130
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4d554c54492d4d454c5441",
+              "name": "Multi-melta",
+              "points": 5
             }
           ],
           "repeatFromCopy": 3,
@@ -1021,6 +1042,13 @@
               "points": 170
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "4d4143524f20504c41534d4120494e43494e455241544f52",
+              "name": "Macro plasma incinerator",
+              "points": 10
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -1067,6 +1095,13 @@
             {
               "models": 1,
               "points": 260
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4845415659204c415345522044455354524f594552",
+              "name": "Heavy Laser Destroyer",
+              "points": 10
             }
           ],
           "repeatFromCopy": 3,
@@ -1207,6 +1242,13 @@
               "points": 340
             }
           ],
+          "wargearCosts": [
+            {
+              "id": "53544f524d20534849454c44",
+              "name": "Storm Shield",
+              "points": 5
+            }
+          ],
           "repeatFromCopy": 3,
           "repeatTiers": [
             {
@@ -1230,6 +1272,13 @@
             {
               "models": 10,
               "points": 380
+            }
+          ],
+          "wargearCosts": [
+            {
+              "id": "4359434c4f4e45204d495353494c45204c41554e43484552",
+              "name": "Cyclone Missile Launcher",
+              "points": 10
             }
           ],
           "repeatFromCopy": 3,
