@@ -33,18 +33,21 @@
         body { background: #fff !important; }
         /* Use the full page width for print, not the on-screen narrow column. */
         .MuiContainer-root { max-width: 100% !important; padding: 0 !important; }
-        /* Small items (rules, stratagems) in a grid of the chosen column
-           count, each kept whole. A grid rather than CSS columns: some
+        /* Small items (rules, stratagems) as cards of a minimum width, as
+           many across as fit: the chosen count in portrait, one more in
+           landscape. Each kept whole. A grid rather than CSS columns: some
            browsers cut off column content that runs past a page. */
         .print-cols {
           display: grid;
-          grid-template-columns: repeat(var(--print-cols, 2), minmax(0, 1fr));
+          grid-template-columns: repeat(auto-fill, minmax(var(--print-card-min, 80mm), 1fr));
           column-gap: 18px;
           align-items: start;
         }
         .print-cols > * { break-inside: avoid; }
-        /* "New page for each unit": a unit and its attached characters. */
-        .print-unit-page + .print-unit-page { break-before: page; }
+        /* "Keep each unit on one page": a unit with its attached characters
+           if they fit on a page, else each card; taller ones still break. */
+        .keep-units .print-unit-group,
+        .keep-units .print-unit { break-inside: avoid; }
         /* Headings stay with what follows: the invisible block below them
            needs room on the same page, without taking any space. */
         .keep-with-next { break-inside: avoid; }
@@ -73,7 +76,7 @@
         filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.6));
       }
     </style>
-    <script type="module" crossorigin src="/karls/assets/index-DUQ807MO.js"></script>
+    <script type="module" crossorigin src="/karls/assets/index-CMKcU_Gm.js"></script>
     <link rel="stylesheet" crossorigin href="/karls/assets/index-DD6rKmcY.css">
   </head>
   <body>
